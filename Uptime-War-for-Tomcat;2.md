@@ -7,7 +7,7 @@ Application Version Uptime War for Tomcat;2 is currently in the GLOBAL.My Pipeli
 ## Approvals
 ### Approve this version for remaining steps of the Continous Deployment Pipeline
 - [ ] Approve
-- [X] Reject
+- [ ] Reject
 ### History
 * *2017-09-22 15:23:34* --Deployment succeeded to Uptime Dev #956
 * *2017-09-22 15:05:03* --Deployment succeeded to Uptime Dev #955
