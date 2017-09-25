@@ -1,9 +1,13 @@
 ##### Table of Contents
 + [Summary](#summary)
 + [Approvals](#approvals)
-+ [Components](#Components)
++ [Components](#components)
 ## Summary
-Application Verion Uptime War for Tomcat;2 is currently in the GLOBAL.My Pipeline.Development
+Application Version Uptime War for Tomcat;2 is currently in the GLOBAL.My Pipeline.Development stage of the pipeline
+## Approvals
+### Approve this version for remaining steps of the Continous Deployment Pipeline
+- [ ] Approve
+- [X] Reject
 ### History
 * *2017-09-22 15:23:34* --Deployment succeeded to Uptime Dev #956
 * *2017-09-22 15:05:03* --Deployment succeeded to Uptime Dev #955

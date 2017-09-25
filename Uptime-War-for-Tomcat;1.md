@@ -1,9 +1,13 @@
 ##### Table of Contents
 + [Summary](#summary)
 + [Approvals](#approvals)
-+ [Components](#Components)
++ [Components](#components)
 ## Summary
-Application Verion Uptime War for Tomcat;1 is currently in the GLOBAL.My Pipeline.Development
+Application Version Uptime War for Tomcat;1 is currently in the GLOBAL.My Pipeline.Development stage of the pipeline
+## Approvals
+### Approve this version for remaining steps of the Continous Deployment Pipeline
+- [X] Approve
+- [ ] Reject
 ### History
 * *2017-09-22 15:04:30* -- 
  by admin
@@ -17,13 +21,13 @@ Application Verion Uptime War for Tomcat;1 is currently in the GLOBAL.My Pipelin
 * *2017-09-22 12:16:39* --Deployment succeeded to Uptime Integration #948
 * *2017-09-22 12:15:25* -- Removed Component <a href='javascript:SwitchDisplay("cv2007");'><b>WebAppRunner;1</b></a> by admin
 * *2017-09-22 12:13:05* --Deployment succeeded to Uptime Integration #947
-* *2017-09-22 12:09:38* --Deployment failed to Uptime Integration #946
-* *2017-09-22 12:08:33* --Deployment failed to Uptime Integration #945
+* *2017-09-22 12:09:38* -- Deployment failed to Uptime Integration #946
+* *2017-09-22 12:08:33* -- Deployment failed to Uptime Integration #945
 * *2017-09-22 11:55:35* --Deployment succeeded to Uptime Integration #944
-* *2017-09-22 11:55:06* --Deployment failed to Uptime Integration #943
+* *2017-09-22 11:55:06* -- Deployment failed to Uptime Integration #943
 * *2017-09-22 11:49:02* --Deployment succeeded to Uptime Integration #942
 * *2017-09-22 11:44:13* --Deployment succeeded to Uptime Integration #941
-* *2017-09-22 11:36:48* --Deployment failed to Uptime Integration #940
+* *2017-09-22 11:36:48* -- Deployment failed to Uptime Integration #940
 * *2017-09-22 10:54:28* --Deployment succeeded to Uptime Integration #939
 * *2017-09-22 10:05:43* --Deployment succeeded to Uptime Integration #938
 * *2017-09-22 09:38:21* --Deployment succeeded to Uptime Dev #936

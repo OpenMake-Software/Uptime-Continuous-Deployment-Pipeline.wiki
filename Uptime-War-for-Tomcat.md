@@ -1,9 +1,13 @@
 ##### Table of Contents
 + [Summary](#summary)
 + [Approvals](#approvals)
-+ [Components](#Components)
++ [Components](#components)
 ## Summary
-Application Verion Uptime War for Tomcat is currently in the GLOBAL.My Pipeline
+Application Version Uptime War for Tomcat is currently in the GLOBAL.My Pipeline stage of the pipeline
+## Approvals
+### Approve this version for remaining steps of the Continous Deployment Pipeline
+- [ ] Approve
+- [X] Reject
 ### History
 * *2017-09-22 15:05:01* -- Created new version by admin
 * *2017-09-22 13:02:18* -- Attributes Changed by admin
@@ -102,10 +106,10 @@ Application Verion Uptime War for Tomcat is currently in the GLOBAL.My Pipeline
 * *2017-09-21 11:32:09* --Deployment succeeded to Uptime Integration #919
 * *2017-09-21 11:31:10* -- Added Component <a href='javascript:SwitchDisplay("co2005");'><b>WebAppRunner</b></a> by admin
 * *2017-09-21 11:29:42* --Deployment succeeded to Uptime Integration #918
-* *2017-09-21 11:27:51* --Deployment failed to Uptime Integration #917
+* *2017-09-21 11:27:51* -- Deployment failed to Uptime Integration #917
 * *2017-09-21 11:27:41* -- Removed Component <a href='javascript:SwitchDisplay("co2005");'><b>WebAppRunner</b></a> by admin
-* *2017-09-21 11:22:39* --Deployment failed to Uptime Integration #916
-* *2017-09-21 11:12:59* --Deployment failed to Uptime Integration #915
+* *2017-09-21 11:22:39* -- Deployment failed to Uptime Integration #916
+* *2017-09-21 11:12:59* -- Deployment failed to Uptime Integration #915
 * *2017-09-21 11:12:50* -- Associated with Environment <a href='javascript:SwitchDisplay("en120");'><b>Redhat-local</b></a> by admin
 * *2017-09-21 11:12:17* -- Modified: Credentials by admin
 * *2017-09-21 11:06:58* -- Added Component <a href='javascript:SwitchDisplay("co2005");'><b>WebAppRunner</b></a> by admin
