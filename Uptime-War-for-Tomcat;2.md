@@ -5,11 +5,11 @@
 ## Summary
 Application Verion Uptime War for Tomcat;2 is currently in the GLOBAL.My Pipeline.Development
 ### History
-2017-09-22 15:23:34 - Deployment succeeded to Uptime Dev #956
+ *2017-09-22 15:23:34* Deployment succeeded to Uptime Dev #956
 
-2017-09-22 15:05:03 - Deployment succeeded to Uptime Dev #955
+ *2017-09-22 15:05:03* Deployment succeeded to Uptime Dev #955
 
-2017-09-22 15:05:01 - Created by admin
+ *2017-09-22 15:05:01* Created by admin
 
 ## Components
 * WebAppRunner;1 Built by [WebApp-Runner #3](http://rocket:28080/job/WebApp-Runner/3)
