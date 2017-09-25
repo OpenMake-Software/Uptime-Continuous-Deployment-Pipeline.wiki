@@ -1,4 +1,4 @@
-# Uptime War for Tomcat;1
-## Components
-* WebAppRunner Built by [WebApp-Runner #3](http://rocket:28080/job/WebApp-Runner/3)
-* Uptime Built by [Uptime War #28](http://rocket:28080/job/Uptime%20War/28)
+# Application Versions
+* [Uptime War for Tomcat](Uptime War for Tomcat.md) in GLOBAL.My Pipeline is currently unapproved
+* Uptime War for Tomcat;1 in GLOBAL.My Pipeline.Development is approved in Development by admin at 2017-09-22 15:04:30
+* Uptime War for Tomcat;2 in GLOBAL.My Pipeline.Development is currently unapproved
