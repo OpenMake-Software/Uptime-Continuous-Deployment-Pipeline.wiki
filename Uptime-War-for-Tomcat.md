@@ -6,7 +6,7 @@
 Application Version Uptime War for Tomcat is currently in the GLOBAL.My Pipeline stage of the pipeline
 ## Approvals
 ### Approve this version for remaining steps of the Continous Deployment Pipeline
-- [ ] Approve
+- [X] Approve
 - [ ] Reject
 ### History
 * *2017-09-22 15:05:01* -- Created new version by admin
