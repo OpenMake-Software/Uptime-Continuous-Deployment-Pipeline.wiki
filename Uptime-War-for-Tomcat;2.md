@@ -40,8 +40,7 @@ Application Version Uptime War for Tomcat;2 is currently in the GLOBAL.My Pipeli
 * *2017-09-26 17:54:14* --Deployment succeeded to Uptime Integration #970
 * *2017-09-26 17:54:13* -- Moved to Domain "Integration": 
  by admin
-* *2017-09-26 17:48:24* -- 
- by admin
+* *2017-09-26 17:48:24* --Approved by admin
 * *2017-09-26 17:47:48* -- Moved to Domain "Development": 
  by admin
 * *2017-09-26 17:44:57* --Deployment succeeded to Uptime Production #969
@@ -71,8 +70,7 @@ Application Version Uptime War for Tomcat;2 is currently in the GLOBAL.My Pipeli
  by admin
 * *2017-09-26 14:37:21* -- Moved to Domain "Integration": 
  by admin
-* *2017-09-26 14:37:14* -- 
- by admin
+* *2017-09-26 14:37:14* --Approved by admin
 * *2017-09-26 14:01:58* --Deployment succeeded to Uptime Dev #964
 * *2017-09-22 15:23:34* --Deployment succeeded to Uptime Dev #956
 * *2017-09-22 15:05:03* --Deployment succeeded to Uptime Dev #955
