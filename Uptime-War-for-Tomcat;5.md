@@ -9,6 +9,7 @@ Application Version Uptime War for Tomcat;5 is currently in the GLOBAL.My Pipeli
 - [X] Approve
 - [ ] Reject
 ### History
+* *09/27/2017 16:28* --Approved by admin
 * *09/27/2017 16:26* --Deployment succeeded to Uptime Dev #1045
 * *09/27/2017 16:26* -- Created by admin
 ## Components
