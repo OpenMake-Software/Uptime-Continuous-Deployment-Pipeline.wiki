@@ -1,0 +1,16 @@
+##### Table of Contents
++ [Summary](#summary)
++ [Approvals](#approvals)
++ [Components](#components)
+## Summary
+Application Version Uptime War for Tomcat;5 is currently in the GLOBAL.My Pipeline.Development stage of the pipeline
+## Approvals
+### Approve this version for remaining steps of the Continous Deployment Pipeline
+- [ ] Approve
+- [ ] Reject
+### History
+* *09/27/2017 16:26* --Deployment succeeded to Uptime Dev #1045
+* *09/27/2017 16:26* -- Created by admin
+## Components
+* Tomcat-WebAppRunner;1 Built by [WebApp-Runner #3](http://rocket:28080/job/WebApp-Runner/3)
+* Uptime;5 Built by [Uptime War #49](http://rocket:28080/job/Uptime%20War/49)
