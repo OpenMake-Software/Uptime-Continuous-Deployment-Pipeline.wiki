@@ -6,7 +6,7 @@
 Application Version Uptime War for Tomcat;3 is currently in the GLOBAL.My Pipeline.Development stage of the pipeline
 ## Approvals
 ### Approve this version for remaining steps of the Continous Deployment Pipeline
-- [ ] Approve
+- [X] Approve
 - [ ] Reject
 ### History
 * *09/27/2017 12:49* --Deployment succeeded to Uptime Dev #983
