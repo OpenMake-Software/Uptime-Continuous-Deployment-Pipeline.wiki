@@ -3,12 +3,15 @@
 + [Approvals](#approvals)
 + [Components](#components)
 ## Summary
-Application Version Uptime War for Tomcat;3 is currently in the GLOBAL.My Pipeline.Testing stage of the pipeline
+Application Version Uptime War for Tomcat;3 is currently in the GLOBAL.My Pipeline.Production stage of the pipeline
 ## Approvals
 ### Approve this version for remaining steps of the Continous Deployment Pipeline
 - [X] Approve
 - [ ] Reject
 ### History
+* *09/27/2017 15:50* --Deployment succeeded to Uptime Production #1041
+* *09/27/2017 15:50* -- Moved to Domain "Production": 
+ by admin
 * *09/27/2017 15:49* --Deployment succeeded to Uptime Testing #1040
 * *09/27/2017 15:49* -- Moved to Domain "Testing": 
  by admin
@@ -55,9 +58,9 @@ Application Version Uptime War for Tomcat;3 is currently in the GLOBAL.My Pipeli
 * *09/27/2017 15:07* -- Moved to Domain "Integration": 
  by admin
 * *09/27/2017 15:06* --Deployment succeeded to Uptime Integration #1021
-* *09/27/2017 15:06* --Deployment succeeded to Uptime Testing #1020
 * *09/27/2017 15:06* -- Moved to Domain "Integration": 
  by admin
+* *09/27/2017 15:06* --Deployment succeeded to Uptime Testing #1020
 * *09/27/2017 15:06* -- Moved to Domain "Testing": 
  by admin
 * *09/27/2017 15:05* --Deployment succeeded to Uptime Integration #1019
@@ -82,9 +85,9 @@ Application Version Uptime War for Tomcat;3 is currently in the GLOBAL.My Pipeli
 * *09/27/2017 14:58* -- Moved to Domain "Integration": 
  by admin
 * *09/27/2017 14:57* --Deployment succeeded to Uptime Integration #1012
-* *09/27/2017 14:57* --Deployment succeeded to Uptime Testing #1011
 * *09/27/2017 14:57* -- Moved to Domain "Integration": 
  by admin
+* *09/27/2017 14:57* --Deployment succeeded to Uptime Testing #1011
 * *09/27/2017 14:57* -- Moved to Domain "Testing": 
  by admin
 * *09/27/2017 14:56* --Deployment succeeded to Uptime Integration #1010
@@ -94,9 +97,9 @@ Application Version Uptime War for Tomcat;3 is currently in the GLOBAL.My Pipeli
 * *09/27/2017 14:36* -- Moved to Domain "Integration": 
  by admin
 * *09/27/2017 14:35* --Deployment succeeded to Uptime Integration #1008
-* *09/27/2017 14:35* --Deployment succeeded to Uptime Testing #1007
 * *09/27/2017 14:35* -- Moved to Domain "Integration": 
  by admin
+* *09/27/2017 14:35* --Deployment succeeded to Uptime Testing #1007
 * *09/27/2017 14:35* -- Moved to Domain "Testing": 
  by admin
 * *09/27/2017 14:34* --Deployment succeeded to Uptime Testing #1006
