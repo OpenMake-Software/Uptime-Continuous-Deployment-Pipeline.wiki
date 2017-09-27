@@ -6,9 +6,73 @@
 Application Version Uptime War for Tomcat is currently in the GLOBAL.My Pipeline stage of the pipeline
 ## Approvals
 ### Approve this version for remaining steps of the Continous Deployment Pipeline
-- [X] Approve
+- [ ] Approve
 - [ ] Reject
 ### History
+* *2017-09-26 17:28:04* -- Attributes Changed by admin
+* *2017-09-26 17:27:57* -- Attributes Changed by admin
+* *2017-09-26 17:27:49* -- Attributes Changed by admin
+* *2017-09-26 17:27:42* -- Attributes Changed by admin
+* *2017-09-26 17:27:34* -- Attributes Changed by admin
+* *2017-09-26 17:27:26* -- Attributes Changed by admin
+* *2017-09-26 17:27:12* -- Attributes Changed by admin
+* *2017-09-26 17:27:05* -- Attributes Changed by admin
+* *2017-09-26 17:26:58* -- Attributes Changed by admin
+* *2017-09-26 17:26:50* -- Attributes Changed by admin
+* *2017-09-26 17:26:37* -- Attributes Changed by admin
+* *2017-09-26 17:26:29* -- Attributes Changed by admin
+* *2017-09-26 17:26:21* -- Attributes Changed by admin
+* *2017-09-26 17:26:14* -- Attributes Changed by admin
+* *2017-09-26 17:26:07* -- Attributes Changed by admin
+* *2017-09-26 17:26:00* -- Attributes Changed by admin
+* *2017-09-26 17:25:53* -- Attributes Changed by admin
+* *2017-09-26 17:25:46* -- Attributes Changed by admin
+* *2017-09-26 17:25:33* -- Attributes Changed by admin
+* *2017-09-26 17:25:26* -- Attributes Changed by admin
+* *2017-09-26 17:25:18* -- Attributes Changed by admin
+* *2017-09-26 17:25:07* -- Attributes Changed by admin
+* *2017-09-26 17:24:58* -- Attributes Changed by admin
+* *2017-09-26 17:24:46* -- Attributes Changed by admin
+* *2017-09-26 17:20:21* -- Associated with Environment <a href='javascript:SwitchDisplay("en122");'><b>Uptime Testing</b></a> by admin
+* *2017-09-26 17:20:15* -- Associated with Environment <a href='javascript:SwitchDisplay("en123");'><b>Uptime Production</b></a> by admin
+* *2017-09-26 17:19:58* -- Added to Environment <a href='javascript:SwitchDisplay("en123");'><b>Uptime Production</b></a> by admin
+* *2017-09-26 17:19:58* -- Added to Environment <a href='javascript:SwitchDisplay("en123");'><b>Uptime Production</b></a> by admin
+* *2017-09-26 17:19:58* -- Added to Environment <a href='javascript:SwitchDisplay("en123");'><b>Uptime Production</b></a> by admin
+* *2017-09-26 17:19:58* -- Added to Environment <a href='javascript:SwitchDisplay("en123");'><b>Uptime Production</b></a> by admin
+* *2017-09-26 17:19:58* -- Added to Environment <a href='javascript:SwitchDisplay("en123");'><b>Uptime Production</b></a> by admin
+* *2017-09-26 17:19:58* -- Added to Environment <a href='javascript:SwitchDisplay("en123");'><b>Uptime Production</b></a> by admin
+* *2017-09-26 17:19:58* -- Added to Environment <a href='javascript:SwitchDisplay("en123");'><b>Uptime Production</b></a> by admin
+* *2017-09-26 17:19:58* -- Added to Environment <a href='javascript:SwitchDisplay("en123");'><b>Uptime Production</b></a> by admin
+* *2017-09-26 17:19:58* -- Servers <a href='javascript:SwitchDisplay("se131");'><b>tomcat10</b></a>, <a href='javascript:SwitchDisplay("se132");'><b>tomcat11</b></a>, <a href='javascript:SwitchDisplay("se133");'><b>tomcat12</b></a>, <a href='javascript:SwitchDisplay("se134");'><b>tomcat13</b></a>, <a href='javascript:SwitchDisplay("se135");'><b>tomcat14</b></a>, <a href='javascript:SwitchDisplay("se128");'><b>tomcat7</b></a>, <a href='javascript:SwitchDisplay("se129");'><b>tomcat8</b></a>, <a href='javascript:SwitchDisplay("se130");'><b>tomcat9</b></a> Added to Environment by admin
+* *2017-09-26 17:19:23* -- Added to Environment <a href='javascript:SwitchDisplay("en122");'><b>Uptime Testing</b></a> by admin
+* *2017-09-26 17:19:23* -- Added to Environment <a href='javascript:SwitchDisplay("en122");'><b>Uptime Testing</b></a> by admin
+* *2017-09-26 17:19:23* -- Added to Environment <a href='javascript:SwitchDisplay("en122");'><b>Uptime Testing</b></a> by admin
+* *2017-09-26 17:19:23* -- Added to Environment <a href='javascript:SwitchDisplay("en122");'><b>Uptime Testing</b></a> by admin
+* *2017-09-26 17:19:23* -- Servers <a href='javascript:SwitchDisplay("se123");'><b>tomcat3</b></a>, <a href='javascript:SwitchDisplay("se124");'><b>tomcat4</b></a>, <a href='javascript:SwitchDisplay("se126");'><b>tomcat5</b></a>, <a href='javascript:SwitchDisplay("se127");'><b>tomcat6</b></a> Added to Environment by admin
+* *2017-09-26 17:18:33* -- Server <a href='javascript:SwitchDisplay("se124");'><b>tomcat4</b></a> Removed from Environment by admin
+* *2017-09-26 17:18:33* -- Removed from Environment <a href='javascript:SwitchDisplay("en120");'><b>Uptime Integration</b></a> by admin
+* *2017-09-26 17:18:30* -- Removed from Environment <a href='javascript:SwitchDisplay("en120");'><b>Uptime Integration</b></a> by admin
+* *2017-09-26 17:18:30* -- Server <a href='javascript:SwitchDisplay("se123");'><b>tomcat3</b></a> Removed from Environment by admin
+* *2017-09-26 17:17:50* -- Modified: Name, Base Directory, Hostname, Credentials by admin
+* *2017-09-26 17:17:31* -- Modified: Name, Base Directory, Hostname, Credentials by admin
+* *2017-09-26 17:17:11* -- Modified: Name, Base Directory, Hostname, Credentials by admin
+* *2017-09-26 17:16:55* -- Modified: Name, Base Directory, Hostname, Credentials by admin
+* *2017-09-26 17:16:40* -- Modified: Name, Base Directory, Hostname, Credentials by admin
+* *2017-09-26 17:16:22* -- Modified: Name, Base Directory, Hostname, Credentials by admin
+* *2017-09-26 17:16:02* -- Modified: Name by admin
+* *2017-09-26 17:15:55* -- Modified: Base Directory, Hostname, Credentials by admin
+* *2017-09-26 17:15:09* -- Modified: Name, Base Directory, Hostname, Credentials by admin
+* *2017-09-26 17:14:24* -- Moved from domain Integration to domain Testing by admin
+* *2017-09-26 17:14:22* -- Moved from domain Integration to domain Testing by admin
+* *2017-09-26 17:14:14* -- Modified: Name, Base Directory, Hostname, Credentials by admin
+* *2017-09-26 17:07:10* -- Modified: Name, Base Directory, Hostname, Credentials by admin
+* *2017-09-26 13:55:00* --Deployment succeeded to Uptime Dev #963
+* *2017-09-26 13:46:37* -- Deployment failed to Uptime Dev #962
+* *2017-09-26 13:43:43* -- Deployment failed to Uptime Dev #961
+* *2017-09-26 13:39:00* -- Deployment failed to Uptime Dev #960
+* *2017-09-26 13:37:16* -- Deployment failed to Uptime Dev #959
+* *2017-09-26 13:10:20* -- Deployment failed to Uptime Dev #958
+* *2017-09-26 13:09:24* -- Deployment failed to Uptime Integration #957
 * *2017-09-22 15:05:01* -- Created new version by admin
 * *2017-09-22 13:02:18* -- Attributes Changed by admin
 * *2017-09-22 13:02:08* -- Attributes Changed by admin
