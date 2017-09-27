@@ -35,20 +35,20 @@ Application Version Uptime War for Tomcat is currently in the GLOBAL.My Pipeline
 * *2017-09-26 17:24:46* -- Attributes Changed by admin
 * *2017-09-26 17:20:21* -- Associated with Environment <a href='javascript:SwitchDisplay("en122");'><b>Uptime Testing</b></a> by admin
 * *2017-09-26 17:20:15* -- Associated with Environment <a href='javascript:SwitchDisplay("en123");'><b>Uptime Production</b></a> by admin
-* *2017-09-26 17:19:58* -- Added to Environment <a href='javascript:SwitchDisplay("en123");'><b>Uptime Production</b></a> by admin
-* *2017-09-26 17:19:58* -- Added to Environment <a href='javascript:SwitchDisplay("en123");'><b>Uptime Production</b></a> by admin
-* *2017-09-26 17:19:58* -- Added to Environment <a href='javascript:SwitchDisplay("en123");'><b>Uptime Production</b></a> by admin
-* *2017-09-26 17:19:58* -- Added to Environment <a href='javascript:SwitchDisplay("en123");'><b>Uptime Production</b></a> by admin
-* *2017-09-26 17:19:58* -- Added to Environment <a href='javascript:SwitchDisplay("en123");'><b>Uptime Production</b></a> by admin
-* *2017-09-26 17:19:58* -- Added to Environment <a href='javascript:SwitchDisplay("en123");'><b>Uptime Production</b></a> by admin
-* *2017-09-26 17:19:58* -- Added to Environment <a href='javascript:SwitchDisplay("en123");'><b>Uptime Production</b></a> by admin
-* *2017-09-26 17:19:58* -- Added to Environment <a href='javascript:SwitchDisplay("en123");'><b>Uptime Production</b></a> by admin
 * *2017-09-26 17:19:58* -- Servers <a href='javascript:SwitchDisplay("se131");'><b>tomcat10</b></a>, <a href='javascript:SwitchDisplay("se132");'><b>tomcat11</b></a>, <a href='javascript:SwitchDisplay("se133");'><b>tomcat12</b></a>, <a href='javascript:SwitchDisplay("se134");'><b>tomcat13</b></a>, <a href='javascript:SwitchDisplay("se135");'><b>tomcat14</b></a>, <a href='javascript:SwitchDisplay("se128");'><b>tomcat7</b></a>, <a href='javascript:SwitchDisplay("se129");'><b>tomcat8</b></a>, <a href='javascript:SwitchDisplay("se130");'><b>tomcat9</b></a> Added to Environment by admin
-* *2017-09-26 17:19:23* -- Added to Environment <a href='javascript:SwitchDisplay("en122");'><b>Uptime Testing</b></a> by admin
+* *2017-09-26 17:19:58* -- Added to Environment <a href='javascript:SwitchDisplay("en123");'><b>Uptime Production</b></a> by admin
+* *2017-09-26 17:19:58* -- Added to Environment <a href='javascript:SwitchDisplay("en123");'><b>Uptime Production</b></a> by admin
+* *2017-09-26 17:19:58* -- Added to Environment <a href='javascript:SwitchDisplay("en123");'><b>Uptime Production</b></a> by admin
+* *2017-09-26 17:19:58* -- Added to Environment <a href='javascript:SwitchDisplay("en123");'><b>Uptime Production</b></a> by admin
+* *2017-09-26 17:19:58* -- Added to Environment <a href='javascript:SwitchDisplay("en123");'><b>Uptime Production</b></a> by admin
+* *2017-09-26 17:19:58* -- Added to Environment <a href='javascript:SwitchDisplay("en123");'><b>Uptime Production</b></a> by admin
+* *2017-09-26 17:19:58* -- Added to Environment <a href='javascript:SwitchDisplay("en123");'><b>Uptime Production</b></a> by admin
+* *2017-09-26 17:19:58* -- Added to Environment <a href='javascript:SwitchDisplay("en123");'><b>Uptime Production</b></a> by admin
 * *2017-09-26 17:19:23* -- Added to Environment <a href='javascript:SwitchDisplay("en122");'><b>Uptime Testing</b></a> by admin
 * *2017-09-26 17:19:23* -- Added to Environment <a href='javascript:SwitchDisplay("en122");'><b>Uptime Testing</b></a> by admin
 * *2017-09-26 17:19:23* -- Added to Environment <a href='javascript:SwitchDisplay("en122");'><b>Uptime Testing</b></a> by admin
 * *2017-09-26 17:19:23* -- Servers <a href='javascript:SwitchDisplay("se123");'><b>tomcat3</b></a>, <a href='javascript:SwitchDisplay("se124");'><b>tomcat4</b></a>, <a href='javascript:SwitchDisplay("se126");'><b>tomcat5</b></a>, <a href='javascript:SwitchDisplay("se127");'><b>tomcat6</b></a> Added to Environment by admin
+* *2017-09-26 17:19:23* -- Added to Environment <a href='javascript:SwitchDisplay("en122");'><b>Uptime Testing</b></a> by admin
 * *2017-09-26 17:18:33* -- Server <a href='javascript:SwitchDisplay("se124");'><b>tomcat4</b></a> Removed from Environment by admin
 * *2017-09-26 17:18:33* -- Removed from Environment <a href='javascript:SwitchDisplay("en120");'><b>Uptime Integration</b></a> by admin
 * *2017-09-26 17:18:30* -- Removed from Environment <a href='javascript:SwitchDisplay("en120");'><b>Uptime Integration</b></a> by admin
@@ -180,6 +180,65 @@ Application Version Uptime War for Tomcat is currently in the GLOBAL.My Pipeline
 * *2017-09-20 16:39:36* -- Removed Component <a href='javascript:SwitchDisplay("co395");'><b>ansible_nginx_debops</b></a> by admin
 * *2017-09-20 16:39:33* -- Removed Component <a href='javascript:SwitchDisplay("co1742");'><b>Uptime Install</b></a> by admin
 * *2017-09-20 14:46:39* -- Added Component <a href='javascript:SwitchDisplay("co395");'><b>ansible_nginx_debops</b></a> by admin
+* *2017-06-23 12:58:28* --Deployment succeeded to Linux Tomcat #754
+* *2017-06-23 12:54:46* --Deployment succeeded to AWS Dev #753
+* *2017-06-23 12:22:53* --Deployment succeeded to Linux Tomcat #752
+* *2017-06-23 12:11:15* --Deployment succeeded to Linux Tomcat #751
+* *2017-06-23 12:06:53* --Deployment succeeded to AWS Dev #750
+* *2017-06-23 11:55:57* --Deployment succeeded to AWS Dev #749
+* *2017-06-22 10:00:35* --Deployment succeeded to Linux Tomcat #748
+* *2017-06-22 10:00:24* -- Added to Environment <a href='javascript:SwitchDisplay("en116");'><b>Linux Tomcat</b></a> by admin
+* *2017-06-22 10:00:24* -- Server <a href='javascript:SwitchDisplay("se117");'><b>redhat72</b></a> Added to Environment by admin
+* *2017-06-22 09:57:43* --Deployment succeeded to Linux Tomcat #747
+* *2017-06-22 09:56:30* --Deployment succeeded to AWS Dev #746
+* *2017-06-22 09:55:20* -- Deployment failed to AWS Dev #745
+* *2017-06-22 09:54:06* -- Deployment failed to AWS Dev #744
+* *2017-06-22 09:45:01* -- Associated with Environment <a href='javascript:SwitchDisplay("en116");'><b>Linux Tomcat</b></a> by admin
+* *2017-06-22 09:42:31* -- Modified: Credentials by admin
+* *2017-06-22 09:41:33* -- Modified:  by admin
+* *2017-06-22 09:17:25* --Deployment succeeded to AWS Dev #743
+* *2017-06-22 09:16:50* -- Modified: Component Types by admin
+* *2017-06-22 09:09:59* --Deployment succeeded to AWS Dev #742
+* *2017-06-22 09:05:40* --Deployment succeeded to AWS Dev #741
+* *2017-06-22 09:03:37* --Deployment succeeded to AWS Dev #740
+* *2017-06-22 09:01:44* --Deployment succeeded to AWS Dev #739
+* *2017-06-21 16:17:52* --Deployment succeeded to AWS Dev #738
+* *2017-06-21 16:15:44* --Deployment succeeded to AWS Dev #737
+* *2017-06-21 16:15:01* --Deployment succeeded to AWS Dev #736
+* *2017-06-21 16:13:40* -- Deployment failed to AWS Dev #735
+* *2017-06-21 15:39:52* --Deployment succeeded to AWS Dev #734
+* *2017-06-21 15:38:36* -- Deployment failed to AWS Dev #733
+* *2017-06-21 15:36:10* --Deployment succeeded to AWS Dev #732
+* *2017-06-21 15:29:01* -- Deployment failed to AWS Dev #731
+* *2017-06-21 15:27:47* --Deployment succeeded to AWS Dev #730
+* *2017-06-21 15:26:53* -- Deployment failed to AWS Dev #729
+* *2017-06-21 15:21:12* -- Added Component <a href='javascript:SwitchDisplay("co1742");'><b>Uptime Install</b></a> by admin
+* *2017-06-21 15:05:53* --Deployment succeeded to AWS Dev #728
+* *2017-06-21 14:55:59* --Deployment succeeded to AWS Dev #727
+* *2017-06-21 14:53:46* --Deployment succeeded to AWS Dev #726
+* *2017-06-21 14:52:38* --Deployment succeeded to AWS Dev #725
+* *2017-06-21 14:52:01* -- Deployment failed to AWS Dev #724
+* *2017-06-21 14:49:25* --Deployment succeeded to AWS Dev #723
+* *2017-06-21 14:48:07* -- Attributes Changed by admin
+* *2017-06-21 14:47:06* --Deployment succeeded to AWS Dev #722
+* *2017-06-21 14:45:12* --Deployment succeeded to AWS Dev #721
+* *2017-06-21 14:36:26* --Deployment succeeded to AWS Dev #720
+* *2017-06-21 14:34:35* --Deployment succeeded to AWS Dev #719
+* *2017-06-21 14:21:29* -- Attributes Changed by admin
+* *2017-06-21 14:21:20* -- Attributes Changed by admin
+* *2017-06-21 14:06:59* --Deployment succeeded to AWS Dev #718
+* *2017-06-21 14:05:31* --Deployment succeeded to AWS Dev #717
+* *2017-06-21 14:03:46* --Deployment succeeded to AWS Dev #716
+* *2017-06-21 14:02:04* -- Attributes Changed by admin
+* *2017-06-21 14:01:55* -- Attributes Changed by admin
+* *2017-06-21 14:01:00* -- Attributes Changed by admin
+* *2017-06-21 13:32:51* --Deployment succeeded to AWS Dev #715
+* *2017-06-21 11:54:50* --Deployment succeeded to AWS Dev #714
+* *2017-06-21 11:54:42* -- Associated with Environment <a href='javascript:SwitchDisplay("en115");'><b>AWS Dev</b></a> by admin
+* *2017-06-21 11:54:26* -- Server <a href='javascript:SwitchDisplay("se116");'><b>AWS Dev</b></a> Added to Environment by admin
+* *2017-06-21 11:54:26* -- Added to Environment <a href='javascript:SwitchDisplay("en115");'><b>AWS Dev</b></a> by admin
+* *2017-06-21 11:52:53* -- Added Component <a href='javascript:SwitchDisplay("co1741");'><b>Uptime</b></a> by admin
+* *2017-06-21 11:52:38* -- Created by admin
 ## Components
 * WebAppRunner Built by [WebApp-Runner #3](http://rocket:28080/job/WebApp-Runner/3)
 * Uptime Built by [Uptime War #28](http://rocket:28080/job/Uptime%20War/28)
