@@ -9,6 +9,7 @@ Application Version Uptime War for Tomcat;4 is currently in the GLOBAL.My Pipeli
 - [ ] Approve
 - [ ] Reject
 ### History
+* *09/27/2017 15:30* --Deployment succeeded to Uptime Dev #1035
 * *09/27/2017 14:24* --Deployment succeeded to Uptime Dev #995
 * *09/27/2017 14:21* --Deployment succeeded to Uptime Dev #994
 * *09/27/2017 14:18* --Deployment succeeded to Uptime Dev #993
@@ -19,4 +20,4 @@ Application Version Uptime War for Tomcat;4 is currently in the GLOBAL.My Pipeli
 * *09/27/2017 13:46* -- Created by admin
 ## Components
 * WebAppRunner;1 Built by [WebApp-Runner #3](http://rocket:28080/job/WebApp-Runner/3)
-* Uptime;4 Built by [Uptime War #44](http://rocket:28080/job/Uptime%20War/44)
+* Uptime;4 Built by [Uptime War #45](http://rocket:28080/job/Uptime%20War/45)
