@@ -9,6 +9,7 @@ Application Version Uptime War for Tomcat;2 is currently in the GLOBAL.My Pipeli
 - [X] Approve
 - [ ] Reject
 ### History
+* *09/27/2017 16:44* --Deployment succeeded to Uptime Production #1051
 * *09/27/2017 13:30* -- Moved to Domain "Production": 
  by admin
 * *09/27/2017 13:30* -- Moved to Domain "Testing": 
