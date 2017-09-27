@@ -270,5 +270,5 @@ Application Version Uptime War for Tomcat is currently in the GLOBAL.My Pipeline
 * *06/21/2017 11:52* -- Added Component <a href='javascript:SwitchDisplay("co1741");'><b>Uptime</b></a> by admin
 * *06/21/2017 11:52* -- Created by admin
 ## Components
-* WebAppRunner Built by [WebApp-Runner #3](http://rocket:28080/job/WebApp-Runner/3)
+* Tomcat-WebAppRunner Built by [WebApp-Runner #3](http://rocket:28080/job/WebApp-Runner/3)
 * Uptime Built by [Uptime War #28](http://rocket:28080/job/Uptime%20War/28)
