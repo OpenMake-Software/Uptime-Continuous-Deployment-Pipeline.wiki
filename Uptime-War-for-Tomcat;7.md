@@ -9,6 +9,7 @@ Application Version Uptime War for Tomcat;7 is currently in the GLOBAL.My Pipeli
 - [X] Approve
 - [ ] Reject
 ### History
+* *09/28/2017 09:33* -- Added to Release <a href='javascript:SwitchDisplay("rl120");'><b>CRM-2</b></a> by dev1
 * *09/28/2017 08:46* --Deployment succeeded to Uptime Production #1061
 * *09/27/2017 17:14* --Deployment succeeded to Uptime Production #1059
 * *09/27/2017 17:14* -- Moved to Domain "Production": 
