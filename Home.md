@@ -8,4 +8,4 @@
 * [Uptime War for Tomcat;6](Uptime-War-for-Tomcat;6) in GLOBAL.My Pipeline.Production is approved in Development by admin at 2017-09-27 16:54:28
 * [Uptime War for Tomcat;7](Uptime-War-for-Tomcat;7) in GLOBAL.My Pipeline.Production is approved in Development by admin at 2017-09-27 17:11:39
 * [Uptime War for Tomcat;8](Uptime-War-for-Tomcat;8) in GLOBAL.My Pipeline.Production is approved in Development by admin at 2017-09-28 10:39:11
-* [Uptime War for Tomcat;9](Uptime-War-for-Tomcat;9) in GLOBAL.My Pipeline.Integration is approved in Development by admin at 2017-09-29 11:47:22
+* [Uptime War for Tomcat;9](Uptime-War-for-Tomcat;9) in GLOBAL.My Pipeline.Testing is approved in Development by admin at 2017-09-29 11:47:22
