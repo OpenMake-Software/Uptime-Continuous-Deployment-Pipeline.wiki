@@ -1,3 +1,4 @@
+```
 INFO:&nbsp;Starting&nbsp;deployment&nbsp;#751
 INFO:&nbsp;Deploying&nbsp;Application&nbsp;"Uptime&nbsp;War&nbsp;for&nbsp;Tomcat"&nbsp;into&nbsp;Environment&nbsp;"Linux&nbsp;Tomcat"
 WARNING:&nbsp;component&nbsp;1742&nbsp;'Uptime&nbsp;Install'&nbsp;is&nbsp;not&nbsp;associated&nbsp;with&nbsp;any&nbsp;servers
@@ -10,3 +11,4 @@ INFO:&nbsp;Item&nbsp;"Uptime&nbsp;War&nbsp;File":&nbsp;Checked&nbsp;out&nbsp;1&n
 INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime&nbsp;to&nbsp;Server&nbsp;redhat72
 INFO:&nbsp;Deployed&nbsp;File&nbsp;uptime.war&nbsp;->&nbsp;redhat72:/var/lib/tomcat/webapps\uptime.war
 INFO:&nbsp;Time&nbsp;taken&nbsp;0.060000&nbsp;seconds
+```

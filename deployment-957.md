@@ -1,3 +1,4 @@
+```
 INFO:&nbsp;Starting&nbsp;deployment&nbsp;#957
 INFO:&nbsp;Deploying&nbsp;Application&nbsp;"Uptime&nbsp;War&nbsp;for&nbsp;Tomcat"&nbsp;into&nbsp;Environment&nbsp;"Uptime&nbsp;Integration"
 INFO:&nbsp;Deploying&nbsp;Component&nbsp;WebAppRunner
@@ -23,3 +24,4 @@ Failed&nbsp;to&nbsp;create&nbsp;Target&nbsp;Directory&nbsp;"/tmp/tomcat1"<br/>
 Exception&nbsp;at&nbsp;line&nbsp;0:&nbsp;dmtransfer&nbsp;did&nbsp;not&nbsp;execute&nbsp;successfully<br/>
 Stacktrace:<br/>&nbsp;&nbsp;&nbsp;&nbsp;server&nbsp;tomcat2<br/>&nbsp;&nbsp;&nbsp;&nbsp;dropzone&nbsp;3<br/>&nbsp;&nbsp;&nbsp;&nbsp;deploy&nbsp;<br/>&nbsp;&nbsp;&nbsp;&nbsp;component&nbsp;WebAppRunner<br/>&nbsp;&nbsp;&nbsp;&nbsp;application&nbsp;Uptime&nbsp;War&nbsp;for&nbsp;Tomcat<br/>&nbsp;&nbsp;&nbsp;&nbsp;avloop<br/>&nbsp;&nbsp;&nbsp;&nbsp;application&nbsp;Uptime&nbsp;War&nbsp;for&nbsp;Tomcat<br/>&nbsp;&nbsp;&nbsp;&nbsp;environment&nbsp;Uptime&nbsp;Integration<br/>&nbsp;&nbsp;&nbsp;&nbsp;global<br/>
 INFO:&nbsp;Time&nbsp;taken&nbsp;0.140000&nbsp;seconds
+```

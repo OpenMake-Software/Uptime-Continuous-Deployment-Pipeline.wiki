@@ -1,3 +1,4 @@
+```
 INFO:&nbsp;Starting&nbsp;deployment&nbsp;#920
 INFO:&nbsp;Deploying&nbsp;Application&nbsp;"Uptime&nbsp;War&nbsp;for&nbsp;Tomcat"&nbsp;into&nbsp;Environment&nbsp;"Redhat-local"
 INFO:&nbsp;Deploying&nbsp;Component&nbsp;WebAppRunner
@@ -12,3 +13,4 @@ INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime&nbsp;to&nbsp;Server&nbsp;voltron
 INFO:&nbsp;Deployed&nbsp;File&nbsp;uptime.war&nbsp;->&nbsp;voltron:/tmp/uptime.war
 /tmp/140737415302464.rsp:&nbsp;line&nbsp;3:&nbsp;15575&nbsp;Terminated&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/opt/deployhub/engine/lib/sshexec&nbsp;-t&nbsp;-m&nbsp;"192.168.3.117"&nbsp;-port&nbsp;0&nbsp;-syn&nbsp;-usr&nbsp;"steve"&nbsp;-pw&nbsp;'1lbear'&nbsp;'/tmp/webapp-runner.sh'&nbsp;'start'&nbsp;'5050'&nbsp;'/tmp/uptime.war'&nbsp;>&nbsp;/tmp/140737415302464.dat&nbsp;2>&1<br/>
 INFO:&nbsp;Time&nbsp;taken&nbsp;0.140000&nbsp;seconds
+```

@@ -1,3 +1,4 @@
+```
 INFO:&nbsp;Starting&nbsp;deployment&nbsp;#745
 INFO:&nbsp;Deploying&nbsp;Application&nbsp;"Uptime&nbsp;War&nbsp;for&nbsp;Tomcat"&nbsp;into&nbsp;Environment&nbsp;"AWS&nbsp;Dev"
 INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime&nbsp;Install
@@ -12,3 +13,4 @@ INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime&nbsp;to&nbsp;Server&nbsp;AWS&nbs
 INFO:&nbsp;Deployed&nbsp;File&nbsp;uptime.war&nbsp;->&nbsp;AWS&nbsp;Dev:/tmp/aws\uptime.war
 Exception&nbsp;at&nbsp;line&nbsp;3&nbsp;of&nbsp;"action89402.dm":&nbsp;&nbsp;&nbsp;if&nbsp;(${environment.name}&nbsp;&nbsp;=>>>=<<<&nbsp;&nbsp;"AWS&nbsp;Dev")&nbsp;{<br/>syntax&nbsp;error,&nbsp;unexpected&nbsp;'='<br/>
 INFO:&nbsp;Time&nbsp;taken&nbsp;0.070000&nbsp;seconds
+```

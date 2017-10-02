@@ -1,3 +1,4 @@
+```
 INFO:&nbsp;Starting&nbsp;deployment&nbsp;#1068
 INFO:&nbsp;Deploying&nbsp;Application&nbsp;"Uptime&nbsp;War&nbsp;for&nbsp;Tomcat;6"&nbsp;into&nbsp;Environment&nbsp;"Uptime&nbsp;Production"
 INFO:&nbsp;Deploying&nbsp;Component&nbsp;Tomcat-WebAppRunner;1
@@ -75,3 +76,4 @@ INFO:&nbsp;Deployed&nbsp;File&nbsp;uptime.war&nbsp;->&nbsp;tomcat12:/tmp/tomcat1
 Sarting&nbsp;up&nbsp;/tmp/tomcat12/uptime.war&nbsp;on&nbsp;port&nbsp;45555&nbsp;on&nbsp;Node&nbsp;Production-52<BR/>PID=29089<BR/>
 INFO:&nbsp;Completed&nbsp;Parallel&nbsp;Deployment
 INFO:&nbsp;Time&nbsp;taken&nbsp;0.380000&nbsp;seconds
+```

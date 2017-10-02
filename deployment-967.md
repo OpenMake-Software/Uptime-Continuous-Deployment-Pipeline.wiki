@@ -1,3 +1,4 @@
+```
 INFO:&nbsp;Starting&nbsp;deployment&nbsp;#967
 INFO:&nbsp;Deploying&nbsp;Application&nbsp;"Uptime&nbsp;War&nbsp;for&nbsp;Tomcat;2"&nbsp;into&nbsp;Environment&nbsp;"Uptime&nbsp;Integration"
 INFO:&nbsp;Deploying&nbsp;Component&nbsp;WebAppRunner;1
@@ -23,3 +24,4 @@ INFO:&nbsp;Deployed&nbsp;File&nbsp;uptime.war&nbsp;->&nbsp;tomcat1:/tmp/tomcat1/
 INFO:&nbsp;Deployed&nbsp;File&nbsp;uptime.war&nbsp;->&nbsp;tomcat2:/tmp/tomcat2/uptime.war
 Sarting&nbsp;up&nbsp;/tmp/tomcat1/uptime.war&nbsp;on&nbsp;port&nbsp;45555&nbsp;on&nbsp;Node<BR/>PID=3151<BR/>
 Sarting&nbsp;up&nbsp;/tmp/tomcat2/uptime.war&nbsp;on&nbsp;port&nbsp;45555&nbsp;on&nbsp;Node<BR/>PID=3178<BR/>
+```

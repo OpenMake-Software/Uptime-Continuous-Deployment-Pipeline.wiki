@@ -1,3 +1,4 @@
+```
 INFO:&nbsp;Starting&nbsp;deployment&nbsp;#927
 INFO:&nbsp;Deploying&nbsp;Application&nbsp;"Uptime&nbsp;War&nbsp;for&nbsp;Tomcat"&nbsp;into&nbsp;Environment&nbsp;"AWS&nbsp;Dev"
 INFO:&nbsp;Deploying&nbsp;Component&nbsp;WebAppRunner
@@ -12,3 +13,4 @@ INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime&nbsp;to&nbsp;Server&nbsp;AWS&nbs
 INFO:&nbsp;Deployed&nbsp;File&nbsp;uptime.war&nbsp;->&nbsp;AWS&nbsp;Dev:/tmp/aws/uptime.war
 Sarting&nbsp;up&nbsp;/tmp/aws/uptime.war&nbsp;on&nbsp;port<BR/>PID=20836<BR/>
 INFO:&nbsp;Time&nbsp;taken&nbsp;0.130000&nbsp;seconds
+```

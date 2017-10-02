@@ -1,3 +1,4 @@
+```
 INFO:&nbsp;Starting&nbsp;deployment&nbsp;#928
 INFO:&nbsp;Deploying&nbsp;Application&nbsp;"Uptime&nbsp;War&nbsp;for&nbsp;Tomcat"&nbsp;into&nbsp;Environment&nbsp;"Redhat-local"
 INFO:&nbsp;Deploying&nbsp;Component&nbsp;WebAppRunner
@@ -18,3 +19,4 @@ INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime&nbsp;to&nbsp;Server&nbsp;tomcat1
 INFO:&nbsp;Deployed&nbsp;File&nbsp;uptime.war&nbsp;->&nbsp;tomcat1:/tmp/tomcat1/uptime.war
 Sarting&nbsp;up&nbsp;/tmp/tomcat1/uptime.war&nbsp;on&nbsp;port&nbsp;5151<BR/>PID=7590<BR/>
 INFO:&nbsp;Time&nbsp;taken&nbsp;0.120000&nbsp;seconds
+```

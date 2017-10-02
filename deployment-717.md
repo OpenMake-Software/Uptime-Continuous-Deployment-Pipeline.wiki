@@ -1,3 +1,4 @@
+```
 INFO:&nbsp;Starting&nbsp;deployment&nbsp;#717
 INFO:&nbsp;Deploying&nbsp;Application&nbsp;"Uptime&nbsp;War&nbsp;for&nbsp;Tomcat"&nbsp;into&nbsp;Environment&nbsp;"AWS&nbsp;Dev"
 INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime
@@ -7,3 +8,4 @@ INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime&nbsp;to&nbsp;Server&nbsp;AWS&nbs
 INFO:&nbsp;Deployed&nbsp;File&nbsp;uptime.war&nbsp;->&nbsp;AWS&nbsp;Dev:/tmp/aws\uptime.war
 upload&nbsp;failed:&nbsp;../aws/uptime.war&nbsp;to&nbsp;s3://s3-storage/uptime.war&nbsp;Unable&nbsp;to&nbsp;locate&nbsp;credentials<br/>
 INFO:&nbsp;Time&nbsp;taken&nbsp;0.050000&nbsp;seconds
+```

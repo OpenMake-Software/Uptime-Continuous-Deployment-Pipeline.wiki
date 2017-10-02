@@ -1,3 +1,4 @@
+```
 INFO:&nbsp;Starting&nbsp;deployment&nbsp;#732
 INFO:&nbsp;Deploying&nbsp;Application&nbsp;"Uptime&nbsp;War&nbsp;for&nbsp;Tomcat"&nbsp;into&nbsp;Environment&nbsp;"AWS&nbsp;Dev"
 WARNING:&nbsp;component&nbsp;1742&nbsp;'Uptime&nbsp;Install'&nbsp;is&nbsp;not&nbsp;associated&nbsp;with&nbsp;any&nbsp;servers
@@ -14,3 +15,4 @@ Completed&nbsp;147.3&nbsp;KiB/147.3&nbsp;KiB&nbsp;(143.5&nbsp;KiB/s)&nbsp;with&n
 upload:&nbsp;../aws/uptime.war&nbsp;to&nbsp;s3://s3-storage/uptime.war&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br/>
 {<br/>&nbsp;&nbsp;&nbsp;&nbsp;"deploymentId":&nbsp;"d-X15FVA83N"<br/>}<br/>
 INFO:&nbsp;Time&nbsp;taken&nbsp;0.080000&nbsp;seconds
+```

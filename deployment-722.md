@@ -1,3 +1,4 @@
+```
 INFO:&nbsp;Starting&nbsp;deployment&nbsp;#722
 INFO:&nbsp;Deploying&nbsp;Application&nbsp;"Uptime&nbsp;War&nbsp;for&nbsp;Tomcat"&nbsp;into&nbsp;Environment&nbsp;"AWS&nbsp;Dev"
 INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime
@@ -9,3 +10,4 @@ Completed&nbsp;147.3&nbsp;KiB/147.3&nbsp;KiB&nbsp;(150.8&nbsp;KiB/s)&nbsp;with&n
 upload:&nbsp;../aws/uptime.war&nbsp;to&nbsp;s3://s3-storage/uptime.war&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br/>
 <br/>--s3-location&nbsp;must&nbsp;specify&nbsp;bucket,&nbsp;key&nbsp;and&nbsp;bundleType.<br/>
 INFO:&nbsp;Time&nbsp;taken&nbsp;0.050000&nbsp;seconds
+```

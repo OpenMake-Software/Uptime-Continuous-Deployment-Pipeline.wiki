@@ -1,3 +1,4 @@
+```
 INFO:&nbsp;Starting&nbsp;deployment&nbsp;#926
 INFO:&nbsp;Deploying&nbsp;Application&nbsp;"Uptime&nbsp;War&nbsp;for&nbsp;Tomcat"&nbsp;into&nbsp;Environment&nbsp;"Redhat-local"
 INFO:&nbsp;Deploying&nbsp;Component&nbsp;WebAppRunner
@@ -13,3 +14,4 @@ INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime&nbsp;to&nbsp;Server&nbsp;voltron
 INFO:&nbsp;Deployed&nbsp;File&nbsp;uptime.war&nbsp;->&nbsp;voltron:/tmp/uptime.war
 Sarting&nbsp;up&nbsp;/tmp/uptime.war&nbsp;on&nbsp;port&nbsp;5050<BR/>PID=7157<BR/>
 INFO:&nbsp;Time&nbsp;taken&nbsp;0.120000&nbsp;seconds
+```
