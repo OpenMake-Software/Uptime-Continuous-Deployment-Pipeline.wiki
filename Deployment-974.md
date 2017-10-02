@@ -1,27 +1,27 @@
 ```
-INFO:&nbsp;Starting&nbsp;deployment&nbsp;#974
-INFO:&nbsp;Deploying&nbsp;Application&nbsp;"Uptime&nbsp;War&nbsp;for&nbsp;Tomcat;2"&nbsp;into&nbsp;Environment&nbsp;"Uptime&nbsp;Integration"
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;WebAppRunner;1
-INFO:&nbsp;Checked&nbsp;out&nbsp;/job//WebApp-Runner/3/artifact/webapp-runner.jar;0
-INFO:&nbsp;Item&nbsp;"WebAppRunner&nbsp;Jar":&nbsp;Checked&nbsp;out&nbsp;1&nbsp;file(s)&nbsp;from&nbsp;repository&nbsp;"Global&nbsp;Jenkins&nbsp;Repo"
-INFO:&nbsp;Starting&nbsp;Sequential&nbsp;Deployment&nbsp;of&nbsp;Component&nbsp;WebAppRunner;1
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;WebAppRunner;1&nbsp;to&nbsp;Server&nbsp;tomcat2
-INFO:&nbsp;Deployed&nbsp;File&nbsp;webapp-runner.jar&nbsp;->&nbsp;tomcat2:/tmp/tomcat2/webapp-runner.jar
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;WebAppRunner;1&nbsp;to&nbsp;Server&nbsp;tomcat1
-INFO:&nbsp;Deployed&nbsp;File&nbsp;webapp-runner.jar&nbsp;->&nbsp;tomcat1:/tmp/tomcat1/webapp-runner.jar
-INFO:&nbsp;Completed&nbsp;Parallel&nbsp;Deployment
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime;2
-INFO:&nbsp;Checked&nbsp;out&nbsp;/job//Uptime&nbsp;War/32/artifact/uptime.war;0
-INFO:&nbsp;Item&nbsp;"Uptime&nbsp;War&nbsp;File":&nbsp;Checked&nbsp;out&nbsp;1&nbsp;file(s)&nbsp;from&nbsp;repository&nbsp;"Global&nbsp;Jenkins&nbsp;Repo"
-INFO:&nbsp;Starting&nbsp;Sequential&nbsp;Deployment&nbsp;of&nbsp;Component&nbsp;Uptime;2
-Shutting&nbsp;down&nbsp;/tmp/tomcat2/webapp-runner.jar&nbsp;on&nbsp;port&nbsp;45555&nbsp;on&nbsp;Node<BR/>
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime;2&nbsp;to&nbsp;Server&nbsp;tomcat2
-INFO:&nbsp;Deployed&nbsp;File&nbsp;uptime.war&nbsp;->&nbsp;tomcat2:/tmp/tomcat2/uptime.war
-Sarting&nbsp;up&nbsp;/tmp/tomcat2/uptime.war&nbsp;on&nbsp;port&nbsp;45555&nbsp;on&nbsp;Node<BR/>PID=3893<BR/>
-Shutting&nbsp;down&nbsp;/tmp/tomcat1/webapp-runner.jar&nbsp;on&nbsp;port&nbsp;45555&nbsp;on&nbsp;Node<BR/>
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime;2&nbsp;to&nbsp;Server&nbsp;tomcat1
-INFO:&nbsp;Deployed&nbsp;File&nbsp;uptime.war&nbsp;->&nbsp;tomcat1:/tmp/tomcat1/uptime.war
-Sarting&nbsp;up&nbsp;/tmp/tomcat1/uptime.war&nbsp;on&nbsp;port&nbsp;45555&nbsp;on&nbsp;Node<BR/>PID=3825<BR/>
-INFO:&nbsp;Completed&nbsp;Parallel&nbsp;Deployment
-INFO:&nbsp;Time&nbsp;taken&nbsp;0.130000&nbsp;seconds
+INFO: Starting deployment #974
+INFO: Deploying Application "Uptime War for Tomcat;2" into Environment "Uptime Integration"
+INFO: Deploying Component WebAppRunner;1
+INFO: Checked out /job//WebApp-Runner/3/artifact/webapp-runner.jar;0
+INFO: Item "WebAppRunner Jar": Checked out 1 file(s) from repository "Global Jenkins Repo"
+INFO: Starting Sequential Deployment of Component WebAppRunner;1
+INFO: Deploying Component WebAppRunner;1 to Server tomcat2
+INFO: Deployed File webapp-runner.jar -> tomcat2:/tmp/tomcat2/webapp-runner.jar
+INFO: Deploying Component WebAppRunner;1 to Server tomcat1
+INFO: Deployed File webapp-runner.jar -> tomcat1:/tmp/tomcat1/webapp-runner.jar
+INFO: Completed Parallel Deployment
+INFO: Deploying Component Uptime;2
+INFO: Checked out /job//Uptime War/32/artifact/uptime.war;0
+INFO: Item "Uptime War File": Checked out 1 file(s) from repository "Global Jenkins Repo"
+INFO: Starting Sequential Deployment of Component Uptime;2
+Shutting down /tmp/tomcat2/webapp-runner.jar on port 45555 on Node<BR/>
+INFO: Deploying Component Uptime;2 to Server tomcat2
+INFO: Deployed File uptime.war -> tomcat2:/tmp/tomcat2/uptime.war
+Sarting up /tmp/tomcat2/uptime.war on port 45555 on Node<BR/>PID=3893<BR/>
+Shutting down /tmp/tomcat1/webapp-runner.jar on port 45555 on Node<BR/>
+INFO: Deploying Component Uptime;2 to Server tomcat1
+INFO: Deployed File uptime.war -> tomcat1:/tmp/tomcat1/uptime.war
+Sarting up /tmp/tomcat1/uptime.war on port 45555 on Node<BR/>PID=3825<BR/>
+INFO: Completed Parallel Deployment
+INFO: Time taken 0.130000 seconds
 ```

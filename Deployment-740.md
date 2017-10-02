@@ -1,22 +1,22 @@
 ```
-INFO:&nbsp;Starting&nbsp;deployment&nbsp;#740
-INFO:&nbsp;Deploying&nbsp;Application&nbsp;"Uptime&nbsp;War&nbsp;for&nbsp;Tomcat"&nbsp;into&nbsp;Environment&nbsp;"AWS&nbsp;Dev"
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime&nbsp;Install
-INFO:&nbsp;Checked&nbsp;out&nbsp;/job//Uptime&nbsp;War/18/artifact/appspec.yml;0
-INFO:&nbsp;Item&nbsp;"Uptime&nbsp;CodeDeploy&nbsp;Install&nbsp;App&nbsp;Spec":&nbsp;Checked&nbsp;out&nbsp;1&nbsp;file(s)&nbsp;from&nbsp;repository&nbsp;"Global&nbsp;Jenkins&nbsp;Repo"
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime&nbsp;Install&nbsp;to&nbsp;Server&nbsp;AWS&nbsp;Dev
-INFO:&nbsp;Deployed&nbsp;File&nbsp;appspec.yml&nbsp;->&nbsp;AWS&nbsp;Dev:/tmp/aws\appspec.yml
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime
-INFO:&nbsp;Checked&nbsp;out&nbsp;/job//Uptime&nbsp;War/18/artifact/uptime.war;0
-INFO:&nbsp;Item&nbsp;"Uptime&nbsp;War&nbsp;File":&nbsp;Checked&nbsp;out&nbsp;1&nbsp;file(s)&nbsp;from&nbsp;repository&nbsp;"Global&nbsp;Jenkins&nbsp;Repo"
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime&nbsp;to&nbsp;Server&nbsp;AWS&nbsp;Dev
-INFO:&nbsp;Deployed&nbsp;File&nbsp;uptime.war&nbsp;->&nbsp;AWS&nbsp;Dev:/tmp/aws\uptime.war
+INFO: Starting deployment #740
+INFO: Deploying Application "Uptime War for Tomcat" into Environment "AWS Dev"
+INFO: Deploying Component Uptime Install
+INFO: Checked out /job//Uptime War/18/artifact/appspec.yml;0
+INFO: Item "Uptime CodeDeploy Install App Spec": Checked out 1 file(s) from repository "Global Jenkins Repo"
+INFO: Deploying Component Uptime Install to Server AWS Dev
+INFO: Deployed File appspec.yml -> AWS Dev:/tmp/aws\appspec.yml
+INFO: Deploying Component Uptime
+INFO: Checked out /job//Uptime War/18/artifact/uptime.war;0
+INFO: Item "Uptime War File": Checked out 1 file(s) from repository "Global Jenkins Repo"
+INFO: Deploying Component Uptime to Server AWS Dev
+INFO: Deployed File uptime.war -> AWS Dev:/tmp/aws\uptime.war
 DIR=/tmp/aws<br/>
-/tmp/aws<br/>&nbsp;&nbsp;adding:&nbsp;appspec.yml&nbsp;(deflated&nbsp;12%)<br/>&nbsp;&nbsp;adding:&nbsp;uptime.war
-&nbsp;(deflated&nbsp;2%)<br/>&nbsp;&nbsp;adding:&nbsp;u.zip
-&nbsp;(stored&nbsp;0%)<br/>
-Completed&nbsp;147.3&nbsp;KiB/147.3&nbsp;KiB&nbsp;(133.0&nbsp;KiB/s)&nbsp;with&nbsp;1&nbsp;file(s)&nbsp;remaining
-upload:&nbsp;../aws/uptime.war&nbsp;to&nbsp;s3://s3-storage/uptime.war&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br/>
-{<br/>&nbsp;&nbsp;&nbsp;&nbsp;"deploymentId":&nbsp;"d-K69CYLQ3N"<br/>}<br/>
-INFO:&nbsp;Time&nbsp;taken&nbsp;0.090000&nbsp;seconds
+/tmp/aws<br/>  adding: appspec.yml (deflated 12%)<br/>  adding: uptime.war
+ (deflated 2%)<br/>  adding: u.zip
+ (stored 0%)<br/>
+Completed 147.3 KiB/147.3 KiB (133.0 KiB/s) with 1 file(s) remaining
+upload: ../aws/uptime.war to s3://s3-storage/uptime.war             <br/>
+{<br/>    "deploymentId": "d-K69CYLQ3N"<br/>}<br/>
+INFO: Time taken 0.090000 seconds
 ```

@@ -1,11 +1,11 @@
 ```
-INFO:&nbsp;Starting&nbsp;deployment&nbsp;#716
-INFO:&nbsp;Deploying&nbsp;Application&nbsp;"Uptime&nbsp;War&nbsp;for&nbsp;Tomcat"&nbsp;into&nbsp;Environment&nbsp;"AWS&nbsp;Dev"
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime
-INFO:&nbsp;Checked&nbsp;out&nbsp;/job//Uptime&nbsp;War/12/artifact/uptime.war;0
-INFO:&nbsp;Item&nbsp;"Uptime&nbsp;War&nbsp;File":&nbsp;Checked&nbsp;out&nbsp;1&nbsp;file(s)&nbsp;from&nbsp;repository&nbsp;"Global&nbsp;Jenkins&nbsp;Repo"
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime&nbsp;to&nbsp;Server&nbsp;AWS&nbsp;Dev
-INFO:&nbsp;Deployed&nbsp;File&nbsp;uptime.war&nbsp;->&nbsp;AWS&nbsp;Dev:/tmp/aws\uptime.war
-<br/>Unknown&nbsp;options:&nbsp;<br/>
-INFO:&nbsp;Time&nbsp;taken&nbsp;0.040000&nbsp;seconds
+INFO: Starting deployment #716
+INFO: Deploying Application "Uptime War for Tomcat" into Environment "AWS Dev"
+INFO: Deploying Component Uptime
+INFO: Checked out /job//Uptime War/12/artifact/uptime.war;0
+INFO: Item "Uptime War File": Checked out 1 file(s) from repository "Global Jenkins Repo"
+INFO: Deploying Component Uptime to Server AWS Dev
+INFO: Deployed File uptime.war -> AWS Dev:/tmp/aws\uptime.war
+<br/>Unknown options: <br/>
+INFO: Time taken 0.040000 seconds
 ```

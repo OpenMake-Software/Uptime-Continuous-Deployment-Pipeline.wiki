@@ -1,12 +1,12 @@
 ```
-INFO:&nbsp;Starting&nbsp;deployment&nbsp;#944
-INFO:&nbsp;Deploying&nbsp;Application&nbsp;"Uptime&nbsp;War&nbsp;for&nbsp;Tomcat;1"&nbsp;into&nbsp;Environment&nbsp;"Uptime&nbsp;Integration"
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;WebAppRunner;1
-INFO:&nbsp;Checked&nbsp;out&nbsp;/job//WebApp-Runner/3/artifact/webapp-runner.jar;0
-INFO:&nbsp;Item&nbsp;"WebAppRunner&nbsp;Jar":&nbsp;Checked&nbsp;out&nbsp;1&nbsp;file(s)&nbsp;from&nbsp;repository&nbsp;"Global&nbsp;Jenkins&nbsp;Repo"
-INFO:&nbsp;Starting&nbsp;Parallel&nbsp;Deployment&nbsp;of&nbsp;Component&nbsp;WebAppRunner;1
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;WebAppRunner;1&nbsp;to&nbsp;Server&nbsp;tomcat1
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;WebAppRunner;1&nbsp;to&nbsp;Server&nbsp;tomcat2
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;WebAppRunner;1&nbsp;to&nbsp;Server&nbsp;tomcat4
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;WebAppRunner;1&nbsp;to&nbsp;Server&nbsp;tomcat3
+INFO: Starting deployment #944
+INFO: Deploying Application "Uptime War for Tomcat;1" into Environment "Uptime Integration"
+INFO: Deploying Component WebAppRunner;1
+INFO: Checked out /job//WebApp-Runner/3/artifact/webapp-runner.jar;0
+INFO: Item "WebAppRunner Jar": Checked out 1 file(s) from repository "Global Jenkins Repo"
+INFO: Starting Parallel Deployment of Component WebAppRunner;1
+INFO: Deploying Component WebAppRunner;1 to Server tomcat1
+INFO: Deploying Component WebAppRunner;1 to Server tomcat2
+INFO: Deploying Component WebAppRunner;1 to Server tomcat4
+INFO: Deploying Component WebAppRunner;1 to Server tomcat3
 ```

@@ -1,16 +1,16 @@
 ```
-INFO:&nbsp;Starting&nbsp;deployment&nbsp;#920
-INFO:&nbsp;Deploying&nbsp;Application&nbsp;"Uptime&nbsp;War&nbsp;for&nbsp;Tomcat"&nbsp;into&nbsp;Environment&nbsp;"Redhat-local"
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;WebAppRunner
-INFO:&nbsp;Checked&nbsp;out&nbsp;/job//WebApp-Runner/3/artifact/webapp-runner.jar;0
-INFO:&nbsp;Item&nbsp;"WebAppRunner&nbsp;Jar":&nbsp;Checked&nbsp;out&nbsp;1&nbsp;file(s)&nbsp;from&nbsp;repository&nbsp;"Global&nbsp;Jenkins&nbsp;Repo"
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;WebAppRunner&nbsp;to&nbsp;Server&nbsp;voltron
-INFO:&nbsp;Deployed&nbsp;File&nbsp;webapp-runner.jar&nbsp;->&nbsp;voltron:/tmp/webapp-runner.jar
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime
-INFO:&nbsp;Checked&nbsp;out&nbsp;/job//Uptime&nbsp;War/26/artifact/uptime.war;0
-INFO:&nbsp;Item&nbsp;"Uptime&nbsp;War&nbsp;File":&nbsp;Checked&nbsp;out&nbsp;1&nbsp;file(s)&nbsp;from&nbsp;repository&nbsp;"Global&nbsp;Jenkins&nbsp;Repo"
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime&nbsp;to&nbsp;Server&nbsp;voltron
-INFO:&nbsp;Deployed&nbsp;File&nbsp;uptime.war&nbsp;->&nbsp;voltron:/tmp/uptime.war
-/tmp/140737415302464.rsp:&nbsp;line&nbsp;3:&nbsp;15575&nbsp;Terminated&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/opt/deployhub/engine/lib/sshexec&nbsp;-t&nbsp;-m&nbsp;"192.168.3.117"&nbsp;-port&nbsp;0&nbsp;-syn&nbsp;-usr&nbsp;"steve"&nbsp;-pw&nbsp;'1lbear'&nbsp;'/tmp/webapp-runner.sh'&nbsp;'start'&nbsp;'5050'&nbsp;'/tmp/uptime.war'&nbsp;>&nbsp;/tmp/140737415302464.dat&nbsp;2>&1<br/>
-INFO:&nbsp;Time&nbsp;taken&nbsp;0.140000&nbsp;seconds
+INFO: Starting deployment #920
+INFO: Deploying Application "Uptime War for Tomcat" into Environment "Redhat-local"
+INFO: Deploying Component WebAppRunner
+INFO: Checked out /job//WebApp-Runner/3/artifact/webapp-runner.jar;0
+INFO: Item "WebAppRunner Jar": Checked out 1 file(s) from repository "Global Jenkins Repo"
+INFO: Deploying Component WebAppRunner to Server voltron
+INFO: Deployed File webapp-runner.jar -> voltron:/tmp/webapp-runner.jar
+INFO: Deploying Component Uptime
+INFO: Checked out /job//Uptime War/26/artifact/uptime.war;0
+INFO: Item "Uptime War File": Checked out 1 file(s) from repository "Global Jenkins Repo"
+INFO: Deploying Component Uptime to Server voltron
+INFO: Deployed File uptime.war -> voltron:/tmp/uptime.war
+/tmp/140737415302464.rsp: line 3: 15575 Terminated              /opt/deployhub/engine/lib/sshexec -t -m "192.168.3.117" -port 0 -syn -usr "steve" -pw '1lbear' '/tmp/webapp-runner.sh' 'start' '5050' '/tmp/uptime.war' > /tmp/140737415302464.dat 2>&1<br/>
+INFO: Time taken 0.140000 seconds
 ```

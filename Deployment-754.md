@@ -1,14 +1,14 @@
 ```
-INFO:&nbsp;Starting&nbsp;deployment&nbsp;#754
-INFO:&nbsp;Deploying&nbsp;Application&nbsp;"Uptime&nbsp;War&nbsp;for&nbsp;Tomcat"&nbsp;into&nbsp;Environment&nbsp;"Linux&nbsp;Tomcat"
-WARNING:&nbsp;component&nbsp;1742&nbsp;'Uptime&nbsp;Install'&nbsp;is&nbsp;not&nbsp;associated&nbsp;with&nbsp;any&nbsp;servers
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime&nbsp;Install
-INFO:&nbsp;Checked&nbsp;out&nbsp;/job//Uptime&nbsp;War/20/artifact/appspec.yml;0
-INFO:&nbsp;Item&nbsp;"Uptime&nbsp;CodeDeploy&nbsp;Install&nbsp;App&nbsp;Spec":&nbsp;Checked&nbsp;out&nbsp;1&nbsp;file(s)&nbsp;from&nbsp;repository&nbsp;"Global&nbsp;Jenkins&nbsp;Repo"
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime
-INFO:&nbsp;Checked&nbsp;out&nbsp;/job//Uptime&nbsp;War/20/artifact/uptime.war;0
-INFO:&nbsp;Item&nbsp;"Uptime&nbsp;War&nbsp;File":&nbsp;Checked&nbsp;out&nbsp;1&nbsp;file(s)&nbsp;from&nbsp;repository&nbsp;"Global&nbsp;Jenkins&nbsp;Repo"
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime&nbsp;to&nbsp;Server&nbsp;redhat72
-INFO:&nbsp;Deployed&nbsp;File&nbsp;uptime.war&nbsp;->&nbsp;redhat72:/var/lib/tomcat/webapps\uptime.war
-INFO:&nbsp;Time&nbsp;taken&nbsp;0.050000&nbsp;seconds
+INFO: Starting deployment #754
+INFO: Deploying Application "Uptime War for Tomcat" into Environment "Linux Tomcat"
+WARNING: component 1742 'Uptime Install' is not associated with any servers
+INFO: Deploying Component Uptime Install
+INFO: Checked out /job//Uptime War/20/artifact/appspec.yml;0
+INFO: Item "Uptime CodeDeploy Install App Spec": Checked out 1 file(s) from repository "Global Jenkins Repo"
+INFO: Deploying Component Uptime
+INFO: Checked out /job//Uptime War/20/artifact/uptime.war;0
+INFO: Item "Uptime War File": Checked out 1 file(s) from repository "Global Jenkins Repo"
+INFO: Deploying Component Uptime to Server redhat72
+INFO: Deployed File uptime.war -> redhat72:/var/lib/tomcat/webapps\uptime.war
+INFO: Time taken 0.050000 seconds
 ```

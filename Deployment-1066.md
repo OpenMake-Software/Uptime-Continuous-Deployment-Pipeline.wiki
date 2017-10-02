@@ -1,78 +1,78 @@
 ```
-INFO:&nbsp;Starting&nbsp;deployment&nbsp;#1066
-INFO:&nbsp;Deploying&nbsp;Application&nbsp;"Uptime&nbsp;War&nbsp;for&nbsp;Tomcat;8"&nbsp;into&nbsp;Environment&nbsp;"Uptime&nbsp;Production"
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;Tomcat-WebAppRunner;1
-INFO:&nbsp;Checked&nbsp;out&nbsp;/job//WebApp-Runner/3/artifact/webapp-runner.jar;0
-INFO:&nbsp;Item&nbsp;"WebAppRunner&nbsp;Jar":&nbsp;Checked&nbsp;out&nbsp;1&nbsp;file(s)&nbsp;from&nbsp;repository&nbsp;"Global&nbsp;Jenkins&nbsp;Repo"
-INFO:&nbsp;Starting&nbsp;Sequential&nbsp;Deployment&nbsp;of&nbsp;Component&nbsp;Tomcat-WebAppRunner;1
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;Tomcat-WebAppRunner;1&nbsp;to&nbsp;Server&nbsp;tomcat7
-INFO:&nbsp;Deployed&nbsp;File&nbsp;webapp-runner.jar&nbsp;->&nbsp;tomcat7:/tmp/tomcat7/webapp-runner.jar
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;Tomcat-WebAppRunner;1&nbsp;to&nbsp;Server&nbsp;tomcat14
-INFO:&nbsp;Deployed&nbsp;File&nbsp;webapp-runner.jar&nbsp;->&nbsp;tomcat14:/tmp/tomcat14/webapp-runner.jar
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;Tomcat-WebAppRunner;1&nbsp;to&nbsp;Server&nbsp;tomcat8
-INFO:&nbsp;Deployed&nbsp;File&nbsp;webapp-runner.jar&nbsp;->&nbsp;tomcat8:/tmp/tomcat8/webapp-runner.jar
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;Tomcat-WebAppRunner;1&nbsp;to&nbsp;Server&nbsp;tomcat10
-INFO:&nbsp;Deployed&nbsp;File&nbsp;webapp-runner.jar&nbsp;->&nbsp;tomcat10:/tmp/tomcat10/webapp-runner.jar
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;Tomcat-WebAppRunner;1&nbsp;to&nbsp;Server&nbsp;tomcat13
-INFO:&nbsp;Deployed&nbsp;File&nbsp;webapp-runner.jar&nbsp;->&nbsp;tomcat13:/tmp/tomcat13/webapp-runner.jar
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;Tomcat-WebAppRunner;1&nbsp;to&nbsp;Server&nbsp;tomcat9
-INFO:&nbsp;Deployed&nbsp;File&nbsp;webapp-runner.jar&nbsp;->&nbsp;tomcat9:/tmp/tomcat9/webapp-runner.jar
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;Tomcat-WebAppRunner;1&nbsp;to&nbsp;Server&nbsp;tomcat11
-INFO:&nbsp;Deployed&nbsp;File&nbsp;webapp-runner.jar&nbsp;->&nbsp;tomcat11:/tmp/tomcat11/webapp-runner.jar
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;Tomcat-WebAppRunner;1&nbsp;to&nbsp;Server&nbsp;tomcat12
-INFO:&nbsp;Deployed&nbsp;File&nbsp;webapp-runner.jar&nbsp;->&nbsp;tomcat12:/tmp/tomcat12/webapp-runner.jar
-INFO:&nbsp;Completed&nbsp;Parallel&nbsp;Deployment
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime;8
-INFO:&nbsp;Checked&nbsp;out&nbsp;/job//Uptime&nbsp;War/55/artifact/uptime.war;0
-INFO:&nbsp;Item&nbsp;"Uptime&nbsp;War&nbsp;File":&nbsp;Checked&nbsp;out&nbsp;1&nbsp;file(s)&nbsp;from&nbsp;repository&nbsp;"Global&nbsp;Jenkins&nbsp;Repo"
-INFO:&nbsp;Starting&nbsp;Parallel&nbsp;Deployment&nbsp;of&nbsp;Component&nbsp;Uptime;8
-INFO:&nbsp;Re
-INFO:&nbsp;Removing&nbsp;Component&nbsp;Uptime;7&nbsp;from&nbsp;Server&nbsp;tomcat13
-INFO:&nbsp;Removing&nbsp;Component&nbsp;Uptime;7&nbsp;from&nbsp;Server&nbsp;tomcat7
-INFO:&nbsp;Removing&nbsp;Component&nbsp;Uptime;7&nbsp;from&nbsp;Server&nbsp;tomcat9
-INFO:&nbsp;Removing&nbsp;Component&nbsp;Uptime;7&nbsp;from&nbsp;Server&nbsp;tomcat8
-INFO:&nbsp;Removing&nbsp;Component&nbsp;Uptime;7&nbsp;from&nbsp;Server&nbsp;tomcat10
-INFO:&nbsp;Removing&nbsp;Component&nbsp;Uptime;7&nbsp;from&nbsp;Server&nbsp;tomcat12
-INFO:&nbsp;Removing&nbsp;Component&nbsp;Uptime;7&nbsp;from&nbsp;Server&nbsp;tomcat11
-INFO:&nbsp;Removed&nbsp;file&nbsp;/tmp/tomcat12/uptime.war
-INFO:&nbsp;Removed&nbsp;file&nbsp;/tmp/tomcat8/uptime.war
-INFO:&nbsp;Removed&nbsp;file&nbsp;/tmp/tomcat11/uptime.war
-INFO:&nbsp;Removed&nbsp;file&nbsp;/tmp/tomcat9/uptime.war
-INFO:&nbsp;Removed&nbsp;file&nbsp;/tmp/tomcat13/uptime.war
-INFO:&nbsp;Removed&nbsp;file&nbsp;/tmp/tomcat10/uptime.war
-INFO:&nbsp;Removed&nbsp;file&nbsp;/tmp/tomcat14/uptime.war
-INFO:&nbsp;Removed&nbsp;file&nbsp;/tmp/tomcat7/uptime.war
-Shutting&nbsp;down&nbsp;/tmp/tomcat8/webapp-runner.jar&nbsp;on&nbsp;port&nbsp;45555&nbsp;on&nbsp;Node&nbsp;Production-55<BR/>
-Shutting&nbsp;down&nbsp;/tmp/tomcat11/webapp-runner.jar&nbsp;on&nbsp;port&nbsp;45555&nbsp;on&nbsp;Node&nbsp;Production-55<BR/>
-Shutting&nbsp;down&nbsp;/tmp/tomcat14/webapp-runner.jar&nbsp;on&nbsp;port&nbsp;45555&nbsp;on&nbsp;Node&nbsp;Production-55<BR/>
-Shutting&nbsp;down&nbsp;/tmp/tomcat7/webapp-runner.jar&nbsp;on&nbsp;port&nbsp;45555&nbsp;on&nbsp;Node&nbsp;Production-55<BR/>
-Shutting&nbsp;down&nbsp;/tmp/tomcat9/webapp-runner.jar&nbsp;on&nbsp;port&nbsp;45555&nbsp;on&nbsp;Node&nbsp;Production-55<BR/>
-Shutting&nbsp;down&nbsp;/tmp/tomcat13/webapp-runner.jar&nbsp;on&nbsp;port&nbsp;45555&nbsp;on&nbsp;Node&nbsp;Production-55<BR/>
-Shutting&nbsp;down&nbsp;/tmp/tomcat10/webapp-runner.jar&nbsp;on&nbsp;port&nbsp;45555&nbsp;on&nbsp;Node&nbsp;Production-55<BR/>
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime;8&nbsp;to&nbsp;Server&nbsp;tomcat8
-Shutting&nbsp;down&nbsp;/tmp/tomcat12/webapp-runner.jar&nbsp;on&nbsp;port&nbsp;45555&nbsp;on&nbsp;Node&nbsp;Production-55<BR/>
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime;8&nbsp;to&nbsp;Server&nbsp;tomcat11
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime;8&nbsp;to&nbsp;Server&nbsp;tomcat14
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime;8&nbsp;to&nbsp;Server&nbsp;tomcat13
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime;8&nbsp;to&nbsp;Server&nbsp;tomcat7
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime;8&nbsp;to&nbsp;Server&nbsp;tomcat9
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime;8&nbsp;to&nbsp;Server&nbsp;tomcat10
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime;8&nbsp;to&nbsp;Server&nbsp;tomcat12
-INFO:&nbsp;Deployed&nbsp;File&nbsp;uptime.war&nbsp;->&nbsp;tomcat11:/tmp/tomcat11/uptime.war
-INFO:&nbsp;Deployed&nbsp;File&nbsp;uptime.war&nbsp;->&nbsp;tomcat12:/tmp/tomcat12/uptime.war
-INFO:&nbsp;Deployed&nbsp;File&nbsp;uptime.war&nbsp;->&nbsp;tomcat7:/tmp/tomcat7/uptime.war
-INFO:&nbsp;Deployed&nbsp;File&nbsp;uptime.war&nbsp;->&nbsp;tomcat8:/tmp/tomcat8/uptime.war
-INFO:&nbsp;Deployed&nbsp;File&nbsp;uptime.war&nbsp;->&nbsp;tomcat13:/tmp/tomcat13/uptime.war
-INFO:&nbsp;Deployed&nbsp;File&nbsp;uptime.war&nbsp;->&nbsp;tomcat9:/tmp/tomcat9/uptime.war
-INFO:&nbsp;Deployed&nbsp;File&nbsp;uptime.war&nbsp;->&nbsp;tomcat10:/tmp/tomcat10/uptime.war
-INFO:&nbsp;Deployed&nbsp;File&nbsp;uptime.war&nbsp;->&nbsp;tomcat14:/tmp/tomcat14/uptime.war
-Sarting&nbsp;up&nbsp;/tmp/tomcat11/uptime.war&nbsp;on&nbsp;port&nbsp;45555&nbsp;on&nbsp;Node&nbsp;Production-55<BR/>PID=28556<BR/>
-Sarting&nbsp;up&nbsp;/tmp/tomcat8/uptime.war&nbsp;on&nbsp;port&nbsp;45555&nbsp;on&nbsp;Node&nbsp;Production-55<BR/>PID=28580<BR/>
-Sarting&nbsp;up&nbsp;/tmp/tomcat14/uptime.war&nbsp;on&nbsp;port&nbsp;45555&nbsp;on&nbsp;Node&nbsp;Production-55<BR/>PID=28536<BR/>
-Sarting&nbsp;up&nbsp;/tmp/tomcat9/uptime.war&nbsp;on&nbsp;port&nbsp;45555&nbsp;on&nbsp;Node&nbsp;Production-55<BR/>PID=28398<BR/>
-Sarting&nbsp;up&nbsp;/tmp/tomcat12/uptime.war&nbsp;on&nbsp;port&nbsp;45555&nbsp;on&nbsp;Node&nbsp;Production-55<BR/>PID=28714<BR/>
-Sarting&nbsp;up&nbsp;/tmp/tomcat13/uptime.war&nbsp;on&nbsp;port&nbsp;45555&nbsp;on&nbsp;Node&nbsp;Production-55<BR/>PID=28147<BR/>
-Sarting&nbsp;up&nbsp;/tmp/tomcat10/uptime.war&nbsp;on&nbsp;port&nbsp;45555&nbsp;on&nbsp;Node&nbsp;Production-55<BR/>PID=29084<BR/>
-INFO:&nbsp;Completed&nbsp;Parallel&nbsp;Deployment
-INFO:&nbsp;Time&nbsp;taken&nbsp;0.400000&nbsp;seconds
+INFO: Starting deployment #1066
+INFO: Deploying Application "Uptime War for Tomcat;8" into Environment "Uptime Production"
+INFO: Deploying Component Tomcat-WebAppRunner;1
+INFO: Checked out /job//WebApp-Runner/3/artifact/webapp-runner.jar;0
+INFO: Item "WebAppRunner Jar": Checked out 1 file(s) from repository "Global Jenkins Repo"
+INFO: Starting Sequential Deployment of Component Tomcat-WebAppRunner;1
+INFO: Deploying Component Tomcat-WebAppRunner;1 to Server tomcat7
+INFO: Deployed File webapp-runner.jar -> tomcat7:/tmp/tomcat7/webapp-runner.jar
+INFO: Deploying Component Tomcat-WebAppRunner;1 to Server tomcat14
+INFO: Deployed File webapp-runner.jar -> tomcat14:/tmp/tomcat14/webapp-runner.jar
+INFO: Deploying Component Tomcat-WebAppRunner;1 to Server tomcat8
+INFO: Deployed File webapp-runner.jar -> tomcat8:/tmp/tomcat8/webapp-runner.jar
+INFO: Deploying Component Tomcat-WebAppRunner;1 to Server tomcat10
+INFO: Deployed File webapp-runner.jar -> tomcat10:/tmp/tomcat10/webapp-runner.jar
+INFO: Deploying Component Tomcat-WebAppRunner;1 to Server tomcat13
+INFO: Deployed File webapp-runner.jar -> tomcat13:/tmp/tomcat13/webapp-runner.jar
+INFO: Deploying Component Tomcat-WebAppRunner;1 to Server tomcat9
+INFO: Deployed File webapp-runner.jar -> tomcat9:/tmp/tomcat9/webapp-runner.jar
+INFO: Deploying Component Tomcat-WebAppRunner;1 to Server tomcat11
+INFO: Deployed File webapp-runner.jar -> tomcat11:/tmp/tomcat11/webapp-runner.jar
+INFO: Deploying Component Tomcat-WebAppRunner;1 to Server tomcat12
+INFO: Deployed File webapp-runner.jar -> tomcat12:/tmp/tomcat12/webapp-runner.jar
+INFO: Completed Parallel Deployment
+INFO: Deploying Component Uptime;8
+INFO: Checked out /job//Uptime War/55/artifact/uptime.war;0
+INFO: Item "Uptime War File": Checked out 1 file(s) from repository "Global Jenkins Repo"
+INFO: Starting Parallel Deployment of Component Uptime;8
+INFO: Re
+INFO: Removing Component Uptime;7 from Server tomcat13
+INFO: Removing Component Uptime;7 from Server tomcat7
+INFO: Removing Component Uptime;7 from Server tomcat9
+INFO: Removing Component Uptime;7 from Server tomcat8
+INFO: Removing Component Uptime;7 from Server tomcat10
+INFO: Removing Component Uptime;7 from Server tomcat12
+INFO: Removing Component Uptime;7 from Server tomcat11
+INFO: Removed file /tmp/tomcat12/uptime.war
+INFO: Removed file /tmp/tomcat8/uptime.war
+INFO: Removed file /tmp/tomcat11/uptime.war
+INFO: Removed file /tmp/tomcat9/uptime.war
+INFO: Removed file /tmp/tomcat13/uptime.war
+INFO: Removed file /tmp/tomcat10/uptime.war
+INFO: Removed file /tmp/tomcat14/uptime.war
+INFO: Removed file /tmp/tomcat7/uptime.war
+Shutting down /tmp/tomcat8/webapp-runner.jar on port 45555 on Node Production-55<BR/>
+Shutting down /tmp/tomcat11/webapp-runner.jar on port 45555 on Node Production-55<BR/>
+Shutting down /tmp/tomcat14/webapp-runner.jar on port 45555 on Node Production-55<BR/>
+Shutting down /tmp/tomcat7/webapp-runner.jar on port 45555 on Node Production-55<BR/>
+Shutting down /tmp/tomcat9/webapp-runner.jar on port 45555 on Node Production-55<BR/>
+Shutting down /tmp/tomcat13/webapp-runner.jar on port 45555 on Node Production-55<BR/>
+Shutting down /tmp/tomcat10/webapp-runner.jar on port 45555 on Node Production-55<BR/>
+INFO: Deploying Component Uptime;8 to Server tomcat8
+Shutting down /tmp/tomcat12/webapp-runner.jar on port 45555 on Node Production-55<BR/>
+INFO: Deploying Component Uptime;8 to Server tomcat11
+INFO: Deploying Component Uptime;8 to Server tomcat14
+INFO: Deploying Component Uptime;8 to Server tomcat13
+INFO: Deploying Component Uptime;8 to Server tomcat7
+INFO: Deploying Component Uptime;8 to Server tomcat9
+INFO: Deploying Component Uptime;8 to Server tomcat10
+INFO: Deploying Component Uptime;8 to Server tomcat12
+INFO: Deployed File uptime.war -> tomcat11:/tmp/tomcat11/uptime.war
+INFO: Deployed File uptime.war -> tomcat12:/tmp/tomcat12/uptime.war
+INFO: Deployed File uptime.war -> tomcat7:/tmp/tomcat7/uptime.war
+INFO: Deployed File uptime.war -> tomcat8:/tmp/tomcat8/uptime.war
+INFO: Deployed File uptime.war -> tomcat13:/tmp/tomcat13/uptime.war
+INFO: Deployed File uptime.war -> tomcat9:/tmp/tomcat9/uptime.war
+INFO: Deployed File uptime.war -> tomcat10:/tmp/tomcat10/uptime.war
+INFO: Deployed File uptime.war -> tomcat14:/tmp/tomcat14/uptime.war
+Sarting up /tmp/tomcat11/uptime.war on port 45555 on Node Production-55<BR/>PID=28556<BR/>
+Sarting up /tmp/tomcat8/uptime.war on port 45555 on Node Production-55<BR/>PID=28580<BR/>
+Sarting up /tmp/tomcat14/uptime.war on port 45555 on Node Production-55<BR/>PID=28536<BR/>
+Sarting up /tmp/tomcat9/uptime.war on port 45555 on Node Production-55<BR/>PID=28398<BR/>
+Sarting up /tmp/tomcat12/uptime.war on port 45555 on Node Production-55<BR/>PID=28714<BR/>
+Sarting up /tmp/tomcat13/uptime.war on port 45555 on Node Production-55<BR/>PID=28147<BR/>
+Sarting up /tmp/tomcat10/uptime.war on port 45555 on Node Production-55<BR/>PID=29084<BR/>
+INFO: Completed Parallel Deployment
+INFO: Time taken 0.400000 seconds
 ```

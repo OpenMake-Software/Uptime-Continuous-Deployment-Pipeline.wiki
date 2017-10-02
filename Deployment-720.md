@@ -1,13 +1,13 @@
 ```
-INFO:&nbsp;Starting&nbsp;deployment&nbsp;#720
-INFO:&nbsp;Deploying&nbsp;Application&nbsp;"Uptime&nbsp;War&nbsp;for&nbsp;Tomcat"&nbsp;into&nbsp;Environment&nbsp;"AWS&nbsp;Dev"
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime
-INFO:&nbsp;Checked&nbsp;out&nbsp;/job//Uptime&nbsp;War/12/artifact/uptime.war;0
-INFO:&nbsp;Item&nbsp;"Uptime&nbsp;War&nbsp;File":&nbsp;Checked&nbsp;out&nbsp;1&nbsp;file(s)&nbsp;from&nbsp;repository&nbsp;"Global&nbsp;Jenkins&nbsp;Repo"
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime&nbsp;to&nbsp;Server&nbsp;AWS&nbsp;Dev
-INFO:&nbsp;Deployed&nbsp;File&nbsp;uptime.war&nbsp;->&nbsp;AWS&nbsp;Dev:/tmp/aws\uptime.war
-Completed&nbsp;147.3&nbsp;KiB/147.3&nbsp;KiB&nbsp;(131.1&nbsp;KiB/s)&nbsp;with&nbsp;1&nbsp;file(s)&nbsp;remaining
-upload:&nbsp;../aws/uptime.war&nbsp;to&nbsp;s3://s3-storage/uptime.war&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br/>
-<br/>Error&nbsp;parsing&nbsp;parameter&nbsp;'--s3-location':&nbsp;Expected:&nbsp;'=',&nbsp;received:&nbsp;':'&nbsp;for&nbsp;input:<br/>s3://s3-storage//tmp/aws/uptime.war<br/>&nbsp;&nbsp;^<br/>
-INFO:&nbsp;Time&nbsp;taken&nbsp;0.040000&nbsp;seconds
+INFO: Starting deployment #720
+INFO: Deploying Application "Uptime War for Tomcat" into Environment "AWS Dev"
+INFO: Deploying Component Uptime
+INFO: Checked out /job//Uptime War/12/artifact/uptime.war;0
+INFO: Item "Uptime War File": Checked out 1 file(s) from repository "Global Jenkins Repo"
+INFO: Deploying Component Uptime to Server AWS Dev
+INFO: Deployed File uptime.war -> AWS Dev:/tmp/aws\uptime.war
+Completed 147.3 KiB/147.3 KiB (131.1 KiB/s) with 1 file(s) remaining
+upload: ../aws/uptime.war to s3://s3-storage/uptime.war             <br/>
+<br/>Error parsing parameter '--s3-location': Expected: '=', received: ':' for input:<br/>s3://s3-storage//tmp/aws/uptime.war<br/>  ^<br/>
+INFO: Time taken 0.040000 seconds
 ```

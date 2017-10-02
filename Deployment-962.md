@@ -1,14 +1,14 @@
 ```
-INFO:&nbsp;Starting&nbsp;deployment&nbsp;#962
-INFO:&nbsp;Deploying&nbsp;Application&nbsp;"Uptime&nbsp;War&nbsp;for&nbsp;Tomcat"&nbsp;into&nbsp;Environment&nbsp;"Uptime&nbsp;Dev"
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;WebAppRunner
-INFO:&nbsp;Checked&nbsp;out&nbsp;/job//WebApp-Runner/3/artifact/webapp-runner.jar;0
-INFO:&nbsp;Item&nbsp;"WebAppRunner&nbsp;Jar":&nbsp;Checked&nbsp;out&nbsp;1&nbsp;file(s)&nbsp;from&nbsp;repository&nbsp;"Global&nbsp;Jenkins&nbsp;Repo"
-INFO:&nbsp;Removing&nbsp;Component&nbsp;WebAppRunner;1&nbsp;from&nbsp;Server&nbsp;tomcat-dev
-WARNING:&nbsp;Could&nbsp;not&nbsp;switch&nbsp;to&nbsp;directory&nbsp;"/tmp/tomcat-dev"&nbsp;to&nbsp;remove&nbsp;file&nbsp;"webapp-runner.jar"
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;WebAppRunner&nbsp;to&nbsp;Server&nbsp;tomcat-dev
-Failed&nbsp;to&nbsp;create&nbsp;Target&nbsp;Directory&nbsp;"/tmp/tomcat-dev"<br/>
-Exception&nbsp;at&nbsp;line&nbsp;0:&nbsp;dmtransfer&nbsp;did&nbsp;not&nbsp;execute&nbsp;successfully<br/>
-Stacktrace:<br/>&nbsp;&nbsp;&nbsp;&nbsp;server&nbsp;tomcat-dev<br/>&nbsp;&nbsp;&nbsp;&nbsp;dropzone&nbsp;1<br/>&nbsp;&nbsp;&nbsp;&nbsp;deploy&nbsp;<br/>&nbsp;&nbsp;&nbsp;&nbsp;component&nbsp;WebAppRunner<br/>&nbsp;&nbsp;&nbsp;&nbsp;application&nbsp;Uptime&nbsp;War&nbsp;for&nbsp;Tomcat<br/>&nbsp;&nbsp;&nbsp;&nbsp;avloop<br/>&nbsp;&nbsp;&nbsp;&nbsp;application&nbsp;Uptime&nbsp;War&nbsp;for&nbsp;Tomcat<br/>&nbsp;&nbsp;&nbsp;&nbsp;environment&nbsp;Uptime&nbsp;Dev<br/>&nbsp;&nbsp;&nbsp;&nbsp;global<br/>
-INFO:&nbsp;Time&nbsp;taken&nbsp;0.080000&nbsp;seconds
+INFO: Starting deployment #962
+INFO: Deploying Application "Uptime War for Tomcat" into Environment "Uptime Dev"
+INFO: Deploying Component WebAppRunner
+INFO: Checked out /job//WebApp-Runner/3/artifact/webapp-runner.jar;0
+INFO: Item "WebAppRunner Jar": Checked out 1 file(s) from repository "Global Jenkins Repo"
+INFO: Removing Component WebAppRunner;1 from Server tomcat-dev
+WARNING: Could not switch to directory "/tmp/tomcat-dev" to remove file "webapp-runner.jar"
+INFO: Deploying Component WebAppRunner to Server tomcat-dev
+Failed to create Target Directory "/tmp/tomcat-dev"<br/>
+Exception at line 0: dmtransfer did not execute successfully<br/>
+Stacktrace:<br/>    server tomcat-dev<br/>    dropzone 1<br/>    deploy <br/>    component WebAppRunner<br/>    application Uptime War for Tomcat<br/>    avloop<br/>    application Uptime War for Tomcat<br/>    environment Uptime Dev<br/>    global<br/>
+INFO: Time taken 0.080000 seconds
 ```

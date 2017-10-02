@@ -1,8 +1,8 @@
 ```
-INFO:&nbsp;Starting&nbsp;deployment&nbsp;#917
-INFO:&nbsp;Deploying&nbsp;Application&nbsp;"Uptime&nbsp;War&nbsp;for&nbsp;Tomcat"&nbsp;into&nbsp;Environment&nbsp;"Redhat-local"
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime
-Runtime&nbsp;error:&nbsp;GET&nbsp;rocket:80/job//Uptime%20War/26/artifact/uptime.war&nbsp;returns&nbsp;status&nbsp;502<br/>
-Stacktrace:<br/>&nbsp;&nbsp;&nbsp;&nbsp;repository&nbsp;Global&nbsp;Jenkins&nbsp;Repo<br/>&nbsp;&nbsp;&nbsp;&nbsp;dropzone&nbsp;1<br/>&nbsp;&nbsp;&nbsp;&nbsp;deploy&nbsp;<br/>&nbsp;&nbsp;&nbsp;&nbsp;component&nbsp;Uptime<br/>&nbsp;&nbsp;&nbsp;&nbsp;application&nbsp;Uptime&nbsp;War&nbsp;for&nbsp;Tomcat<br/>&nbsp;&nbsp;&nbsp;&nbsp;avloop<br/>&nbsp;&nbsp;&nbsp;&nbsp;application&nbsp;Uptime&nbsp;War&nbsp;for&nbsp;Tomcat<br/>&nbsp;&nbsp;&nbsp;&nbsp;environment&nbsp;Redhat-local<br/>&nbsp;&nbsp;&nbsp;&nbsp;global<br/>
-INFO:&nbsp;Time&nbsp;taken&nbsp;0.020000&nbsp;seconds
+INFO: Starting deployment #917
+INFO: Deploying Application "Uptime War for Tomcat" into Environment "Redhat-local"
+INFO: Deploying Component Uptime
+Runtime error: GET rocket:80/job//Uptime%20War/26/artifact/uptime.war returns status 502<br/>
+Stacktrace:<br/>    repository Global Jenkins Repo<br/>    dropzone 1<br/>    deploy <br/>    component Uptime<br/>    application Uptime War for Tomcat<br/>    avloop<br/>    application Uptime War for Tomcat<br/>    environment Redhat-local<br/>    global<br/>
+INFO: Time taken 0.020000 seconds
 ```

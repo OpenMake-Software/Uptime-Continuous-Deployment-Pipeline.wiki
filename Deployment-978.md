@@ -1,15 +1,15 @@
 ```
-INFO:&nbsp;Starting&nbsp;deployment&nbsp;#978
-INFO:&nbsp;Deploying&nbsp;Application&nbsp;"Uptime&nbsp;War&nbsp;for&nbsp;Tomcat;2"&nbsp;into&nbsp;Environment&nbsp;"Uptime&nbsp;Integration"
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;WebAppRunner;1
-INFO:&nbsp;Checked&nbsp;out&nbsp;/job//WebApp-Runner/3/artifact/webapp-runner.jar;0
-INFO:&nbsp;Item&nbsp;"WebAppRunner&nbsp;Jar":&nbsp;Checked&nbsp;out&nbsp;1&nbsp;file(s)&nbsp;from&nbsp;repository&nbsp;"Global&nbsp;Jenkins&nbsp;Repo"
-INFO:&nbsp;Starting&nbsp;Sequential&nbsp;Deployment&nbsp;of&nbsp;Component&nbsp;WebAppRunner;1
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;WebAppRunner;1&nbsp;to&nbsp;Server&nbsp;tomcat2
-Failed&nbsp;to&nbsp;create&nbsp;Target&nbsp;Directory&nbsp;"/tmp/tomcat2"<br/>
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;WebAppRunner;1&nbsp;to&nbsp;Server&nbsp;tomcat1
-Failed&nbsp;to&nbsp;create&nbsp;Target&nbsp;Directory&nbsp;"/tmp/tomcat1"<br/>
-Exception&nbsp;at&nbsp;line&nbsp;0:&nbsp;dmtransfer&nbsp;did&nbsp;not&nbsp;execute&nbsp;successfully<br/>
-Stacktrace:<br/>&nbsp;&nbsp;&nbsp;&nbsp;server&nbsp;tomcat2<br/>&nbsp;&nbsp;&nbsp;&nbsp;dropzone&nbsp;1<br/>&nbsp;&nbsp;&nbsp;&nbsp;deploy&nbsp;<br/>&nbsp;&nbsp;&nbsp;&nbsp;component&nbsp;WebAppRunner;1<br/>&nbsp;&nbsp;&nbsp;&nbsp;application&nbsp;Uptime&nbsp;War&nbsp;for&nbsp;Tomcat;2<br/>&nbsp;&nbsp;&nbsp;&nbsp;avloop<br/>&nbsp;&nbsp;&nbsp;&nbsp;application&nbsp;Uptime&nbsp;War&nbsp;for&nbsp;Tomcat;2<br/>&nbsp;&nbsp;&nbsp;&nbsp;application&nbsp;Uptime&nbsp;War&nbsp;for&nbsp;Tomcat<br/>&nbsp;&nbsp;&nbsp;&nbsp;environment&nbsp;Uptime&nbsp;Integration<br/>&nbsp;&nbsp;&nbsp;&nbsp;global<br/>
-INFO:&nbsp;Time&nbsp;taken&nbsp;0.100000&nbsp;seconds
+INFO: Starting deployment #978
+INFO: Deploying Application "Uptime War for Tomcat;2" into Environment "Uptime Integration"
+INFO: Deploying Component WebAppRunner;1
+INFO: Checked out /job//WebApp-Runner/3/artifact/webapp-runner.jar;0
+INFO: Item "WebAppRunner Jar": Checked out 1 file(s) from repository "Global Jenkins Repo"
+INFO: Starting Sequential Deployment of Component WebAppRunner;1
+INFO: Deploying Component WebAppRunner;1 to Server tomcat2
+Failed to create Target Directory "/tmp/tomcat2"<br/>
+INFO: Deploying Component WebAppRunner;1 to Server tomcat1
+Failed to create Target Directory "/tmp/tomcat1"<br/>
+Exception at line 0: dmtransfer did not execute successfully<br/>
+Stacktrace:<br/>    server tomcat2<br/>    dropzone 1<br/>    deploy <br/>    component WebAppRunner;1<br/>    application Uptime War for Tomcat;2<br/>    avloop<br/>    application Uptime War for Tomcat;2<br/>    application Uptime War for Tomcat<br/>    environment Uptime Integration<br/>    global<br/>
+INFO: Time taken 0.100000 seconds
 ```

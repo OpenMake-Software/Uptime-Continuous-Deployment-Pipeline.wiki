@@ -1,35 +1,35 @@
 ```
-INFO:&nbsp;Starting&nbsp;deployment&nbsp;#941
-INFO:&nbsp;Deploying&nbsp;Application&nbsp;"Uptime&nbsp;War&nbsp;for&nbsp;Tomcat;1"&nbsp;into&nbsp;Environment&nbsp;"Uptime&nbsp;Integration"
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;WebAppRunner;1
-INFO:&nbsp;Checked&nbsp;out&nbsp;/job//WebApp-Runner/3/artifact/webapp-runner.jar;0
-INFO:&nbsp;Item&nbsp;"WebAppRunner&nbsp;Jar":&nbsp;Checked&nbsp;out&nbsp;1&nbsp;file(s)&nbsp;from&nbsp;repository&nbsp;"Global&nbsp;Jenkins&nbsp;Repo"
-INFO:&nbsp;Starting&nbsp;Parallel&nbsp;Deployment&nbsp;of&nbsp;Component&nbsp;WebAppRunner;1
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;WebAppRunner;1&nbsp;to&nbsp;Server&nbsp;tomcat4
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;WebAppRunner;1&nbsp;to&nbsp;Server&nbsp;tomcat1
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;WebAppRunner;1&nbsp;to&nbsp;Server&nbsp;tomcat3
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;WebAppRunner;1&nbsp;to&nbsp;Server&nbsp;tomcat2
-INFO:&nbsp;Deployed&nbsp;File&nbsp;webapp-runner.jar&nbsp;->&nbsp;tomcat3:/tmp/tomcat3/webapp-runner.jar
-INFO:&nbsp;Deployed&nbsp;File&nbsp;webapp-runner.jar&nbsp;->&nbsp;tomcat4:/tmp/tomcat4/webapp-runner.jar
-INFO:&nbsp;De
-INFO:&nbsp;Deployed&nbsp;File&nbsp;webapp-runner.jar&nbsp;->&nbsp;tomcat2:/tmp/tomcat2/webapp-runner.jar
-INFO:&nbsp;Completed&nbsp;Parallel&nbsp;Deployment
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime;1
-INFO:&nbsp;Checked&nbsp;out&nbsp;/job//Uptime&nbsp;War/29/artifact/uptime.war;0
-INFO:&nbsp;Item&nbsp;"Uptime&nbsp;War&nbsp;File":&nbsp;Checked&nbsp;out&nbsp;1&nbsp;file(s)&nbsp;from&nbsp;repository&nbsp;"Global&nbsp;Jenkins&nbsp;Repo"
-INFO:&nbsp;Starting&nbsp;Parallel&nbsp;Deployment&nbsp;of&nbsp;Component&nbsp;Uptime;1
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime;1&nbsp;to&nbsp;Server&nbsp;tomcat1
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime;1&nbsp;to&nbsp;Server&nbsp;tomcat4
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime;1&nbsp;to&nbsp;Server&nbsp;tomcat3
-INFO:&nbsp;Deployed&nbsp;File&nbsp;uptime.war&nbsp;->&nbsp;tomcat1:/tmp/tomcat1/uptime.war
-INFO:&nbsp;Deployed&nbsp;File&nbsp;uptime.war&nbsp;->&nbsp;tomcat4:/tmp/tomcat4/uptime.war
-INFO:&nbsp;Deployed&nbsp;File&nbsp;uptime.war&nbsp;->&nbsp;tomcat3:/tmp/tomcat3/uptime.war
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime;1&nbsp;to&nbsp;Server&nbsp;tomcat2
-Sarting&nbsp;up&nbsp;/tmp/tomcat4/uptime.war&nbsp;on&nbsp;port&nbsp;45454<BR/>PID=3130<BR/>
-Sarting&nbsp;up&nbsp;/tmp/tomcat1/uptime.war&nbsp;on&nbsp;port&nbsp;45151<BR/>PID=2916<BR/>
-INFO:&nbsp;Deployed&nbsp;File&nbsp;uptime.war&nbsp;->&nbsp;tomcat2:/tmp/tomcat2/uptime.war
-Sarting&nbsp;up&nbsp;/tmp/tomcat3/uptime.war&nbsp;on&nbsp;port&nbsp;45353<BR/>PID=3132<BR/>
-Sarting&nbsp;up&nbsp;/tmp/tomcat2/uptime.war&nbsp;on&nbsp;port&nbsp;45252<BR/>PID=3177<BR/>
-INFO:&nbsp;Completed&nbsp;Parallel&nbsp;Deployment
-INFO:&nbsp;Time&nbsp;taken&nbsp;0.180000&nbsp;seconds
+INFO: Starting deployment #941
+INFO: Deploying Application "Uptime War for Tomcat;1" into Environment "Uptime Integration"
+INFO: Deploying Component WebAppRunner;1
+INFO: Checked out /job//WebApp-Runner/3/artifact/webapp-runner.jar;0
+INFO: Item "WebAppRunner Jar": Checked out 1 file(s) from repository "Global Jenkins Repo"
+INFO: Starting Parallel Deployment of Component WebAppRunner;1
+INFO: Deploying Component WebAppRunner;1 to Server tomcat4
+INFO: Deploying Component WebAppRunner;1 to Server tomcat1
+INFO: Deploying Component WebAppRunner;1 to Server tomcat3
+INFO: Deploying Component WebAppRunner;1 to Server tomcat2
+INFO: Deployed File webapp-runner.jar -> tomcat3:/tmp/tomcat3/webapp-runner.jar
+INFO: Deployed File webapp-runner.jar -> tomcat4:/tmp/tomcat4/webapp-runner.jar
+INFO: De
+INFO: Deployed File webapp-runner.jar -> tomcat2:/tmp/tomcat2/webapp-runner.jar
+INFO: Completed Parallel Deployment
+INFO: Deploying Component Uptime;1
+INFO: Checked out /job//Uptime War/29/artifact/uptime.war;0
+INFO: Item "Uptime War File": Checked out 1 file(s) from repository "Global Jenkins Repo"
+INFO: Starting Parallel Deployment of Component Uptime;1
+INFO: Deploying Component Uptime;1 to Server tomcat1
+INFO: Deploying Component Uptime;1 to Server tomcat4
+INFO: Deploying Component Uptime;1 to Server tomcat3
+INFO: Deployed File uptime.war -> tomcat1:/tmp/tomcat1/uptime.war
+INFO: Deployed File uptime.war -> tomcat4:/tmp/tomcat4/uptime.war
+INFO: Deployed File uptime.war -> tomcat3:/tmp/tomcat3/uptime.war
+INFO: Deploying Component Uptime;1 to Server tomcat2
+Sarting up /tmp/tomcat4/uptime.war on port 45454<BR/>PID=3130<BR/>
+Sarting up /tmp/tomcat1/uptime.war on port 45151<BR/>PID=2916<BR/>
+INFO: Deployed File uptime.war -> tomcat2:/tmp/tomcat2/uptime.war
+Sarting up /tmp/tomcat3/uptime.war on port 45353<BR/>PID=3132<BR/>
+Sarting up /tmp/tomcat2/uptime.war on port 45252<BR/>PID=3177<BR/>
+INFO: Completed Parallel Deployment
+INFO: Time taken 0.180000 seconds
 ```

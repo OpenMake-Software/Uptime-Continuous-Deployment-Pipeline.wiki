@@ -1,16 +1,16 @@
 ```
-INFO:&nbsp;Starting&nbsp;deployment&nbsp;#922
-INFO:&nbsp;Deploying&nbsp;Application&nbsp;"Uptime&nbsp;War&nbsp;for&nbsp;Tomcat"&nbsp;into&nbsp;Environment&nbsp;"Redhat-local"
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;WebAppRunner
-INFO:&nbsp;Checked&nbsp;out&nbsp;/job//WebApp-Runner/3/artifact/webapp-runner.jar;0
-INFO:&nbsp;Item&nbsp;"WebAppRunner&nbsp;Jar":&nbsp;Checked&nbsp;out&nbsp;1&nbsp;file(s)&nbsp;from&nbsp;repository&nbsp;"Global&nbsp;Jenkins&nbsp;Repo"
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;WebAppRunner&nbsp;to&nbsp;Server&nbsp;voltron
-INFO:&nbsp;Deployed&nbsp;File&nbsp;webapp-runner.jar&nbsp;->&nbsp;voltron:/tmp/webapp-runner.jar
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime
-INFO:&nbsp;Checked&nbsp;out&nbsp;/job//Uptime&nbsp;War/26/artifact/uptime.war;0
-INFO:&nbsp;Item&nbsp;"Uptime&nbsp;War&nbsp;File":&nbsp;Checked&nbsp;out&nbsp;1&nbsp;file(s)&nbsp;from&nbsp;repository&nbsp;"Global&nbsp;Jenkins&nbsp;Repo"
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime&nbsp;to&nbsp;Server&nbsp;voltron
-INFO:&nbsp;Deployed&nbsp;File&nbsp;uptime.war&nbsp;->&nbsp;voltron:/tmp/uptime.war
-Sarting&nbsp;up&nbsp;/tmp/uptime.war&nbsp;on&nbsp;port&nbsp;5050<BR/>/tmp/uptime.war.5050.PID<BR/>5735<BR/>
-INFO:&nbsp;Time&nbsp;taken&nbsp;0.130000&nbsp;seconds
+INFO: Starting deployment #922
+INFO: Deploying Application "Uptime War for Tomcat" into Environment "Redhat-local"
+INFO: Deploying Component WebAppRunner
+INFO: Checked out /job//WebApp-Runner/3/artifact/webapp-runner.jar;0
+INFO: Item "WebAppRunner Jar": Checked out 1 file(s) from repository "Global Jenkins Repo"
+INFO: Deploying Component WebAppRunner to Server voltron
+INFO: Deployed File webapp-runner.jar -> voltron:/tmp/webapp-runner.jar
+INFO: Deploying Component Uptime
+INFO: Checked out /job//Uptime War/26/artifact/uptime.war;0
+INFO: Item "Uptime War File": Checked out 1 file(s) from repository "Global Jenkins Repo"
+INFO: Deploying Component Uptime to Server voltron
+INFO: Deployed File uptime.war -> voltron:/tmp/uptime.war
+Sarting up /tmp/uptime.war on port 5050<BR/>/tmp/uptime.war.5050.PID<BR/>5735<BR/>
+INFO: Time taken 0.130000 seconds
 ```

@@ -1,17 +1,17 @@
 ```
-INFO:&nbsp;Starting&nbsp;deployment&nbsp;#1050
-INFO:&nbsp;Deploying&nbsp;Application&nbsp;"Uptime&nbsp;War&nbsp;for&nbsp;Tomcat;6"&nbsp;into&nbsp;Environment&nbsp;"Uptime&nbsp;Dev"
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;Tomcat-WebAppRunner;1
-INFO:&nbsp;Checked&nbsp;out&nbsp;/job//WebApp-Runner/3/artifact/webapp-runner.jar;0
-INFO:&nbsp;Item&nbsp;"WebAppRunner&nbsp;Jar":&nbsp;Checked&nbsp;out&nbsp;1&nbsp;file(s)&nbsp;from&nbsp;repository&nbsp;"Global&nbsp;Jenkins&nbsp;Repo"
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;Tomcat-WebAppRunner;1&nbsp;to&nbsp;Server&nbsp;tomcat-dev
-INFO:&nbsp;Deployed&nbsp;File&nbsp;webapp-runner.jar&nbsp;->&nbsp;tomcat-dev:/tmp/tomcat-dev/webapp-runner.jar
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime;6
-INFO:&nbsp;Checked&nbsp;out&nbsp;/job//Uptime&nbsp;War/51/artifact/uptime.war;0
-INFO:&nbsp;Item&nbsp;"Uptime&nbsp;War&nbsp;File":&nbsp;Checked&nbsp;out&nbsp;1&nbsp;file(s)&nbsp;from&nbsp;repository&nbsp;"Global&nbsp;Jenkins&nbsp;Repo"
-Shutting&nbsp;down&nbsp;/tmp/tomcat-dev/webapp-runner.jar&nbsp;on&nbsp;port&nbsp;45555&nbsp;on&nbsp;Node&nbsp;Dev<BR/>
-INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime;6&nbsp;to&nbsp;Server&nbsp;tomcat-dev
-INFO:&nbsp;Deployed&nbsp;File&nbsp;uptime.war&nbsp;->&nbsp;tomcat-dev:/tmp/tomcat-dev/uptime.war
-Sarting&nbsp;up&nbsp;/tmp/tomcat-dev/uptime.war&nbsp;on&nbsp;port&nbsp;45555&nbsp;on&nbsp;Node&nbsp;Dev<BR/>PID=6091<BR/>
-INFO:&nbsp;Time&nbsp;taken&nbsp;0.100000&nbsp;seconds
+INFO: Starting deployment #1050
+INFO: Deploying Application "Uptime War for Tomcat;6" into Environment "Uptime Dev"
+INFO: Deploying Component Tomcat-WebAppRunner;1
+INFO: Checked out /job//WebApp-Runner/3/artifact/webapp-runner.jar;0
+INFO: Item "WebAppRunner Jar": Checked out 1 file(s) from repository "Global Jenkins Repo"
+INFO: Deploying Component Tomcat-WebAppRunner;1 to Server tomcat-dev
+INFO: Deployed File webapp-runner.jar -> tomcat-dev:/tmp/tomcat-dev/webapp-runner.jar
+INFO: Deploying Component Uptime;6
+INFO: Checked out /job//Uptime War/51/artifact/uptime.war;0
+INFO: Item "Uptime War File": Checked out 1 file(s) from repository "Global Jenkins Repo"
+Shutting down /tmp/tomcat-dev/webapp-runner.jar on port 45555 on Node Dev<BR/>
+INFO: Deploying Component Uptime;6 to Server tomcat-dev
+INFO: Deployed File uptime.war -> tomcat-dev:/tmp/tomcat-dev/uptime.war
+Sarting up /tmp/tomcat-dev/uptime.war on port 45555 on Node Dev<BR/>PID=6091<BR/>
+INFO: Time taken 0.100000 seconds
 ```
