@@ -1,7 +1,7 @@
 ## Deployment succeeded to Uptime Dev at 09/27/2017 15:38
 ### Change Requests
-## Change Requesti [#2](https://github.com/OpenMake-Software/DeployHub-Pro/issues/2)
-## Change Requesti [#3](https://github.com/OpenMake-Software/DeployHub-Pro/issues/3)
+* Change Request [#2](https://github.com/OpenMake-Software/DeployHub-Pro/issues/2)
+* Change Request [#3](https://github.com/OpenMake-Software/DeployHub-Pro/issues/3)
 ### Commit
 ```
 INFO: Starting deployment #1037
