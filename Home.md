@@ -9,7 +9,8 @@
 * [Uptime War for Tomcat;7](Uptime-War-for-Tomcat;7) in GLOBAL.My Pipeline.Production is approved in Development by admin at 2017-09-27 17:11:39
 * [Uptime War for Tomcat;8](Uptime-War-for-Tomcat;8) in GLOBAL.My Pipeline.Production is approved in Development by admin at 2017-09-28 10:39:11
 * [Uptime War for Tomcat;9](Uptime-War-for-Tomcat;9) in GLOBAL.My Pipeline.Production is approved in Development by admin at 2017-09-29 11:47:22
-Uptime Dev current version "Uptime War for Tomcat;9"
-Uptime Integration current version "Uptime War for Tomcat;9"
-Uptime Production current version "Uptime War for Tomcat;9"
-Uptime Testing current version "Uptime War for Tomcat;8"
+## Pipeline
+* Uptime Dev current version "Uptime War for Tomcat;9"
+* Uptime Integration current version "Uptime War for Tomcat;9"
+* Uptime Production current version "Uptime War for Tomcat;9"
+* Uptime Testing current version "Uptime War for Tomcat;8"
