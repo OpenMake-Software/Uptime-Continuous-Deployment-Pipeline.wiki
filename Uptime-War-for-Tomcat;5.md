@@ -22,5 +22,5 @@ Application Version Uptime War for Tomcat;5 is currently in the GLOBAL.My Pipeli
 * *09/27/2017 16:26* --Deployment succeeded to Uptime Dev #1045
 * *09/27/2017 16:26* -- Created by admin
 ## Components
-* Tomcat-WebAppRunner;1 Built by [WebApp-Runner #3](buildjobs/WebApp-Runner/3)
-* Uptime;5 Built by [Uptime War #49](buildjobs/Uptime War/49)
+* Tomcat-WebAppRunner;1 Built by [WebApp-Runner #3](buildjobs-WebApp-Runner-3)
+* Uptime;5 Built by [Uptime War #49](buildjobs-Uptime War-49)
