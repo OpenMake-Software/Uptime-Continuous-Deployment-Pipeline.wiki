@@ -1,0 +1,15 @@
+INFO:&nbsp;Starting&nbsp;deployment&nbsp;#735
+INFO:&nbsp;Deploying&nbsp;Application&nbsp;"Uptime&nbsp;War&nbsp;for&nbsp;Tomcat"&nbsp;into&nbsp;Environment&nbsp;"AWS&nbsp;Dev"
+INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime&nbsp;Install
+INFO:&nbsp;Checked&nbsp;out&nbsp;/job//Uptime&nbsp;War/18/artifact/appspec.yml;0
+INFO:&nbsp;Item&nbsp;"Uptime&nbsp;CodeDeploy&nbsp;Install&nbsp;App&nbsp;Spec":&nbsp;Checked&nbsp;out&nbsp;1&nbsp;file(s)&nbsp;from&nbsp;repository&nbsp;"Global&nbsp;Jenkins&nbsp;Repo"
+INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime&nbsp;Install&nbsp;to&nbsp;Server&nbsp;AWS&nbsp;Dev
+INFO:&nbsp;Deployed&nbsp;File&nbsp;appspec.yml&nbsp;->&nbsp;AWS&nbsp;Dev:/tmp/aws\appspec.yml
+INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime
+INFO:&nbsp;Checked&nbsp;out&nbsp;/job//Uptime&nbsp;War/18/artifact/uptime.war;0
+INFO:&nbsp;Item&nbsp;"Uptime&nbsp;War&nbsp;File":&nbsp;Checked&nbsp;out&nbsp;1&nbsp;file(s)&nbsp;from&nbsp;repository&nbsp;"Global&nbsp;Jenkins&nbsp;Repo"
+INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime&nbsp;to&nbsp;Server&nbsp;AWS&nbsp;Dev
+INFO:&nbsp;Deployed&nbsp;File&nbsp;uptime.war&nbsp;->&nbsp;AWS&nbsp;Dev:/tmp/aws\uptime.war
+Exception&nbsp;at&nbsp;line&nbsp;5&nbsp;of&nbsp;"action89402.dm":&nbsp;Required&nbsp;arg&nbsp;'WorkDir'&nbsp;must&nbsp;be&nbsp;specified&nbsp;for&nbsp;action&nbsp;'Bundle4CodeDeploy'<br/>
+Stacktrace:<br/>&nbsp;&nbsp;&nbsp;&nbsp;action&nbsp;CodeDelpoyAction&nbsp;at&nbsp;line&nbsp;5&nbsp;of&nbsp;"action89402.dm"<br/>&nbsp;&nbsp;&nbsp;&nbsp;server&nbsp;AWS&nbsp;Dev<br/>&nbsp;&nbsp;&nbsp;&nbsp;dropzone&nbsp;2<br/>&nbsp;&nbsp;&nbsp;&nbsp;deploy&nbsp;<br/>&nbsp;&nbsp;&nbsp;&nbsp;component&nbsp;Uptime<br/>&nbsp;&nbsp;&nbsp;&nbsp;application&nbsp;Uptime&nbsp;War&nbsp;for&nbsp;Tomcat<br/>&nbsp;&nbsp;&nbsp;&nbsp;avloop<br/>&nbsp;&nbsp;&nbsp;&nbsp;application&nbsp;Uptime&nbsp;War&nbsp;for&nbsp;Tomcat<br/>&nbsp;&nbsp;&nbsp;&nbsp;environment&nbsp;AWS&nbsp;Dev<br/>&nbsp;&nbsp;&nbsp;&nbsp;global<br/>
+INFO:&nbsp;Time&nbsp;taken&nbsp;0.080000&nbsp;seconds
