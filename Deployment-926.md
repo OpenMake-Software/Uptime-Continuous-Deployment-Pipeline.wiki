@@ -1,4 +1,6 @@
 ## Deployment succeeded to Uptime Integration at 09/21/2017 14:05
+### Change Requests
+### Commit
 ```
 INFO: Starting deployment #926
 INFO: Deploying Application "Uptime War for Tomcat" into Environment "Redhat-local"

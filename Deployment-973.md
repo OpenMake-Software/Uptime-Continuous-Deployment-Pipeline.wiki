@@ -1,4 +1,6 @@
 ## Deployment succeeded to Uptime Testing at 09/26/2017 17:59
+### Change Requests
+### Commit
 ```
 INFO: Starting deployment #973
 INFO: Deploying Application "Uptime War for Tomcat;2" into Environment "Uptime Testing"
