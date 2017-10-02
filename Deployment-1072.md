@@ -42,14 +42,21 @@ INFO: Removed file /tmp/tomcat12/uptime.war
 INFO: Removed file /tmp/tomcat10/uptime.war
 INFO: Removed file /tmp/tomcat13/uptime.war
 INFO: Removed file /tmp/tomcat8/uptime.war
-Shutting down /tmp/tomcat10/webapp-runner.jar on port 45555 on Node Production-56<BR/>
-Shutting down /tmp/tomcat9/webapp-runner.jar on port 45555 on Node Production-56<BR/>
-Shutting down /tmp/tomcat8/webapp-runner.jar on port 45555 on Node Production-56<BR/>
-Shutting down /tmp/tomcat14/webapp-runner.jar on port 45555 on Node Production-56<BR/>
-Shutting down /tmp/tomcat11/webapp-runner.jar on port 45555 on Node Production-56<BR/>
-Shutting down /tmp/tomcat12/webapp-runner.jar on port 45555 on Node Production-56<BR/>
+Shutting down /tmp/tomcat10/webapp-runner.jar on port 45555 on Node Production-56
+
+Shutting down /tmp/tomcat9/webapp-runner.jar on port 45555 on Node Production-56
+
+Shutting down /tmp/tomcat8/webapp-runner.jar on port 45555 on Node Production-56
+
+Shutting down /tmp/tomcat14/webapp-runner.jar on port 45555 on Node Production-56
+
+Shutting down /tmp/tomcat11/webapp-runner.jar on port 45555 on Node Production-56
+
+Shutting down /tmp/tomcat12/webapp-runner.jar on port 45555 on Node Production-56
+
 Shutting down /tmp/tomcat13/webapp-runner.jar on port 45555 on Node Production-56<BR/
-Shutting down /tmp/tomcat7/webapp-runner.jar on port 45555 on Node Production-56<BR/>
+Shutting down /tmp/tomcat7/webapp-runner.jar on port 45555 on Node Production-56
+
 INFO: Deploying Component Uptime;9 to Server tomcat10
 INFO: Deploying Component Uptime;9 to Server tomcat8
 INFO: Deploying Component Uptime;9 to Server tomcat9
@@ -66,14 +73,29 @@ INFO: Deployed File uptime.war -> tomcat11:/tmp/tomcat11/uptime.war
 INFO: Deployed File uptime.war -> tomcat14:/tmp/tomcat14/uptime.war
 INFO: Deployed File uptime.war -> tomcat12:/tmp/tomcat12/uptime.war
 INFO: Deployed File uptime.war -> tomcat7:/tmp/tomcat7/uptime.war
-Sarting up /tmp/tomcat14/uptime.war on port 45555 on Node Production-56<BR/>PID=32487<BR/>
-Sarting up /tmp/tomcat9/uptime.war on port 45555 on Node Production-56<BR/>PID=32164<BR/>
-Sarting up /tmp/tomcat10/uptime.war on port 45555 on Node Production-56<BR/>PID=32757<BR/>
-Sarting up /tmp/tomcat13/uptime.war on port 45555 on Node Production-56<BR/>PID=32191<BR/>
-Sarting up /tmp/tomcat11/uptime.war on port 45555 on Node Production-56<BR/>PID=31971<BR/>
-Sarting up /tmp/tomcat7/uptime.war on port 45555 on Node Production-56<BR/>PID=447<BR/>
-Sarting up /tmp/tomcat8/uptime.war on port 45555 on Node Production-56<BR/>PID=32132<BR
-Sarting up /tmp/tomcat12/uptime.war on port 45555 on Node Production-56<BR/>PID=32751<BR/>
+Sarting up /tmp/tomcat14/uptime.war on port 45555 on Node Production-56
+PID=32487
+
+Sarting up /tmp/tomcat9/uptime.war on port 45555 on Node Production-56
+PID=32164
+
+Sarting up /tmp/tomcat10/uptime.war on port 45555 on Node Production-56
+PID=32757
+
+Sarting up /tmp/tomcat13/uptime.war on port 45555 on Node Production-56
+PID=32191
+
+Sarting up /tmp/tomcat11/uptime.war on port 45555 on Node Production-56
+PID=31971
+
+Sarting up /tmp/tomcat7/uptime.war on port 45555 on Node Production-56
+PID=447
+
+Sarting up /tmp/tomcat8/uptime.war on port 45555 on Node Production-56
+PID=32132<BR
+Sarting up /tmp/tomcat12/uptime.war on port 45555 on Node Production-56
+PID=32751
+
 INFO: Completed Parallel Deployment
 INFO: Time taken 0.380000 seconds
 ```

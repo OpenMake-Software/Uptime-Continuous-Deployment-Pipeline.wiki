@@ -9,9 +9,12 @@ INFO: Deployed File webapp-runner.jar -> tomcat-dev:/tmp/tomcat-dev/webapp-runne
 INFO: Deploying Component Uptime;4
 INFO: Checked out /job//Uptime War/44/artifact/uptime.war;0
 INFO: Item "Uptime War File": Checked out 1 file(s) from repository "Global Jenkins Repo"
-Shutting down /tmp/tomcat-dev/webapp-runner.jar on port 45555 on Node Dev<BR/>
+Shutting down /tmp/tomcat-dev/webapp-runner.jar on port 45555 on Node Dev
+
 INFO: Deploying Component Uptime;4 to Server tomcat-dev
 INFO: Deployed File uptime.war -> tomcat-dev:/tmp/tomcat-dev/uptime.war
-Sarting up /tmp/tomcat-dev/uptime.war on port 45555 on Node Dev<BR/>PID=4653<BR/>
+Sarting up /tmp/tomcat-dev/uptime.war on port 45555 on Node Dev
+PID=4653
+
 INFO: Time taken 0.110000 seconds
 ```

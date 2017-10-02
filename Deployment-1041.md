@@ -26,38 +26,62 @@ INFO: Deploying Component Uptime;3
 INFO: Checked out /job//Uptime War/36/artifact/uptime.war;0
 INFO: Item "Uptime War File": Checked out 1 file(s) from repository "Global Jenkins Repo"
 INFO: Starting Sequential Deployment of Component Uptime;3
-Shutting down /tmp/tomcat7/webapp-runner.jar on port 45555 on Node Production-7<BR/>
+Shutting down /tmp/tomcat7/webapp-runner.jar on port 45555 on Node Production-7
+
 INFO: Deploying Component Uptime;3 to Server tomcat7
 INFO: Deployed File uptime.war -> tomcat7:/tmp/tomcat7/uptime.war
-Sarting up /tmp/tomcat7/uptime.war on port 45555 on Node Production-7<BR/>PID=24726<BR/>
-Shutting down /tmp/tomcat14/webapp-runner.jar on port 45555 on Node Production-14<BR/>
+Sarting up /tmp/tomcat7/uptime.war on port 45555 on Node Production-7
+PID=24726
+
+Shutting down /tmp/tomcat14/webapp-runner.jar on port 45555 on Node Production-14
+
 INFO: Deploying Component Uptime;3 to Server tomcat14
 INFO: Deployed File uptime.war -> tomcat14:/tmp/tomcat14/uptime.war
-Sarting up /tmp/tomcat14/uptime.war on port 45555 on Node Production-14<BR/>PID=24687<BR/>
-Shutting down /tmp/tomcat8/webapp-runner.jar on port 45555 on Node Production-8<BR/>
+Sarting up /tmp/tomcat14/uptime.war on port 45555 on Node Production-14
+PID=24687
+
+Shutting down /tmp/tomcat8/webapp-runner.jar on port 45555 on Node Production-8
+
 INFO: Deploying Component Uptime;3 to Server tomcat8
 INFO: Deployed File uptime.war -> tomcat8:/tmp/tomcat8/uptime.war
-Sarting up /tmp/tomcat8/uptime.war on port 45555 on Node Production-8<BR/>PID=24751<BR/>
-Shutting down /tmp/tomcat10/webapp-runner.jar on port 45555 on Node Production-10<BR/>
+Sarting up /tmp/tomcat8/uptime.war on port 45555 on Node Production-8
+PID=24751
+
+Shutting down /tmp/tomcat10/webapp-runner.jar on port 45555 on Node Production-10
+
 INFO: Deploying Component Uptime;3 to Server tomcat10
 INFO: Deployed File uptime.war -> tomcat10:/tmp/tomcat10/uptime.war
-Sarting up /tmp/tomcat10/uptime.war on port 45555 on Node Production-10<BR/>PID=24750<BR/>
-Shutting down /tmp/tomcat13/webapp-runner.jar on port 45555 on Node Production-13<BR/>
+Sarting up /tmp/tomcat10/uptime.war on port 45555 on Node Production-10
+PID=24750
+
+Shutting down /tmp/tomcat13/webapp-runner.jar on port 45555 on Node Production-13
+
 INFO: Deploying Component Uptime;3 to Server tomcat13
 INFO: Deployed File uptime.war -> tomcat13:/tmp/tomcat13/uptime.war
-Sarting up /tmp/tomcat13/uptime.war on port 45555 on Node Production-13<BR/>PID=24633<BR/>
-Shutting down /tmp/tomcat9/webapp-runner.jar on port 45555 on Node Production-9<BR/>
+Sarting up /tmp/tomcat13/uptime.war on port 45555 on Node Production-13
+PID=24633
+
+Shutting down /tmp/tomcat9/webapp-runner.jar on port 45555 on Node Production-9
+
 INFO: Deploying Component Uptime;3 to Server tomcat9
 INFO: Deployed File uptime.war -> tomcat9:/tmp/tomcat9/uptime.war
-Sarting up /tmp/tomcat9/uptime.war on port 45555 on Node Production-9<BR/>PID=24734<BR/>
-Shutting down /tmp/tomcat11/webapp-runner.jar on port 45555 on Node Production-11<BR/>
+Sarting up /tmp/tomcat9/uptime.war on port 45555 on Node Production-9
+PID=24734
+
+Shutting down /tmp/tomcat11/webapp-runner.jar on port 45555 on Node Production-11
+
 INFO: Deploying Component Uptime;3 to Server tomcat11
 INFO: Deployed File uptime.war -> tomcat11:/tmp/tomcat11/uptime.war
-Sarting up /tmp/tomcat11/uptime.war on port 45555 on Node Production-11<BR/>PID=24772<BR/>
-Shutting down /tmp/tomcat12/webapp-runner.jar on port 45555 on Node Production-12<BR/>
+Sarting up /tmp/tomcat11/uptime.war on port 45555 on Node Production-11
+PID=24772
+
+Shutting down /tmp/tomcat12/webapp-runner.jar on port 45555 on Node Production-12
+
 INFO: Deploying Component Uptime;3 to Server tomcat12
 INFO: Deployed File uptime.war -> tomcat12:/tmp/tomcat12/uptime.war
-Sarting up /tmp/tomcat12/uptime.war on port 45555 on Node Production-12<BR/>PID=24689<BR/>
+Sarting up /tmp/tomcat12/uptime.war on port 45555 on Node Production-12
+PID=24689
+
 INFO: Completed Parallel Deployment
 INFO: Time taken 0.310000 seconds
 ```

@@ -26,10 +26,14 @@ INFO: Removed file /tmp/tomcat5/uptime.war
 INFO: Removed file /tmp/tomcat6/uptime.war
 INFO: Removed file /tmp/tomcat3/uptime.war
 INFO: Removed file /tmp/tomcat6/uptime.war
-Shutting down /tmp/tomcat4/webapp-runner.jar on port 45555 on Node Testing-52<BR/>
-Shutting down /tmp/tomcat6/webapp-runner.jar on port 45555 on Node Testing-52<BR/>
-Shutting down /tmp/tomcat5/webapp-runner.jar on port 45555 on Node Testing-52<BR/>
-Shutting down /tmp/tomcat3/webapp-runner.jar on port 45555 on Node Testing-52<BR/>
+Shutting down /tmp/tomcat4/webapp-runner.jar on port 45555 on Node Testing-52
+
+Shutting down /tmp/tomcat6/webapp-runner.jar on port 45555 on Node Testing-52
+
+Shutting down /tmp/tomcat5/webapp-runner.jar on port 45555 on Node Testing-52
+
+Shutting down /tmp/tomcat3/webapp-runner.jar on port 45555 on Node Testing-52
+
 INFO: Deploying Component Uptime;6 to Server tomcat4
 INFO: Deploying Component Uptime;6 to Server tomcat6
 INFO: Deploying Component Uptime;6 to Server tomcat5
@@ -38,8 +42,16 @@ INFO: Deployed File uptime.war -> tomcat4:/tmp/tomcat4/uptime.war
 INFO: Deployed File uptime.war -> tomcat6:/tmp/tomcat6/uptime.war
 INFO: Deployed File uptime.war -> tomcat3:/tmp/tomcat3/uptime.war
 INFO: Deployed File uptime.war -> tomcat5:/tmp/tomcat5/uptime.war
-Sarting up /tmp/tomcat4/uptime.war on port 45555 on Node Testing-52<BR/>PID=6080<BR/>
-Sarting up /tmp/tomcat6/uptime.war on port 45555 on Node Testing-52<BR/>PID=26179<BR/>
-Sarting up /tmp/tomcat3/uptime.war on port 45555 on Node Testing-52<BR/>PID=6109<BR/>
-Sarting up /tmp/tomcat5/uptime.war on port 45555 on Node Testing-52<BR/>PID=26217<BR/>
+Sarting up /tmp/tomcat4/uptime.war on port 45555 on Node Testing-52
+PID=6080
+
+Sarting up /tmp/tomcat6/uptime.war on port 45555 on Node Testing-52
+PID=26179
+
+Sarting up /tmp/tomcat3/uptime.war on port 45555 on Node Testing-52
+PID=6109
+
+Sarting up /tmp/tomcat5/uptime.war on port 45555 on Node Testing-52
+PID=26217
+
 ```

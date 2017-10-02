@@ -14,14 +14,20 @@ INFO: Deploying Component Uptime;2
 INFO: Checked out /job//Uptime War/32/artifact/uptime.war;0
 INFO: Item "Uptime War File": Checked out 1 file(s) from repository "Global Jenkins Repo"
 INFO: Starting Sequential Deployment of Component Uptime;2
-Shutting down /tmp/tomcat2/webapp-runner.jar on port 45555 on Node<BR/>
+Shutting down /tmp/tomcat2/webapp-runner.jar on port 45555 on Node
+
 INFO: Deploying Component Uptime;2 to Server tomcat2
 INFO: Deployed File uptime.war -> tomcat2:/tmp/tomcat2/uptime.war
-Sarting up /tmp/tomcat2/uptime.war on port 45555 on Node<BR/>PID=3689<BR/>
-Shutting down /tmp/tomcat1/webapp-runner.jar on port 45555 on Node<BR/>
+Sarting up /tmp/tomcat2/uptime.war on port 45555 on Node
+PID=3689
+
+Shutting down /tmp/tomcat1/webapp-runner.jar on port 45555 on Node
+
 INFO: Deploying Component Uptime;2 to Server tomcat1
 INFO: Deployed File uptime.war -> tomcat1:/tmp/tomcat1/uptime.war
-Sarting up /tmp/tomcat1/uptime.war on port 45555 on Node<BR/>PID=3656<BR/>
+Sarting up /tmp/tomcat1/uptime.war on port 45555 on Node
+PID=3656
+
 INFO: Completed Parallel Deployment
 INFO: Time taken 0.210000 seconds
 ```

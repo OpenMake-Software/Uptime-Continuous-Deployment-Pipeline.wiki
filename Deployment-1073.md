@@ -11,6 +11,8 @@ INFO: Checked out /job//Uptime War/28/artifact/uptime.war;0
 INFO: Item "Uptime War File": Checked out 1 file(s) from repository "Global Jenkins Repo"
 INFO: Deploying Component Uptime to Server AWS Dev
 INFO: Deployed File uptime.war -> AWS Dev:/tmp/aws/uptime.war
-Sarting up /tmp/aws/uptime.war on port on Node<BR/>PID=3906<BR/>
+Sarting up /tmp/aws/uptime.war on port on Node
+PID=3906
+
 INFO: Time taken 0.080000 seconds
 ```

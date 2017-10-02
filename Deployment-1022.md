@@ -16,11 +16,16 @@ INFO: Item "Uptime War File": Checked out 1 file(s) from repository "Global Jenk
 INFO: Starting Sequential Deployment of Component Uptime;3
 INFO: Deploying Component Uptime;3 to Server tomcat2
 INFO: Deployed File uptime.war -> tomcat2:/tmp/tomcat2/uptime.war
-Sarting up /tmp/tomcat2/uptime.war on port 45555 on Node Integration-2<BR/>PID=5688<BR/>
-Shutting down /tmp/tomcat1/webapp-runner.jar on port 45555 on Node Integration-1<BR/>
+Sarting up /tmp/tomcat2/uptime.war on port 45555 on Node Integration-2
+PID=5688
+
+Shutting down /tmp/tomcat1/webapp-runner.jar on port 45555 on Node Integration-1
+
 INFO: Deploying Component Uptime;3 to Server tomcat1
 INFO: Deployed File uptime.war -> tomcat1:/tmp/tomcat1/uptime.war
-Sarting up /tmp/tomcat1/uptime.war on port 45555 on Node Integration-1<BR/>PID=5905<BR/>
+Sarting up /tmp/tomcat1/uptime.war on port 45555 on Node Integration-1
+PID=5905
+
 INFO: Completed Parallel Deployment
 INFO: Time taken 0.150000 seconds
 ```

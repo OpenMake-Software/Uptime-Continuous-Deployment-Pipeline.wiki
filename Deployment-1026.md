@@ -26,36 +26,58 @@ INFO: Deploying Component Uptime;3
 INFO: Checked out /job//Uptime War/36/artifact/uptime.war;0
 INFO: Item "Uptime War File": Checked out 1 file(s) from repository "Global Jenkins Repo"
 INFO: Starting Sequential Deployment of Component Uptime;3
-Shutting down /tmp/tomcat7/webapp-runner.jar on port 45555 on Node Production-7<BR/>
+Shutting down /tmp/tomcat7/webapp-runner.jar on port 45555 on Node Production-7
+
 INFO: Deploying Component Uptime;3 to Server tomcat7
 INFO: Deployed File uptime.war -> tomcat7:/tmp/tomcat7/uptime.war
-Sarting up /tmp/tomcat7/uptime.war on port 45555 on Node Production-7<BR/>PID=24230<BR/>
-Shutting down /tmp/tomcat14/webapp-runner.jar on port 45555 on Node Production-14<BR/>
+Sarting up /tmp/tomcat7/uptime.war on port 45555 on Node Production-7
+PID=24230
+
+Shutting down /tmp/tomcat14/webapp-runner.jar on port 45555 on Node Production-14
+
 INFO: Deploying Component Uptime;3 to Server tomcat14
 INFO: Deployed File uptime.war -> tomcat14:/tmp/tomcat14/uptime.war
-Sarting up /tmp/tomcat14/uptime.war on port 45555 on Node Production-14<BR/>PID=24156<BR/>
+Sarting up /tmp/tomcat14/uptime.war on port 45555 on Node Production-14
+PID=24156
+
 INFO: Deploying Component Uptime;3 to Server tomcat8
 INFO: Deployed File uptime.war -> tomcat8:/tmp/tomcat8/uptime.war
-Sarting up /tmp/tomcat8/uptime.war on port 45555 on Node Production-8<BR/>PID=24216<BR/>
+Sarting up /tmp/tomcat8/uptime.war on port 45555 on Node Production-8
+PID=24216
+
 INFO: Deploying Component Uptime;3 to Server tomcat10
 INFO: Deployed File uptime.war -> tomcat10:/tmp/tomcat10/uptime.war
-Sarting up /tmp/tomcat10/uptime.war on port 45555 on Node Production-10<BR/>PID=24211<BR/>
-Shutting down /tmp/tomcat13/webapp-runner.jar on port 45555 on Node Production-13<BR/>
+Sarting up /tmp/tomcat10/uptime.war on port 45555 on Node Production-10
+PID=24211
+
+Shutting down /tmp/tomcat13/webapp-runner.jar on port 45555 on Node Production-13
+
 INFO: Deploying Component Uptime;3 to Server tomcat13
 INFO: Deployed File uptime.war -> tomcat13:/tmp/tomcat13/uptime.war
-Sarting up /tmp/tomcat13/uptime.war on port 45555 on Node Production-13<BR/>PID=24141<BR/>
-Shutting down /tmp/tomcat9/webapp-runner.jar on port 45555 on Node Production-9<BR/>
+Sarting up /tmp/tomcat13/uptime.war on port 45555 on Node Production-13
+PID=24141
+
+Shutting down /tmp/tomcat9/webapp-runner.jar on port 45555 on Node Production-9
+
 INFO: Deploying Component Uptime;3 to Server tomcat9
 INFO: Deployed File uptime.war -> tomcat9:/tmp/tomcat9/uptime.war
-Sarting up /tmp/tomcat9/uptime.war on port 45555 on Node Production-9<BR/>PID=24208<BR/>
-Shutting down /tmp/tomcat11/webapp-runner.jar on port 45555 on Node Production-11<BR/>
+Sarting up /tmp/tomcat9/uptime.war on port 45555 on Node Production-9
+PID=24208
+
+Shutting down /tmp/tomcat11/webapp-runner.jar on port 45555 on Node Production-11
+
 INFO: Deploying Component Uptime;3 to Server tomcat11
 INFO: Deployed File uptime.war -> tomcat11:/tmp/tomcat11/uptime.war
-Sarting up /tmp/tomcat11/uptime.war on port 45555 on Node Production-11<BR/>PID=24210<BR/>
-Shutting down /tmp/tomcat12/webapp-runner.jar on port 45555 on Node Production-12<BR/>
+Sarting up /tmp/tomcat11/uptime.war on port 45555 on Node Production-11
+PID=24210
+
+Shutting down /tmp/tomcat12/webapp-runner.jar on port 45555 on Node Production-12
+
 INFO: Deploying Component Uptime;3 to Server tomcat12
 INFO: Deployed File uptime.war -> tomcat12:/tmp/tomcat12/uptime.war
-Sarting up /tmp/tomcat12/uptime.war on port 45555 on Node Production-12<BR/>PID=24143<BR/>
+Sarting up /tmp/tomcat12/uptime.war on port 45555 on Node Production-12
+PID=24143
+
 INFO: Completed Parallel Deployment
 INFO: Time taken 0.320000 seconds
 ```

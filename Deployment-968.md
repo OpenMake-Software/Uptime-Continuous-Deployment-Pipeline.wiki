@@ -22,18 +22,26 @@ INFO: Removing Component Uptime;1 from Server tomcat3
 INFO: Removed file /tmp/tomcat3/uptime.war
 INFO: Deploying Component Uptime;2 to Server tomcat3
 INFO: Deployed File uptime.war -> tomcat3:/tmp/tomcat3/uptime.war
-Sarting up /tmp/tomcat3/uptime.war on port 45555 on Node<BR/>PID=3143<BR/>
+Sarting up /tmp/tomcat3/uptime.war on port 45555 on Node
+PID=3143
+
 INFO: Removing Component Uptime;1 from Server tomcat4
 INFO: Removed file /tmp/tomcat4/uptime.war
 INFO: Deploying Component Uptime;2 to Server tomcat4
 INFO: Deployed File uptime.war -> tomcat4:/tmp/tomcat4/uptime.war
-Sarting up /tmp/tomcat4/uptime.war on port 45555 on Node<BR/>PID=3147<BR/>
+Sarting up /tmp/tomcat4/uptime.war on port 45555 on Node
+PID=3147
+
 INFO: Deploying Component Uptime;2 to Server tomcat6
 INFO: Deployed File uptime.war -> tomcat6:/tmp/tomcat6/uptime.war
-Sarting up /tmp/tomcat6/uptime.war on port 45555 on Node<BR/>PID=2875<BR/>
+Sarting up /tmp/tomcat6/uptime.war on port 45555 on Node
+PID=2875
+
 INFO: Deploying Component Uptime;2 to Server tomcat5
 INFO: Deployed File uptime.war -> tomcat5:/tmp/tomcat5/uptime.war
-Sarting up /tmp/tomcat5/uptime.war on port 45555 on Node<BR/>PID=2886<BR/>
+Sarting up /tmp/tomcat5/uptime.war on port 45555 on Node
+PID=2886
+
 INFO: Completed Parallel Deployment
 INFO: Time taken 0.250000 seconds
 ```

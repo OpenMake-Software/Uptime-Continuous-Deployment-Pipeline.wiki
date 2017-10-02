@@ -28,28 +28,44 @@ INFO: Item "Uptime War File": Checked out 1 file(s) from repository "Global Jenk
 INFO: Starting Sequential Deployment of Component Uptime;2
 INFO: Deploying Component Uptime;2 to Server tomcat7
 INFO: Deployed File uptime.war -> tomcat7:/tmp/tomcat7/uptime.war
-Sarting up /tmp/tomcat7/uptime.war on port 45555 on Node<BR/>PID=2863<BR/>
+Sarting up /tmp/tomcat7/uptime.war on port 45555 on Node
+PID=2863
+
 INFO: Deploying Component Uptime;2 to Server tomcat14
 INFO: Deployed File uptime.war -> tomcat14:/tmp/tomcat14/uptime.war
-Sarting up /tmp/tomcat14/uptime.war on port 45555 on Node<BR/>PID=2900<BR/>
+Sarting up /tmp/tomcat14/uptime.war on port 45555 on Node
+PID=2900
+
 INFO: Deploying Component Uptime;2 to Server tomcat8
 INFO: Deployed File uptime.war -> tomcat8:/tmp/tomcat8/uptime.war
-Sarting up /tmp/tomcat8/uptime.war on port 45555 on Node<BR/>PID=2871<BR/>
+Sarting up /tmp/tomcat8/uptime.war on port 45555 on Node
+PID=2871
+
 INFO: Deploying Component Uptime;2 to Server tomcat10
 INFO: Deployed File uptime.war -> tomcat10:/tmp/tomcat10/uptime.war
-Sarting up /tmp/tomcat10/uptime.war on port 45555 on Node<BR/>PID=2898<BR/>
+Sarting up /tmp/tomcat10/uptime.war on port 45555 on Node
+PID=2898
+
 INFO: Deploying Component Uptime;2 to Server tomcat13
 INFO: Deployed File uptime.war -> tomcat13:/tmp/tomcat13/uptime.war
-Sarting up /tmp/tomcat13/uptime.war on port 45555 on Node<BR/>PID=2900<BR/>
+Sarting up /tmp/tomcat13/uptime.war on port 45555 on Node
+PID=2900
+
 INFO: Deploying Component Uptime;2 to Server tomcat9
 INFO: Deployed File uptime.war -> tomcat9:/tmp/tomcat9/uptime.war
-Sarting up /tmp/tomcat9/uptime.war on port 45555 on Node<BR/>PID=2866<BR/>
+Sarting up /tmp/tomcat9/uptime.war on port 45555 on Node
+PID=2866
+
 INFO: Deploying Component Uptime;2 to Server tomcat11
 INFO: Deployed File uptime.war -> tomcat11:/tmp/tomcat11/uptime.war
-Sarting up /tmp/tomcat11/uptime.war on port 45555 on Node<BR/>PID=2896<BR/>
+Sarting up /tmp/tomcat11/uptime.war on port 45555 on Node
+PID=2896
+
 INFO: Deploying Component Uptime;2 to Server tomcat12
 INFO: Deployed File uptime.war -> tomcat12:/tmp/tomcat12/uptime.war
-Sarting up /tmp/tomcat12/uptime.war on port 45555 on Node<BR/>PID=2949<BR/>
+Sarting up /tmp/tomcat12/uptime.war on port 45555 on Node
+PID=2949
+
 INFO: Completed Parallel Deployment
 INFO: Time taken 0.340000 seconds
 ```

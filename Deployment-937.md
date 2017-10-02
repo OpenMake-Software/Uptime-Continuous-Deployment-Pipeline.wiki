@@ -13,6 +13,8 @@ INFO: Item "Uptime War File": Checked out 1 file(s) from repository "Global Jenk
 INFO: Removing Component Uptime;1 from Server tomcat-dev
 INFO: Deploying Component Uptime to Server tomcat-dev
 INFO: Deployed File uptime.war -> tomcat-dev:/tmp/tomcat-dev/uptime.war
-Sarting up /tmp/tomcat-dev/uptime.war on port 45555<BR/>PID=14303<BR/>
+Sarting up /tmp/tomcat-dev/uptime.war on port 45555
+PID=14303
+
 INFO: Time taken 0.140000 seconds
 ```

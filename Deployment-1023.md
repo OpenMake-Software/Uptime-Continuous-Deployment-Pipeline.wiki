@@ -20,17 +20,26 @@ INFO: Item "Uptime War File": Checked out 1 file(s) from repository "Global Jenk
 INFO: Starting Sequential Deployment of Component Uptime;3
 INFO: Deploying Component Uptime;3 to Server tomcat3
 INFO: Deployed File uptime.war -> tomcat3:/tmp/tomcat3/uptime.war
-Sarting up /tmp/tomcat3/uptime.war on port 45555 on Node Testing-3<BR/>PID=4687<BR/>
+Sarting up /tmp/tomcat3/uptime.war on port 45555 on Node Testing-3
+PID=4687
+
 INFO: Deploying Component Uptime;3 to Server tomcat4
 INFO: Deployed File uptime.war -> tomcat4:/tmp/tomcat4/uptime.war
-Sarting up /tmp/tomcat4/uptime.war on port 45555 on Node Testing-4<BR/>PID=4664<BR/>
+Sarting up /tmp/tomcat4/uptime.war on port 45555 on Node Testing-4
+PID=4664
+
 INFO: Deploying Component Uptime;3 to Server tomcat6
 INFO: Deployed File uptime.war -> tomcat6:/tmp/tomcat6/uptime.war
-Sarting up /tmp/tomcat6/uptime.war on port 45555 on Node Testing-6<BR/>PID=24884<BR/>
-Shutting down /tmp/tomcat5/webapp-runner.jar on port 45555 on Node Testing-5<BR/>
+Sarting up /tmp/tomcat6/uptime.war on port 45555 on Node Testing-6
+PID=24884
+
+Shutting down /tmp/tomcat5/webapp-runner.jar on port 45555 on Node Testing-5
+
 INFO: Deploying Component Uptime;3 to Server tomcat5
 INFO: Deployed File uptime.war -> tomcat5:/tmp/tomcat5/uptime.war
-Sarting up /tmp/tomcat5/uptime.war on port 45555 on Node Testing-5<BR/>PID=24823<BR/>
+Sarting up /tmp/tomcat5/uptime.war on port 45555 on Node Testing-5
+PID=24823
+
 INFO: Completed Parallel Deployment
 INFO: Time taken 0.210000 seconds
 ```

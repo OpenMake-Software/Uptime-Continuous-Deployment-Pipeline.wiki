@@ -11,6 +11,8 @@ INFO: Checked out /job//Uptime War/29/artifact/uptime.war;0
 INFO: Item "Uptime War File": Checked out 1 file(s) from repository "Global Jenkins Repo"
 INFO: Deploying Component Uptime;1 to Server tomcat-dev
 INFO: Deployed File uptime.war -> tomcat-dev:/tmp/tomcat-dev/uptime.war
-Sarting up /tmp/tomcat-dev/uptime.war on port 45555<BR/>PID=13092<BR/>
+Sarting up /tmp/tomcat-dev/uptime.war on port 45555
+PID=13092
+
 INFO: Time taken 0.120000 seconds
 ```

@@ -34,10 +34,18 @@ INFO: Deployed File uptime.war -> tomcat2:/tmp/tomcat2/uptime.war
 INFO: Deploying Component Uptime;1 to Server tomcat4
 INFO: Deployed File uptime.war -> tomcat3:/tmp/tomcat3/uptime.war
 INFO: Deployed File uptime.war -> tomcat4:/tmp/tomcat4/uptime.war
-Sarting up /tmp/tomcat1/uptime.war on port 45151<BR/>PID=15547<BR/>
-Sarting up /tmp/tomcat2/uptime.war on port 45252<BR/>PID=15600<BR/>
-Sarting up /tmp/tomcat3/uptime.war on port 45353<BR/>PID=15653<BR/>
-Sarting up /tmp/tomcat4/uptime.war on port 45454<BR/>PID=15712<BR/>
+Sarting up /tmp/tomcat1/uptime.war on port 45151
+PID=15547
+
+Sarting up /tmp/tomcat2/uptime.war on port 45252
+PID=15600
+
+Sarting up /tmp/tomcat3/uptime.war on port 45353
+PID=15653
+
+Sarting up /tmp/tomcat4/uptime.war on port 45454
+PID=15712
+
 INFO: Completed Parallel Deployment
 INFO: Time taken 0.260000 seconds
 ```

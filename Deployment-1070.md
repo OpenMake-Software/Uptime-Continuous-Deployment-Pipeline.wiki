@@ -18,14 +18,20 @@ INFO: Removing Component Uptime;8 from Server tomcat1
 INFO: Removing Component Uptime;8 from Server tomcat2
 INFO: Removed file /tmp/tomcat1/uptime.war
 INFO: Removed file /tmp/tomcat2/uptime.war
-Shutting down /tmp/tomcat1/webapp-runner.jar on port 45555 on Node Integration-56<BR/>
-Shutting down /tmp/tomcat2/webapp-runner.jar on port 45555 on Node Integration-56<BR/>
+Shutting down /tmp/tomcat1/webapp-runner.jar on port 45555 on Node Integration-56
+
+Shutting down /tmp/tomcat2/webapp-runner.jar on port 45555 on Node Integration-56
+
 INFO: Deploying Component Uptime;9 to Server tomcat2
 INFO: Deploying Component Uptime;9 to Server tomcat1
 INFO: Deployed File uptime.war -> tomcat1:/tmp/tomcat1/uptime.war
 INFO: Deployed File uptime.war -> tomcat2:/tmp/tomcat2/uptime.war
-Sarting up /tmp/tomcat1/uptime.war on port 45555 on Node Integration-56<BR/>PID=13234<BR/>
-Sarting up /tmp/tomcat2/uptime.war on port 45555 on Node Integration-56<BR/>PID=13517<BR/>
+Sarting up /tmp/tomcat1/uptime.war on port 45555 on Node Integration-56
+PID=13234
+
+Sarting up /tmp/tomcat2/uptime.war on port 45555 on Node Integration-56
+PID=13517
+
 INFO: Completed Parallel Deployment
 INFO: Time taken 0.190000 seconds
 ```

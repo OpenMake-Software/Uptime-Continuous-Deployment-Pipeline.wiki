@@ -42,14 +42,20 @@ INFO: Removed file /tmp/tomcat12/uptime.war
 INFO: Removed file /tmp/tomcat13/uptime.war
 INFO: Removed file /tmp/tomcat10/uptime.war
 INFO: Removed file /tmp/tomcat7/uptime.war
-Shutting down /tmp/tomcat8/webapp-runner.jar on port 45555 on Node Production-8<BR/>
-Shutting down /tmp/tomcat10/webapp-runner.jar on port 45555 on Node Production-10<BR/>
-Shutting down /tmp/tomcat14/webapp-runner.jar on port 45555 on Node Production-14<BR/>
-Shutting down /tmp/tomcat7/webapp-runner.jar on port 45555 on Node Production-7<BR/>H
+Shutting down /tmp/tomcat8/webapp-runner.jar on port 45555 on Node Production-8
+
+Shutting down /tmp/tomcat10/webapp-runner.jar on port 45555 on Node Production-10
+
+Shutting down /tmp/tomcat14/webapp-runner.jar on port 45555 on Node Production-14
+
+Shutting down /tmp/tomcat7/webapp-runner.jar on port 45555 on Node Production-7
+H
 Shutting down /tmp/tomcat13/webapp-runner.jar on port 45555 on Node Production-13<BR
 Shutting down /tmp/tomcat11/webapp-runner.jar on port 45555 on Node Production-11<BR
-Shutting down /tmp/tomcat9/webapp-runner.jar on port 45555 on Node Production-9<BR/>
-Shutting down /tmp/tomcat12/webapp-runner.jar on port 45555 on Node Production-12<BR/>
+Shutting down /tmp/tomcat9/webapp-runner.jar on port 45555 on Node Production-9
+
+Shutting down /tmp/tomcat12/webapp-runner.jar on port 45555 on Node Production-12
+
 INFO: Deploying Component Uptime;5 to Server tomcat14
 INFO: Deploying Component Uptime;5 to Server tomcat8
 INFO: Deploying Component Uptime;5 to Server tomcat10
@@ -66,9 +72,19 @@ INFO: Deployed File uptime.war -> tomcat10:/tmp/tomcat10/uptime.war
 INFO: Deployed File uptime.war -> tomcat8:/tmp/tomcat8/uptime.war
 INFO: Deployed File uptime.war -> tomcat9:/tmp/tomcat9/uptime.war
 INFO: Deployed File uptime.war -> tomcat13:/tmp/tomcat13/uptime.war
-Sarting up /tmp/tomcat14/uptime.war on port 45555 on Node Production-14<BR/>PID=25107<BR/>
-Sarting up /tmp/tomcat12/uptime.war on port 45555 on Node Production-12<BR/>PID=25145<BR/>
-Sarting up /tmp/tomcat11/uptime.war on port 45555 on Node Production-11<BR/>PID=25267<BR/>
-Sarting up /tmp/tomcat10/uptime.war on port 45555 on Node Production-10<BR/>PID=25185<BR/>
-Sarting up /tmp/tomcat13/uptime.war on port 45555 on Node Production-13<BR/>PID=25087<BR/>
+Sarting up /tmp/tomcat14/uptime.war on port 45555 on Node Production-14
+PID=25107
+
+Sarting up /tmp/tomcat12/uptime.war on port 45555 on Node Production-12
+PID=25145
+
+Sarting up /tmp/tomcat11/uptime.war on port 45555 on Node Production-11
+PID=25267
+
+Sarting up /tmp/tomcat10/uptime.war on port 45555 on Node Production-10
+PID=25185
+
+Sarting up /tmp/tomcat13/uptime.war on port 45555 on Node Production-13
+PID=25087
+
 ```

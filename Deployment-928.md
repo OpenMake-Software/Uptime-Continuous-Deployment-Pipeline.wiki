@@ -17,6 +17,8 @@ WARNING: No credentials for Server 'tomcat2' - unable to deploy
 WARNING: No credentials for Server 'tomcat3' - unable to deploy
 INFO: Deploying Component Uptime to Server tomcat1
 INFO: Deployed File uptime.war -> tomcat1:/tmp/tomcat1/uptime.war
-Sarting up /tmp/tomcat1/uptime.war on port 5151<BR/>PID=7590<BR/>
+Sarting up /tmp/tomcat1/uptime.war on port 5151
+PID=7590
+
 INFO: Time taken 0.120000 seconds
 ```

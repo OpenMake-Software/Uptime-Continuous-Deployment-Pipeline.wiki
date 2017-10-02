@@ -15,6 +15,8 @@ INFO: Removing Component Uptime;2 from Server tomcat-dev
 INFO: Removed file /tmp/tomcat-dev/uptime.war
 INFO: Deploying Component Uptime to Server tomcat-dev
 INFO: Deployed File uptime.war -> tomcat-dev:/tmp/tomcat-dev/uptime.war
-Sarting up /tmp/tomcat-dev/uptime.war on port 45555 on Node Dev<BR/>PID=2804<BR/>
+Sarting up /tmp/tomcat-dev/uptime.war on port 45555 on Node Dev
+PID=2804
+
 INFO: Time taken 0.110000 seconds
 ```

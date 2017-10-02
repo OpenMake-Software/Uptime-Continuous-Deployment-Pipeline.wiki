@@ -42,13 +42,19 @@ INFO: Removed file /tmp/tomcat14/uptime.war
 INFO: Removed file /tmp/tomcat8/uptime.war
 INFO: Removed file /tmp/tomcat13/uptime.war
 INFO: Removed file /tmp/tomcat7/uptime.war
-Shutting down /tmp/tomcat12/webapp-runner.jar on port 45555 on Node Testing-53<BR/>
+Shutting down /tmp/tomcat12/webapp-runner.jar on port 45555 on Node Testing-53
+
 Shutting down /tmp/tomcat11/webapp-runner.jar on port 45555 on Node Testing-53<BR/
-Shutting down /tmp/tomcat10/webapp-runner.jar on port 45555 on Node Testing-53<BR/>
-Shutting down /tmp/tomcat8/webapp-runner.jar on port 45555 on Node Testing-53<BR/>
-Shutting down /tmp/tomcat9/webapp-runner.jar on port 45555 on Node Testing-53<BR/>
-Shutting down /tmp/tomcat13/webapp-runner.jar on port 45555 on Node Testing-53<BR/>
-Shutting down /tmp/tomcat7/webapp-runner.jar on port 45555 on Node Testing-53<BR/>
+Shutting down /tmp/tomcat10/webapp-runner.jar on port 45555 on Node Testing-53
+
+Shutting down /tmp/tomcat8/webapp-runner.jar on port 45555 on Node Testing-53
+
+Shutting down /tmp/tomcat9/webapp-runner.jar on port 45555 on Node Testing-53
+
+Shutting down /tmp/tomcat13/webapp-runner.jar on port 45555 on Node Testing-53
+
+Shutting down /tmp/tomcat7/webapp-runner.jar on port 45555 on Node Testing-53
+
 Shutting down /tmp/tomcat14/webapp-runner.jar on port
 INFO: Deploying Component Uptime;7 to Server tomcat10
 INFO: Deploying Component Uptime;7 to Server tomcat7
@@ -66,14 +72,26 @@ INFO: Deployed File uptime.war -> tomcat7:/tmp/tomcat7/uptime.war
 INFO: Deployed File uptime.war -> tomcat13:/tmp/tomcat13/uptime.war
 INFO: Deployed File uptime.war -> tomcat9:/tmp/tomcat9/uptime.war
 INFO: Deployed File uptime.war -> tomcat14:/tmp/tomcat14/uptime.war
-Sarting up /tmp/tomcat8/uptime.war on port 45555 on Node Testing-53<BR/>PID=25825<BR/>
-Sarting up /tmp/tomcat11/uptime.war on port 45555 on Node Testing-53<BR/>PID=25898<BR/>
-Sarting up /tmp/tomcat10/uptime.war on port 45555 on Node Testing-53<BR/>PID=25831<BR/
-Sarting up /tmp/tomcat7/uptime.war on port 45555 on Node Testing-53<BR/>PID=25882<BR/>
-Sarting up /tmp/tomcat14/uptime.war on port 45555 on Node Testing-53<BR/>PID=25747<BR/
-Sarting up /tmp/tomcat12/uptime.war on port 45555 on Node Testing-53<BR/>PID=25855<BR/
-Sarting up /tmp/tomcat13/uptime.war on port 45555 on Node Testing-53<BR/>PID=25748<BR/
-Sarting up /tmp/tomcat9/uptime.war on port 45555 on Node Testing-53<BR/>PID=25849<BR/>
+Sarting up /tmp/tomcat8/uptime.war on port 45555 on Node Testing-53
+PID=25825
+
+Sarting up /tmp/tomcat11/uptime.war on port 45555 on Node Testing-53
+PID=25898
+
+Sarting up /tmp/tomcat10/uptime.war on port 45555 on Node Testing-53
+PID=25831<BR/
+Sarting up /tmp/tomcat7/uptime.war on port 45555 on Node Testing-53
+PID=25882
+
+Sarting up /tmp/tomcat14/uptime.war on port 45555 on Node Testing-53
+PID=25747<BR/
+Sarting up /tmp/tomcat12/uptime.war on port 45555 on Node Testing-53
+PID=25855<BR/
+Sarting up /tmp/tomcat13/uptime.war on port 45555 on Node Testing-53
+PID=25748<BR/
+Sarting up /tmp/tomcat9/uptime.war on port 45555 on Node Testing-53
+PID=25849
+
 INFO: Completed Parallel Deployment
 INFO: Time taken 0.400000 seconds
 ```

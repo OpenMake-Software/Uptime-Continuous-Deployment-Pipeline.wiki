@@ -28,52 +28,76 @@ INFO: Item "Uptime War File": Checked out 1 file(s) from repository "Global Jenk
 INFO: Starting Sequential Deployment of Component Uptime;2
 INFO: Removing Component Uptime;5 from Server tomcat7
 INFO: Removed file /tmp/tomcat7/uptime.war
-Shutting down /tmp/tomcat7/webapp-runner.jar on port 45555 on Node Production-7<BR/>
+Shutting down /tmp/tomcat7/webapp-runner.jar on port 45555 on Node Production-7
+
 INFO: Deploying Component Uptime;2 to Server tomcat7
 INFO: Deployed File uptime.war -> tomcat7:/tmp/tomcat7/uptime.war
-Sarting up /tmp/tomcat7/uptime.war on port 45555 on Node Production-7<BR/>PID=25464<BR/>
+Sarting up /tmp/tomcat7/uptime.war on port 45555 on Node Production-7
+PID=25464
+
 INFO: Removing Component Uptime;5 from Server tomcat14
 INFO: Removed file /tmp/tomcat14/uptime.war
-Shutting down /tmp/tomcat14/webapp-runner.jar on port 45555 on Node Production-14<BR/>
+Shutting down /tmp/tomcat14/webapp-runner.jar on port 45555 on Node Production-14
+
 INFO: Deploying Component Uptime;2 to Server tomcat14
 INFO: Deployed File uptime.war -> tomcat14:/tmp/tomcat14/uptime.war
-Sarting up /tmp/tomcat14/uptime.war on port 45555 on Node Production-14<BR/>PID=25331<BR/>
+Sarting up /tmp/tomcat14/uptime.war on port 45555 on Node Production-14
+PID=25331
+
 INFO: Removing Component Uptime;5 from Server tomcat8
 INFO: Removed file /tmp/tomcat8/uptime.war
-Shutting down /tmp/tomcat8/webapp-runner.jar on port 45555 on Node Production-8<BR/>
+Shutting down /tmp/tomcat8/webapp-runner.jar on port 45555 on Node Production-8
+
 INFO: Deploying Component Uptime;2 to Server tomcat8
 INFO: Deployed File uptime.war -> tomcat8:/tmp/tomcat8/uptime.war
-Sarting up /tmp/tomcat8/uptime.war on port 45555 on Node Production-8<BR/>PID=25399<BR/>
+Sarting up /tmp/tomcat8/uptime.war on port 45555 on Node Production-8
+PID=25399
+
 INFO: Removing Component Uptime;5 from Server tomcat10
 INFO: Removed file /tmp/tomcat10/uptime.war
-Shutting down /tmp/tomcat10/webapp-runner.jar on port 45555 on Node Production-10<BR/>
+Shutting down /tmp/tomcat10/webapp-runner.jar on port 45555 on Node Production-10
+
 INFO: Deploying Component Uptime;2 to Server tomcat10
 INFO: Deployed File uptime.war -> tomcat10:/tmp/tomcat10/uptime.war
-Sarting up /tmp/tomcat10/uptime.war on port 45555 on Node Production-10<BR/>PID=25407<BR/>
+Sarting up /tmp/tomcat10/uptime.war on port 45555 on Node Production-10
+PID=25407
+
 INFO: Removing Component Uptime;5 from Server tomcat13
 INFO: Removed file /tmp/tomcat13/uptime.war
-Shutting down /tmp/tomcat13/webapp-runner.jar on port 45555 on Node Production-13<BR/>
+Shutting down /tmp/tomcat13/webapp-runner.jar on port 45555 on Node Production-13
+
 INFO: Deploying Component Uptime;2 to Server tomcat13
 INFO: Deployed File uptime.war -> tomcat13:/tmp/tomcat13/uptime.war
-Sarting up /tmp/tomcat13/uptime.war on port 45555 on Node Production-13<BR/>PID=25272<BR/>
+Sarting up /tmp/tomcat13/uptime.war on port 45555 on Node Production-13
+PID=25272
+
 INFO: Removing Component Uptime;5 from Server tomcat9
 INFO: Removed file /tmp/tomcat9/uptime.war
-Shutting down /tmp/tomcat9/webapp-runner.jar on port 45555 on Node Production-9<BR/>
+Shutting down /tmp/tomcat9/webapp-runner.jar on port 45555 on Node Production-9
+
 INFO: Deploying Component Uptime;2 to Server tomcat9
 INFO: Deployed File uptime.war -> tomcat9:/tmp/tomcat9/uptime.war
-Sarting up /tmp/tomcat9/uptime.war on port 45555 on Node Production-9<BR/>PID=25410<BR/>
+Sarting up /tmp/tomcat9/uptime.war on port 45555 on Node Production-9
+PID=25410
+
 INFO: Removing Component Uptime;5 from Server tomcat11
 INFO: Removed file /tmp/tomcat11/uptime.war
-Shutting down /tmp/tomcat11/webapp-runner.jar on port 45555 on Node Production-11<BR/>
+Shutting down /tmp/tomcat11/webapp-runner.jar on port 45555 on Node Production-11
+
 INFO: Deploying Component Uptime;2 to Server tomcat11
 INFO: Deployed File uptime.war -> tomcat11:/tmp/tomcat11/uptime.war
-Sarting up /tmp/tomcat11/uptime.war on port 45555 on Node Production-11<BR/>PID=25466<BR/>
+Sarting up /tmp/tomcat11/uptime.war on port 45555 on Node Production-11
+PID=25466
+
 INFO: Removing Component Uptime;5 from Server tomcat12
 INFO: Removed file /tmp/tomcat12/uptime.war
-Shutting down /tmp/tomcat12/webapp-runner.jar on port 45555 on Node Production-12<BR/>
+Shutting down /tmp/tomcat12/webapp-runner.jar on port 45555 on Node Production-12
+
 INFO: Deploying Component Uptime;2 to Server tomcat12
 INFO: Deployed File uptime.war -> tomcat12:/tmp/tomcat12/uptime.war
-Sarting up /tmp/tomcat12/uptime.war on port 45555 on Node Production-12<BR/>PID=25375<BR/>
+Sarting up /tmp/tomcat12/uptime.war on port 45555 on Node Production-12
+PID=25375
+
 INFO: Completed Parallel Deployment
 INFO: Time taken 0.350000 seconds
 ```

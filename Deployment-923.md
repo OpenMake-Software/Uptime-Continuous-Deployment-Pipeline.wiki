@@ -11,6 +11,8 @@ INFO: Checked out /job//Uptime War/26/artifact/uptime.war;0
 INFO: Item "Uptime War File": Checked out 1 file(s) from repository "Global Jenkins Repo"
 INFO: Deploying Component Uptime to Server voltron
 INFO: Deployed File uptime.war -> voltron:/tmp/uptime.war
-Sarting up /tmp/uptime.war on port 5050<BR/>PID=6020<BR/>
+Sarting up /tmp/uptime.war on port 5050
+PID=6020
+
 INFO: Time taken 0.110000 seconds
 ```

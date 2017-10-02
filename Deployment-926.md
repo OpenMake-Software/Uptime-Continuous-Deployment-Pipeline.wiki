@@ -9,9 +9,12 @@ INFO: Deployed File webapp-runner.jar -> voltron:/tmp/webapp-runner.jar
 INFO: Deploying Component Uptime
 INFO: Checked out /job//Uptime War/26/artifact/uptime.war;0
 INFO: Item "Uptime War File": Checked out 1 file(s) from repository "Global Jenkins Repo"
-Shutting down /tmp/uptime.war on port 5050<BR/>
+Shutting down /tmp/uptime.war on port 5050
+
 INFO: Deploying Component Uptime to Server voltron
 INFO: Deployed File uptime.war -> voltron:/tmp/uptime.war
-Sarting up /tmp/uptime.war on port 5050<BR/>PID=7157<BR/>
+Sarting up /tmp/uptime.war on port 5050
+PID=7157
+
 INFO: Time taken 0.120000 seconds
 ```

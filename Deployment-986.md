@@ -58,14 +58,30 @@ INFO: Deployed File uptime.war -> tomcat13:/tmp/tomcat13/uptime.war
 INFO: Deployed File uptime.war -> tomcat14:/tmp/tomcat14/uptime.war
 INFO: Deployed File uptime.war -> tomcat8:/tmp/tomcat8/uptime.war
 INFO: Deployed File uptime.war -> tomcat9:/tmp/tomcat9/uptime.war
-Sarting up /tmp/tomcat11/uptime.war on port 45555 on Node<BR/>PID=23148<BR/>
-Sarting up /tmp/tomcat12/uptime.war on port 45555 on Node<BR/>PID=23123<BR/>
-Sarting up /tmp/tomcat10/uptime.war on port 45555 on Node<BR/>PID=23147<BR/>
-Sarting up /tmp/tomcat14/uptime.war on port 45555 on Node<BR/>PID=23130<BR/>
-Sarting up /tmp/tomcat7/uptime.war on port 45555 on Node<BR/>PID=23175<BR/>
-Sarting up /tmp/tomcat13/uptime.war on port 45555 on Node<BR/>PID=23147<BR/>
-Sarting up /tmp/tomcat9/uptime.war on port 45555 on Node<BR/>PID=23152<BR/>
-Sarting up /tmp/tomcat8/uptime.war on port 45555 on Node<BR/>PID=23180<BR/>
+Sarting up /tmp/tomcat11/uptime.war on port 45555 on Node
+PID=23148
+
+Sarting up /tmp/tomcat12/uptime.war on port 45555 on Node
+PID=23123
+
+Sarting up /tmp/tomcat10/uptime.war on port 45555 on Node
+PID=23147
+
+Sarting up /tmp/tomcat14/uptime.war on port 45555 on Node
+PID=23130
+
+Sarting up /tmp/tomcat7/uptime.war on port 45555 on Node
+PID=23175
+
+Sarting up /tmp/tomcat13/uptime.war on port 45555 on Node
+PID=23147
+
+Sarting up /tmp/tomcat9/uptime.war on port 45555 on Node
+PID=23152
+
+Sarting up /tmp/tomcat8/uptime.war on port 45555 on Node
+PID=23180
+
 INFO: Completed Parallel Deployment
 INFO: Time taken 0.400000 seconds
 ```

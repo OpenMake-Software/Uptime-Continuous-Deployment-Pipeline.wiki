@@ -18,20 +18,30 @@ INFO: Deploying Component Uptime;3
 INFO: Checked out /job//Uptime War/36/artifact/uptime.war;0
 INFO: Item "Uptime War File": Checked out 1 file(s) from repository "Global Jenkins Repo"
 INFO: Starting Sequential Deployment of Component Uptime;3
-Shutting down /tmp/tomcat3/webapp-runner.jar on port 45555 on Node Testing-3<BR/>
+Shutting down /tmp/tomcat3/webapp-runner.jar on port 45555 on Node Testing-3
+
 INFO: Deploying Component Uptime;3 to Server tomcat3
 INFO: Deployed File uptime.war -> tomcat3:/tmp/tomcat3/uptime.war
-Sarting up /tmp/tomcat3/uptime.war on port 45555 on Node Testing-3<BR/>PID=3416<BR/>
-Shutting down /tmp/tomcat4/webapp-runner.jar on port 45555 on Node Testing-4<BR/>
+Sarting up /tmp/tomcat3/uptime.war on port 45555 on Node Testing-3
+PID=3416
+
+Shutting down /tmp/tomcat4/webapp-runner.jar on port 45555 on Node Testing-4
+
 INFO: Deploying Component Uptime;3 to Server tomcat4
 INFO: Deployed File uptime.war -> tomcat4:/tmp/tomcat4/uptime.war
-Sarting up /tmp/tomcat4/uptime.war on port 45555 on Node Testing-4<BR/>PID=3420<BR/>
+Sarting up /tmp/tomcat4/uptime.war on port 45555 on Node Testing-4
+PID=3420
+
 INFO: Deploying Component Uptime;3 to Server tomcat6
 INFO: Deployed File uptime.war -> tomcat6:/tmp/tomcat6/uptime.war
-Sarting up /tmp/tomcat6/uptime.war on port 45555 on Node Testing-6<BR/>PID=23577<BR/>
+Sarting up /tmp/tomcat6/uptime.war on port 45555 on Node Testing-6
+PID=23577
+
 INFO: Deploying Component Uptime;3 to Server tomcat5
 INFO: Deployed File uptime.war -> tomcat5:/tmp/tomcat5/uptime.war
-Sarting up /tmp/tomcat5/uptime.war on port 45555 on Node Testing-5<BR/>PID=23587<BR/>
+Sarting up /tmp/tomcat5/uptime.war on port 45555 on Node Testing-5
+PID=23587
+
 INFO: Completed Parallel Deployment
 INFO: Time taken 0.220000 seconds
 ```

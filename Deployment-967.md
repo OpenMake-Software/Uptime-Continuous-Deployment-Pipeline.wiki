@@ -22,6 +22,10 @@ INFO: Deploying Component Uptime;2 to Server tomcat1
 INFO: Deploying Component Uptime;2 to Server tomcat2
 INFO: Deployed File uptime.war -> tomcat1:/tmp/tomcat1/uptime.war
 INFO: Deployed File uptime.war -> tomcat2:/tmp/tomcat2/uptime.war
-Sarting up /tmp/tomcat1/uptime.war on port 45555 on Node<BR/>PID=3151<BR/>
-Sarting up /tmp/tomcat2/uptime.war on port 45555 on Node<BR/>PID=3178<BR/>
+Sarting up /tmp/tomcat1/uptime.war on port 45555 on Node
+PID=3151
+
+Sarting up /tmp/tomcat2/uptime.war on port 45555 on Node
+PID=3178
+
 ```
