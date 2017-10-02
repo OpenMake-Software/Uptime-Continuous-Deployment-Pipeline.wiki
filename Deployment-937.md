@@ -1,3 +1,4 @@
+*09/22/2017 09:41* -- Deployment succeeded to Uptime Dev
 ```
 INFO: Starting deployment #937
 INFO: Deploying Application "Uptime War for Tomcat" into Environment "Uptime Dev"

@@ -1,3 +1,4 @@
+*09/21/2017 11:29* -- Deployment succeeded to Uptime Integration
 ```
 INFO: Starting deployment #918
 INFO: Deploying Application "Uptime War for Tomcat" into Environment "Redhat-local"

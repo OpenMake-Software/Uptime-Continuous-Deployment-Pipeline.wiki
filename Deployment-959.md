@@ -1,3 +1,4 @@
+*09/26/2017 13:37* -- Deployment failed to Uptime Dev
 ```
 INFO: Starting deployment #959
 INFO: Deploying Application "Uptime War for Tomcat" into Environment "Uptime Dev"

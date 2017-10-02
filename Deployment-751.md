@@ -1,3 +1,4 @@
+*06/23/2017 12:11* -- Deployment succeeded to Linux Tomcat
 ```
 INFO: Starting deployment #751
 INFO: Deploying Application "Uptime War for Tomcat" into Environment "Linux Tomcat"

@@ -1,3 +1,4 @@
+*09/27/2017 16:55* -- Deployment succeeded to Uptime Integration
 ```
 INFO: Starting deployment #1053
 INFO: Deploying Application "Uptime War for Tomcat;6" into Environment "Uptime Integration"

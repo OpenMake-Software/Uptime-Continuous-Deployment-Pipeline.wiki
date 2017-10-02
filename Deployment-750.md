@@ -1,3 +1,4 @@
+*06/23/2017 12:06* -- Deployment succeeded to AWS Dev
 ```
 INFO: Starting deployment #750
 INFO: Deploying Application "Uptime War for Tomcat" into Environment "AWS Dev"
