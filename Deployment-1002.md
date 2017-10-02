@@ -1,4 +1,4 @@
-*09/27/2017 14:31* -- Deployment succeeded to Uptime Testing
+* Deployment succeeded to Uptime Testing at 09/27/2017 14:31
 ```
 INFO: Starting deployment #1002
 INFO: Deploying Application "Uptime War for Tomcat;3" into Environment "Uptime Testing"

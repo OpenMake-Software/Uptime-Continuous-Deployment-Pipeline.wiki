@@ -1,4 +1,4 @@
-*09/21/2017 11:22* -- Deployment failed to Uptime Integration
+* Deployment failed to Uptime Integration at 09/21/2017 11:22
 ```
 INFO: Starting deployment #916
 INFO: Deploying Application "Uptime War for Tomcat" into Environment "Redhat-local"
