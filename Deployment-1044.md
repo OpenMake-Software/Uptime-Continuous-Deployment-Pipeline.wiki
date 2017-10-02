@@ -1,4 +1,4 @@
-* Deployment succeeded to Uptime Production at 09/27/2017 15:54
+# Deployment succeeded to Uptime Production at 09/27/2017 15:54
 ```
 INFO: Starting deployment #1044
 INFO: Deploying Application "Uptime War for Tomcat;4" into Environment "Uptime Production"

@@ -1,4 +1,4 @@
-* Deployment succeeded to Uptime Production at 09/27/2017 15:12
+# Deployment succeeded to Uptime Production at 09/27/2017 15:12
 ```
 INFO: Starting deployment #1027
 INFO: Deploying Application "Uptime War for Tomcat;3" into Environment "Uptime Production"
