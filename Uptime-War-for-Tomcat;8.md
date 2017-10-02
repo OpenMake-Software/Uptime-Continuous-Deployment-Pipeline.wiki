@@ -9,18 +9,18 @@ Application Version Uptime War for Tomcat;8 is currently in the GLOBAL.My Pipeli
 - [X] Approve
 - [ ] Reject
 ### History
-* *09/28/2017 10:42* --Deployment succeeded to Uptime Production #[1066](Deployment-1066)
+* *09/28/2017 10:42* --Deployment succeeded to Uptime Production [#1066](Deployment-1066)
 * *09/28/2017 10:42* -- Moved to Domain "Production": 
  by admin
-* *09/28/2017 10:41* --Deployment succeeded to Uptime Testing #[1065](Deployment-1065)
+* *09/28/2017 10:41* --Deployment succeeded to Uptime Testing [#1065](Deployment-1065)
 * *09/28/2017 10:41* -- Moved to Domain "Testing": 
  by admin
-* *09/28/2017 10:40* --Deployment succeeded to Uptime Integration #[1064](Deployment-1064)
+* *09/28/2017 10:40* --Deployment succeeded to Uptime Integration [#1064](Deployment-1064)
 * *09/28/2017 10:40* -- Moved to Domain "Integration": 
  by admin
 * *09/28/2017 10:39* --Approved by admin
-* *09/28/2017 09:23* --Deployment succeeded to Uptime Dev #[1063](Deployment-1063)
-* *09/28/2017 08:49* --Deployment succeeded to Uptime Dev #[1062](Deployment-1062)
+* *09/28/2017 09:23* --Deployment succeeded to Uptime Dev [#1063](Deployment-1063)
+* *09/28/2017 08:49* --Deployment succeeded to Uptime Dev [#1062](Deployment-1062)
 * *09/28/2017 08:49* -- Created by admin
 ## Components
 * Tomcat-WebAppRunner;1 Built by [WebApp-Runner #3](buildjobs-WebApp-Runner-3)
