@@ -1,0 +1,10 @@
+INFO:&nbsp;Starting&nbsp;deployment&nbsp;#944
+INFO:&nbsp;Deploying&nbsp;Application&nbsp;"Uptime&nbsp;War&nbsp;for&nbsp;Tomcat;1"&nbsp;into&nbsp;Environment&nbsp;"Uptime&nbsp;Integration"
+INFO:&nbsp;Deploying&nbsp;Component&nbsp;WebAppRunner;1
+INFO:&nbsp;Checked&nbsp;out&nbsp;/job//WebApp-Runner/3/artifact/webapp-runner.jar;0
+INFO:&nbsp;Item&nbsp;"WebAppRunner&nbsp;Jar":&nbsp;Checked&nbsp;out&nbsp;1&nbsp;file(s)&nbsp;from&nbsp;repository&nbsp;"Global&nbsp;Jenkins&nbsp;Repo"
+INFO:&nbsp;Starting&nbsp;Parallel&nbsp;Deployment&nbsp;of&nbsp;Component&nbsp;WebAppRunner;1
+INFO:&nbsp;Deploying&nbsp;Component&nbsp;WebAppRunner;1&nbsp;to&nbsp;Server&nbsp;tomcat1
+INFO:&nbsp;Deploying&nbsp;Component&nbsp;WebAppRunner;1&nbsp;to&nbsp;Server&nbsp;tomcat2
+INFO:&nbsp;Deploying&nbsp;Component&nbsp;WebAppRunner;1&nbsp;to&nbsp;Server&nbsp;tomcat4
+INFO:&nbsp;Deploying&nbsp;Component&nbsp;WebAppRunner;1&nbsp;to&nbsp;Server&nbsp;tomcat3

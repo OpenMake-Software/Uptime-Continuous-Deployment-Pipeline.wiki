@@ -1,0 +1,12 @@
+INFO:&nbsp;Starting&nbsp;deployment&nbsp;#751
+INFO:&nbsp;Deploying&nbsp;Application&nbsp;"Uptime&nbsp;War&nbsp;for&nbsp;Tomcat"&nbsp;into&nbsp;Environment&nbsp;"Linux&nbsp;Tomcat"
+WARNING:&nbsp;component&nbsp;1742&nbsp;'Uptime&nbsp;Install'&nbsp;is&nbsp;not&nbsp;associated&nbsp;with&nbsp;any&nbsp;servers
+INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime&nbsp;Install
+INFO:&nbsp;Checked&nbsp;out&nbsp;/job//Uptime&nbsp;War/19/artifact/appspec.yml;0
+INFO:&nbsp;Item&nbsp;"Uptime&nbsp;CodeDeploy&nbsp;Install&nbsp;App&nbsp;Spec":&nbsp;Checked&nbsp;out&nbsp;1&nbsp;file(s)&nbsp;from&nbsp;repository&nbsp;"Global&nbsp;Jenkins&nbsp;Repo"
+INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime
+INFO:&nbsp;Checked&nbsp;out&nbsp;/job//Uptime&nbsp;War/19/artifact/uptime.war;0
+INFO:&nbsp;Item&nbsp;"Uptime&nbsp;War&nbsp;File":&nbsp;Checked&nbsp;out&nbsp;1&nbsp;file(s)&nbsp;from&nbsp;repository&nbsp;"Global&nbsp;Jenkins&nbsp;Repo"
+INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime&nbsp;to&nbsp;Server&nbsp;redhat72
+INFO:&nbsp;Deployed&nbsp;File&nbsp;uptime.war&nbsp;->&nbsp;redhat72:/var/lib/tomcat/webapps\uptime.war
+INFO:&nbsp;Time&nbsp;taken&nbsp;0.060000&nbsp;seconds

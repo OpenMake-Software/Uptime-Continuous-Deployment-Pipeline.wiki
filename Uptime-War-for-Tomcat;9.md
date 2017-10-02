@@ -22,5 +22,5 @@ Application Version Uptime War for Tomcat;9 is currently in the GLOBAL.My Pipeli
 * *09/29/2017 10:08* --Deployment succeeded to Uptime Dev #1069
 * *09/29/2017 10:08* -- Created by admin
 ## Components
-* Tomcat-WebAppRunner;1 Built by [WebApp-Runner #3](http://rocket:28080/job/WebApp-Runner/3)
-* Uptime;9 Built by [Uptime War #56](http://rocket:28080/job/Uptime%20War/56)
+* Tomcat-WebAppRunner;1 Built by [WebApp-Runner #3](buildjobs/WebApp-Runner/3)
+* Uptime;9 Built by [Uptime War #56](buildjobs/Uptime War/56)
