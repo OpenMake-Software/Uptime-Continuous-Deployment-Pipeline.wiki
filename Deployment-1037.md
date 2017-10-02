@@ -1,0 +1,17 @@
+```
+INFO:&nbsp;Starting&nbsp;deployment&nbsp;#1037
+INFO:&nbsp;Deploying&nbsp;Application&nbsp;"Uptime&nbsp;War&nbsp;for&nbsp;Tomcat;4"&nbsp;into&nbsp;Environment&nbsp;"Uptime&nbsp;Dev"
+INFO:&nbsp;Deploying&nbsp;Component&nbsp;WebAppRunner;1
+INFO:&nbsp;Checked&nbsp;out&nbsp;/job//WebApp-Runner/3/artifact/webapp-runner.jar;0
+INFO:&nbsp;Item&nbsp;"WebAppRunner&nbsp;Jar":&nbsp;Checked&nbsp;out&nbsp;1&nbsp;file(s)&nbsp;from&nbsp;repository&nbsp;"Global&nbsp;Jenkins&nbsp;Repo"
+INFO:&nbsp;Deploying&nbsp;Component&nbsp;WebAppRunner;1&nbsp;to&nbsp;Server&nbsp;tomcat-dev
+INFO:&nbsp;Deployed&nbsp;File&nbsp;webapp-runner.jar&nbsp;->&nbsp;tomcat-dev:/tmp/tomcat-dev/webapp-runner.jar
+INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime;4
+INFO:&nbsp;Checked&nbsp;out&nbsp;/job//Uptime&nbsp;War/47/artifact/uptime.war;0
+INFO:&nbsp;Item&nbsp;"Uptime&nbsp;War&nbsp;File":&nbsp;Checked&nbsp;out&nbsp;1&nbsp;file(s)&nbsp;from&nbsp;repository&nbsp;"Global&nbsp;Jenkins&nbsp;Repo"
+Shutting&nbsp;down&nbsp;/tmp/tomcat-dev/webapp-runner.jar&nbsp;on&nbsp;port&nbsp;45555&nbsp;on&nbsp;Node&nbsp;Dev<BR/>
+INFO:&nbsp;Deploying&nbsp;Component&nbsp;Uptime;4&nbsp;to&nbsp;Server&nbsp;tomcat-dev
+INFO:&nbsp;Deployed&nbsp;File&nbsp;uptime.war&nbsp;->&nbsp;tomcat-dev:/tmp/tomcat-dev/uptime.war
+Sarting&nbsp;up&nbsp;/tmp/tomcat-dev/uptime.war&nbsp;on&nbsp;port&nbsp;45555&nbsp;on&nbsp;Node&nbsp;Dev<BR/>PID=5278<BR/>
+INFO:&nbsp;Time&nbsp;taken&nbsp;0.110000&nbsp;seconds
+```
