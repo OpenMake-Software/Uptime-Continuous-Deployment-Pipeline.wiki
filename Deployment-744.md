@@ -1,6 +1,5 @@
 ## Deployment failed to AWS Dev at 06/22/2017 09:54
 ### Change Requests
-### Commit
 ```
 INFO: Starting deployment #744
 INFO: Deploying Application "Uptime War for Tomcat" into Environment "AWS Dev"
