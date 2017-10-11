@@ -22,4 +22,8 @@ INFO: Deployed File webapp-runner.jar -> tomcat10:/tmp/tomcat10/webapp-runner.ja
 INFO: Deploying Component Tomcat-WebAppRunner;1 to Server tomcat13
 INFO: Deployed File webapp-runner.jar -> tomcat13:/tmp/tomcat13/webapp-runner.jar
 INFO: Deploying Component Tomcat-WebAppRunner;1 to Server tomcat9
+INFO: Deployed File webapp-runner.jar -> tomcat9:/tmp/tomcat9/webapp-runner.jar
+INFO: Deploying Component Tomcat-WebAppRunner;1 to Server tomcat11
+INFO: Deployed File webapp-runner.jar -> tomcat11:/tmp/tomcat11/webapp-runner.jar
+INFO: Deploying Component Tomcat-WebAppRunner;1 to Server tomcat12
 ```
