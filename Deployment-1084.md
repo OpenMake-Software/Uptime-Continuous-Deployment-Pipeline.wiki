@@ -64,4 +64,29 @@ INFO: Deployed File uptime.war -> tomcat11:/tmp/tomcat11/uptime.war
 INFO: Deployed File uptime.war -> tomcat13:/tmp/tomcat13/uptime.war
 INFO: Deployed File uptime.war -> tomcat14:/tmp/tomcat14/uptime.war
 INFO: Deployed File uptime.war -> tomcat7:/tmp/tomcat7/uptime.war
+Sarting up /tmp/tomcat12/uptime.war on port 45555 on Node Production-55
+PID=1432
+
+Sarting up /tmp/tomcat8/uptime.war on port 45555 on Node Production-55
+PID=1410
+M
+Sarting up /tmp/tomcat10/uptime.war on port 45555 on Node Production-55
+PID=1425
+
+Sarting up /tmp/tomcat11/uptime.war on port 45555 on Node Production-55
+PID=1426
+
+Sarting up /tmp/tomcat13/uptime.war on port 45555 on Node Production-55
+PID=1434
+
+Sarting up /tmp/tomcat14/uptime.war on port 45555 on Node Production-55
+PID=1428<BR/
+Sarting up /tmp/tomcat9/uptime.war on port 45555 on Node Production-55
+PID=1424
+
+Sarting up /tmp/tomcat7/uptime.war on port 45555 on Node Production-55
+PID=1423
+
+INFO: Completed Parallel Deployment
+INFO: Time taken 0.390000 seconds
 ```
