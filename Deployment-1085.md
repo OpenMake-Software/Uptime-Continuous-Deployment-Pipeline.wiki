@@ -12,4 +12,18 @@ INFO: Checked out /job//WebApp-Runner/5/artifact/webapp-runner.jar;0
 INFO: Item "WebAppRunner Jar": Checked out 1 file(s) from repository "Global Jenkins Repo"
 INFO: Starting Sequential Deployment of Component Tomcat-WebAppRunner;1
 INFO: Deploying Component Tomcat-WebAppRunner;1 to Server tomcat2
+INFO: Deployed File webapp-runner.jar -> tomcat2:/tmp/tomcat2/webapp-runner.jar
+INFO: Deploying Component Tomcat-WebAppRunner;1 to Server tomcat1
+INFO: Deployed File webapp-runner.jar -> tomcat1:/tmp/tomcat1/webapp-runner.jar
+INFO: Completed Parallel Deployment
+INFO: Deploying Component Uptime;10
+INFO: Checked out /job//Uptime War/57/artifact/uptime.war;0
+INFO: Item "Uptime War File": Checked out 1 file(s) from repository "Global Jenkins Repo"
+INFO: Starting Parallel Deployment of Component Uptime;10
+INFO: Removing Component Uptime;8 from Server tomcat1
+INFO: Removing Component Uptime;8 from Server tomcat2
+INFO: Removed file /tmp/tomcat1/uptime.war
+INFO: Removed file /tmp/tomcat2/uptime.war
+INFO: Deploying Component Uptime;10 to Server tomcat1
+INFO: Deploying Component Uptime;10 to Server tomcat2
 ```
