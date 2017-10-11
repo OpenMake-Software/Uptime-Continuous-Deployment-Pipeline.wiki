@@ -3,12 +3,15 @@
 + [Approvals](#approvals)
 + [Components](#components)
 ## Summary
-Application Version Uptime War for Tomcat;10 is currently in the GLOBAL.My Pipeline.Development stage of the pipeline
+Application Version Uptime War for Tomcat;10 is currently in the GLOBAL.My Pipeline.Integration stage of the pipeline
 ## Approvals
 ### Approve this version for remaining steps of the Continous Deployment Pipeline
 - [X] Approve
 - [ ] Reject
 ### History
+* *10/11/2017 10:13* --Deployment succeeded to Uptime Integration [#1085](Deployment-1085)
+* *10/11/2017 10:13* -- Moved to Domain "Integration": 
+ by admin
 * *10/11/2017 10:12* --Approved by admin
 * *10/11/2017 09:21* --Deployment succeeded to Uptime Dev [#1081](Deployment-1081)
 * *10/11/2017 09:17* -- Removed Component <a href='javascript:SwitchDisplay("cv1602");'><b>database updates;2</b></a> by dev1
