@@ -14,4 +14,8 @@ INFO: Starting Sequential Deployment of Component Tomcat-WebAppRunner;1
 INFO: Deploying Component Tomcat-WebAppRunner;1 to Server tomcat7
 INFO: Deployed File webapp-runner.jar -> tomcat7:/tmp/tomcat7/webapp-runner.jar
 INFO: Deploying Component Tomcat-WebAppRunner;1 to Server tomcat14
+INFO: Deployed File webapp-runner.jar -> tomcat14:/tmp/tomcat14/webapp-runner.jar
+INFO: Deploying Component Tomcat-WebAppRunner;1 to Server tomcat8
+INFO: Deployed File webapp-runner.jar -> tomcat8:/tmp/tomcat8/webapp-runner.jar
+INFO: Deploying Component Tomcat-WebAppRunner;1 to Server tomcat10
 ```
