@@ -9,6 +9,10 @@ Application Version Uptime War for Tomcat;8 is currently in the GLOBAL.My Pipeli
 - [X] Approve
 - [ ] Reject
 ### History
+* *10/11/2017 09:27* --Deployment succeeded to Uptime Testing [#1083](Deployment-1083)
+* *10/11/2017 09:22* --Deployment succeeded to Uptime Integration [#1082](Deployment-1082)
+* *10/06/2017 15:19* -- Removed Component <a href='javascript:SwitchDisplay("cv1531");'><b>SVU SF;2</b></a> by admin
+* *10/06/2017 15:16* -- Added Component <a href='javascript:SwitchDisplay("cv1531");'><b>SVU SF;2</b></a> by admin
 * *09/28/2017 10:42* --Deployment succeeded to Uptime Production [#1066](Deployment-1066)
 * *09/28/2017 10:42* -- Moved to Domain "Production": 
  by admin
@@ -23,5 +27,5 @@ Application Version Uptime War for Tomcat;8 is currently in the GLOBAL.My Pipeli
 * *09/28/2017 08:49* --Deployment succeeded to Uptime Dev [#1062](Deployment-1062)
 * *09/28/2017 08:49* -- Created by admin
 ## Components
-* Tomcat-WebAppRunner;1 Built by [WebApp-Runner #3](buildjobs-WebApp-Runner-3)
+* Tomcat-WebAppRunner;1 Built by [WebApp-Runner #5](buildjobs-WebApp-Runner-5)
 * Uptime;8 Built by [Uptime War #55](buildjobs-Uptime-War-55)
