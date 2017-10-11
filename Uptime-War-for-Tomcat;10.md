@@ -9,6 +9,7 @@ Application Version Uptime War for Tomcat;10 is currently in the GLOBAL.My Pipel
 - [X] Approve
 - [ ] Reject
 ### History
+* *10/11/2017 10:12* --Approved by admin
 * *10/11/2017 09:21* --Deployment succeeded to Uptime Dev [#1081](Deployment-1081)
 * *10/11/2017 09:17* -- Removed Component <a href='javascript:SwitchDisplay("cv1602");'><b>database updates;2</b></a> by dev1
 * *10/11/2017 09:15* -- Deployment failed to Uptime Dev [#1080](Deployment-1080)
