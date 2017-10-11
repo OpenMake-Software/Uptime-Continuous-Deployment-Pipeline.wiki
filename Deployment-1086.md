@@ -16,4 +16,24 @@ INFO: Deployed File webapp-runner.jar -> tomcat3:/tmp/tomcat3/webapp-runner.jar
 INFO: Deploying Component Tomcat-WebAppRunner;1 to Server tomcat4
 INFO: Deployed File webapp-runner.jar -> tomcat4:/tmp/tomcat4/webapp-runner.jar
 INFO: Deploying Component Tomcat-WebAppRunner;1 to Server tomcat6
+INFO: Deployed File webapp-runner.jar -> tomcat6:/tmp/tomcat6/webapp-runner.jar
+INFO: Deploying Component Tomcat-WebAppRunner;1 to Server tomcat5
+INFO: Deployed File webapp-runner.jar -> tomcat5:/tmp/tomcat5/webapp-runner.jar
+INFO: Completed Parallel Deployment
+INFO: Deploying Component Uptime;10
+INFO: Checked out /job//Uptime War/57/artifact/uptime.war;0
+INFO: Item "Uptime War File": Checked out 1 file(s) from repository "Global Jenkins Repo"
+INFO: Starting Parallel Deployment of Component Uptime;10
+INFO: Removing Component Uptime;8 from Server tomcat4
+INFO: Removing Component Uptime;8 from Server tomcat3
+INFO: Removing Component Uptime;8 from Server tomcat6
+INFO: Removing Component Uptime;8 from Server tomcat5
+INFO: Removed file /tmp/tomcat4/uptime.war
+INFO: Removed file /tmp/tomcat5/uptime.war
+INFO: Removed file /tmp/tomcat3/uptime.war
+INFO: Removed file /tmp/tomcat6/uptime.war
+INFO: Deploying Component Uptime;10 to Server tomcat4
+INFO: Deploying Component Uptime;10 to Server tomcat5
+INFO: Deploying Component Uptime;10 to Server tomcat6
+INFO: Deploying Component Uptime;10 to Server tomcat3
 ```
