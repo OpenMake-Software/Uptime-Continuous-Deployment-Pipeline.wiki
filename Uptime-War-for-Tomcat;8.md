@@ -9,6 +9,7 @@ Application Version Uptime War for Tomcat;8 is currently in the GLOBAL.My Pipeli
 - [X] Approve
 - [ ] Reject
 ### History
+* *10/11/2017 09:31* --Deployment succeeded to Uptime Production [#1084](Deployment-1084)
 * *10/11/2017 09:27* --Deployment succeeded to Uptime Testing [#1083](Deployment-1083)
 * *10/11/2017 09:22* --Deployment succeeded to Uptime Integration [#1082](Deployment-1082)
 * *10/06/2017 15:19* -- Removed Component <a href='javascript:SwitchDisplay("cv1531");'><b>SVU SF;2</b></a> by admin
