@@ -36,4 +36,20 @@ INFO: Deploying Component Uptime;10 to Server tomcat4
 INFO: Deploying Component Uptime;10 to Server tomcat5
 INFO: Deploying Component Uptime;10 to Server tomcat6
 INFO: Deploying Component Uptime;10 to Server tomcat3
+INFO: Deployed File uptime.war -> tomcat4:/tmp/tomcat4/uptime.war
+INFO: Deployed File uptime.war -> tomcat5:/tmp/tomcat5/uptime.war
+INFO: Deployed File uptime.war -> tomcat3:/tmp/tomcat3/uptime.war
+INFO: Deployed File uptime.war -> tomcat6:/tmp/tomcat6/uptime.war
+Sarting up /tmp/tomcat4/uptime.war on port 45555 on Node Testing-57
+PID=1616
+
+Sarting up /tmp/tomcat5/uptime.war on port 45555 on Node Testing-57
+PID=1611
+
+Sarting 
+Sarting up /tmp/tomcat6/uptime.war on port 45555 on Node Testing-57
+PID=1603
+
+INFO: Completed Parallel Deployment
+INFO: Time taken 0.370000 seconds
 ```
