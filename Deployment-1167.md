@@ -1,0 +1,18 @@
+## Deployment succeeded to Uptime Production at 10/31/2017 10:21
+### Change Requests
+* Change Request [#2](https://github.com/OpenMake-Software/DeployHub-Pro/issues/2)
+* Change Request [#3](https://github.com/OpenMake-Software/DeployHub-Pro/issues/3)
+* Change Request [#4](https://github.com/OpenMake-Software/DeployHub-Pro/issues/4)
+### Commit
+```
+INFO: Starting deployment #1167
+INFO: Deploying Application "Uptime War for Tomcat;11" into Environment "Uptime Production"
+INFO: Component 'ansible_apache_jpnewman' is already present on server 'tomcat7'
+INFO: Component 'ansible_apache_jpnewman' is already present on server 'tomcat14'
+INFO: Component 'ansible_apache_jpnewman' is already present on server 'tomcat8'
+INFO: Component 'ansible_apache_jpnewman' is already present on server 'tomcat10'
+INFO: Component 'ansible_apache_jpnewman' is already present on server 'tomcat13'
+INFO: Component 'ansible_apache_jpnewman' is already present on server 'tomcat9'
+INFO: Component 'ansible_apache_jpnewman' is already present on server 'tomcat11'
+INFO: Component 'ansible_apache_jpnewman' is already present on server 'tomcat12'
+```
