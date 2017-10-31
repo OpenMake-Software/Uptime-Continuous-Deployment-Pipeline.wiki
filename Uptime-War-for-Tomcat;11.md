@@ -1,0 +1,16 @@
+##### Table of Contents
++ [Summary](#summary)
++ [Approvals](#approvals)
++ [Components](#components)
+## Summary
+Application Version Uptime War for Tomcat;11 is currently in the GLOBAL.My Pipeline.Development stage of the pipeline
+## Approvals
+### Approve this version for remaining steps of the Continous Deployment Pipeline
+- [ ] Approve
+- [ ] Reject
+### History
+* *10/31/2017 09:47* --Deployment succeeded to Uptime Dev [#1163](Deployment-1163)
+* *10/31/2017 09:47* -- Created by admin
+## Components
+* Uptime;11 Built by [Uptime War #58](buildjobs-Uptime-War-58)
+* Tomcat-WebAppRunner;1 Built by [WebApp-Runner #8](buildjobs-WebApp-Runner-8)
