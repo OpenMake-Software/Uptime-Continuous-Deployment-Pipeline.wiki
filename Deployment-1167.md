@@ -15,4 +15,11 @@ INFO: Component 'ansible_apache_jpnewman' is already present on server 'tomcat13
 INFO: Component 'ansible_apache_jpnewman' is already present on server 'tomcat9'
 INFO: Component 'ansible_apache_jpnewman' is already present on server 'tomcat11'
 INFO: Component 'ansible_apache_jpnewman' is already present on server 'tomcat12'
+INFO: Deploying Component Tomcat-WebAppRunner;1
+INFO: Checked out /job//WebApp-Runner/8/artifact/webapp-runner.jar;0
+INFO: Item "WebAppRunner Jar": Checked out 1 file(s) from repository "Global Jenkins Repo"
+INFO: Starting Sequential Deployment of Component Tomcat-WebAppRunner;1
+INFO: Deploying Component Tomcat-WebAppRunner;1 to Server tomcat7
+INFO: Deployed File webapp-runner.jar -> tomcat7:/tmp/tomcat7/webapp-runner.jar
+INFO: Deploying Component Tomcat-WebAppRunner;1 to Server tomcat14
 ```
