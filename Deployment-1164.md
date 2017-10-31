@@ -18,4 +18,9 @@ INFO: Item "Uptime War File": Checked out 1 file(s) from repository "Global Jenk
 Shutting down /tmp/tomcat-dev/webapp-runner.jar on port 45555 on Node Dev-59
 
 INFO: Deploying Component Uptime;11 to Server tomcat-dev
+INFO: Deployed File uptime.war -> tomcat-dev:/tmp/tomcat-dev/uptime.war
+Sarting up /tmp/tomcat-dev/uptime.war on port 45555 on Node Dev-59
+PID=8983
+
+INFO: Time taken 0.110000 seconds
 ```
