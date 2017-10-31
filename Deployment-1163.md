@@ -11,4 +11,16 @@ INFO: Deploying Component Tomcat-WebAppRunner;1
 INFO: Checked out /job//WebApp-Runner/8/artifact/webapp-runner.jar;0
 INFO: Item "WebAppRunner Jar": Checked out 1 file(s) from repository "Global Jenkins Repo"
 INFO: Deploying Component Tomcat-WebAppRunner;1 to Server tomcat-dev
+INFO: Deployed File webapp-runner.jar -> tomcat-dev:/tmp/tomcat-dev/webapp-runner.jar
+INFO: Deploying Component Uptime;11
+INFO: Checked out /job//Uptime War/58/artifact/uptime.war;0
+INFO: Item "Uptime War File": Checked out 1 file(s) from repository "Global Jenkins Repo"
+INFO: Removing Component Uptime;10 from Server tomcat-dev
+INFO: Removed file /tmp/tomcat-dev/uptime.war
+INFO: Deploying Component Uptime;11 to Server tomcat-dev
+INFO: Deployed File uptime.war -> tomcat-dev:/tmp/tomcat-dev/uptime.war
+Sarting up /tmp/tomcat-dev/uptime.war on port 45555 on Node Dev-58
+PID=8654
+
+INFO: Time taken 0.110000 seconds
 ```
