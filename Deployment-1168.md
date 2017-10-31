@@ -21,4 +21,8 @@ Shutting down /tmp/tomcat-dev/webapp-runner.jar on port 45555 on Node Dev-60
 
 INFO: Deploying Component Uptime;12 to Server tomcat-dev
 INFO: Deployed File uptime.war -> tomcat-dev:/tmp/tomcat-dev/uptime.war
+Sarting up /tmp/tomcat-dev/uptime.war on port 45555 on Node Dev-60
+PID=9183
+
+INFO: Time taken 0.110000 seconds
 ```
