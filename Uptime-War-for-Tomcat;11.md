@@ -9,6 +9,7 @@ Application Version Uptime War for Tomcat;11 is currently in the GLOBAL.My Pipel
 - [X] Approve
 - [ ] Reject
 ### History
+* *10/31/2017 10:18* --Approved by admin
 * *10/31/2017 10:03* --Deployment succeeded to Uptime Dev [#1164](Deployment-1164)
 * *10/31/2017 09:47* --Deployment succeeded to Uptime Dev [#1163](Deployment-1163)
 * *10/31/2017 09:47* -- Created by admin
