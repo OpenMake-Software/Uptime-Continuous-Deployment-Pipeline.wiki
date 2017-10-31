@@ -28,4 +28,14 @@ INFO: Removed file /tmp/tomcat1/uptime.war
 INFO: Removed file /tmp/tomcat2/uptime.war
 INFO: Deploying Component Uptime;11 to Server tomcat1
 INFO: Deploying Component Uptime;11 to Server tomcat2
+INFO: Deployed File uptime.war -> tomcat1:/tmp/tomcat1/uptime.war
+INFO: Deployed File uptime.war -> tomcat2:/tmp/tomcat2/uptime.war
+Sarting up /tmp/tomcat1/uptime.war on port 45555 on Node Integration-59
+PID=8824
+
+Sarting up /tmp/tomcat2/uptime.war on port 45555 on Node Integration-59
+PID=8790
+
+INFO: Completed Parallel Deployment
+INFO: Time taken 0.320000 seconds
 ```
