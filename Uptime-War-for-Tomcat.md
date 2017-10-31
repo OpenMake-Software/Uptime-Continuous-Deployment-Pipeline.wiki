@@ -9,6 +9,22 @@ Application Version Uptime War for Tomcat is currently in the GLOBAL.My Pipeline
 - [ ] Approve
 - [ ] Reject
 ### History
+* *10/31/2017 09:03* -- Moved to Domain "My Pipeline": 
+ by dev1
+* *10/31/2017 08:48* -- Deployment failed to Uptime Production [#1157](Deployment-1157)
+* *10/31/2017 08:48* -- Moved to Domain "Production": 
+ by admin
+* *10/31/2017 08:47* -- Deployment failed to Uptime Testing [#1156](Deployment-1156)
+* *10/31/2017 08:47* -- Moved to Domain "Testing": 
+ by admin
+* *10/31/2017 08:47* -- Deployment failed to Uptime Integration [#1155](Deployment-1155)
+* *10/31/2017 08:47* -- Moved to Domain "Integration": 
+ by admin
+* *10/23/2017 12:03* -- Calendar Entry <a href='javascript:SwitchToCalendar(150);'>"Uptime and Dependency Release"</a> Requested by dev1
+* *10/23/2017 12:01* -- Calendar Entry <a href='javascript:SwitchToCalendar(149);'>"Uptime Deployment"</a> Requested by dev1
+* *10/23/2017 12:01* -- Calendar Entry <a href='javascript:SwitchToCalendar(148);'>"Uptime Deployment"</a> Requested by dev1
+* *10/12/2017 14:39* -- Calendar Entry "Blocked for Testing" Changed by admin
+* *10/12/2017 14:39* -- Calendar Entry <a href='javascript:SwitchToCalendar(147);'>""</a> Created by admin
 * *10/11/2017 09:30* -- Event "Prod Freeze" Deleted by admin
 * *10/11/2017 09:30* -- Event "" Deleted by dev1
 * *10/11/2017 09:15* -- Created new version by admin
@@ -145,7 +161,6 @@ Application Version Uptime War for Tomcat is currently in the GLOBAL.My Pipeline
 * *09/26/2017 17:20* -- Associated with Environment <a href='javascript:SwitchDisplay("en122");'><b>Uptime Testing</b></a> by admin
 * *09/26/2017 17:20* -- Associated with Environment <a href='javascript:SwitchDisplay("en123");'><b>Uptime Production</b></a> by admin
 * *09/26/2017 17:19* -- Added to Environment <a href='javascript:SwitchDisplay("en123");'><b>Uptime Production</b></a> by admin
-* *09/26/2017 17:19* -- Added to Environment <a href='javascript:SwitchDisplay("en123");'><b>Uptime Production</b></a> by admin
 * *09/26/2017 17:19* -- Servers <a href='javascript:SwitchDisplay("se131");'><b>tomcat10</b></a>, <a href='javascript:SwitchDisplay("se132");'><b>tomcat11</b></a>, <a href='javascript:SwitchDisplay("se133");'><b>tomcat12</b></a>, <a href='javascript:SwitchDisplay("se134");'><b>tomcat13</b></a>, <a href='javascript:SwitchDisplay("se135");'><b>tomcat14</b></a>, <a href='javascript:SwitchDisplay("se128");'><b>tomcat7</b></a>, <a href='javascript:SwitchDisplay("se129");'><b>tomcat8</b></a>, <a href='javascript:SwitchDisplay("se130");'><b>tomcat9</b></a> Added to Environment by admin
 * *09/26/2017 17:19* -- Added to Environment <a href='javascript:SwitchDisplay("en123");'><b>Uptime Production</b></a> by admin
 * *09/26/2017 17:19* -- Added to Environment <a href='javascript:SwitchDisplay("en123");'><b>Uptime Production</b></a> by admin
@@ -153,13 +168,14 @@ Application Version Uptime War for Tomcat is currently in the GLOBAL.My Pipeline
 * *09/26/2017 17:19* -- Added to Environment <a href='javascript:SwitchDisplay("en123");'><b>Uptime Production</b></a> by admin
 * *09/26/2017 17:19* -- Added to Environment <a href='javascript:SwitchDisplay("en123");'><b>Uptime Production</b></a> by admin
 * *09/26/2017 17:19* -- Added to Environment <a href='javascript:SwitchDisplay("en123");'><b>Uptime Production</b></a> by admin
+* *09/26/2017 17:19* -- Added to Environment <a href='javascript:SwitchDisplay("en123");'><b>Uptime Production</b></a> by admin
+* *09/26/2017 17:19* -- Added to Environment <a href='javascript:SwitchDisplay("en122");'><b>Uptime Testing</b></a> by admin
+* *09/26/2017 17:19* -- Added to Environment <a href='javascript:SwitchDisplay("en122");'><b>Uptime Testing</b></a> by admin
+* *09/26/2017 17:19* -- Added to Environment <a href='javascript:SwitchDisplay("en122");'><b>Uptime Testing</b></a> by admin
+* *09/26/2017 17:19* -- Added to Environment <a href='javascript:SwitchDisplay("en122");'><b>Uptime Testing</b></a> by admin
 * *09/26/2017 17:19* -- Servers <a href='javascript:SwitchDisplay("se123");'><b>tomcat3</b></a>, <a href='javascript:SwitchDisplay("se124");'><b>tomcat4</b></a>, <a href='javascript:SwitchDisplay("se126");'><b>tomcat5</b></a>, <a href='javascript:SwitchDisplay("se127");'><b>tomcat6</b></a> Added to Environment by admin
-* *09/26/2017 17:19* -- Added to Environment <a href='javascript:SwitchDisplay("en122");'><b>Uptime Testing</b></a> by admin
-* *09/26/2017 17:19* -- Added to Environment <a href='javascript:SwitchDisplay("en122");'><b>Uptime Testing</b></a> by admin
-* *09/26/2017 17:19* -- Added to Environment <a href='javascript:SwitchDisplay("en122");'><b>Uptime Testing</b></a> by admin
-* *09/26/2017 17:19* -- Added to Environment <a href='javascript:SwitchDisplay("en122");'><b>Uptime Testing</b></a> by admin
-* *09/26/2017 17:18* -- Removed from Environment <a href='javascript:SwitchDisplay("en120");'><b>Uptime Integration</b></a> by admin
 * *09/26/2017 17:18* -- Server <a href='javascript:SwitchDisplay("se124");'><b>tomcat4</b></a> Removed from Environment by admin
+* *09/26/2017 17:18* -- Removed from Environment <a href='javascript:SwitchDisplay("en120");'><b>Uptime Integration</b></a> by admin
 * *09/26/2017 17:18* -- Removed from Environment <a href='javascript:SwitchDisplay("en120");'><b>Uptime Integration</b></a> by admin
 * *09/26/2017 17:18* -- Server <a href='javascript:SwitchDisplay("se123");'><b>tomcat3</b></a> Removed from Environment by admin
 * *09/26/2017 17:17* -- Modified: Name, Base Directory, Hostname, Credentials by admin

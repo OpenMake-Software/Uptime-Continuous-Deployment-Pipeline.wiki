@@ -47,9 +47,9 @@ Application Version Uptime War for Tomcat;3 is currently in the GLOBAL.My Pipeli
 * *09/27/2017 15:10* -- Moved to Domain "Production": 
  by admin
 * *09/27/2017 15:09* --Deployment succeeded to Uptime Testing [#1025](Deployment-1025)
-* *09/27/2017 15:09* --Deployment succeeded to Uptime Production [#1024](Deployment-1024)
 * *09/27/2017 15:09* -- Moved to Domain "Testing": 
  by admin
+* *09/27/2017 15:09* --Deployment succeeded to Uptime Production [#1024](Deployment-1024)
 * *09/27/2017 15:09* -- Moved to Domain "Production": 
  by admin
 * *09/27/2017 15:08* --Deployment succeeded to Uptime Testing [#1023](Deployment-1023)
@@ -59,9 +59,9 @@ Application Version Uptime War for Tomcat;3 is currently in the GLOBAL.My Pipeli
 * *09/27/2017 15:07* -- Moved to Domain "Integration": 
  by admin
 * *09/27/2017 15:06* --Deployment succeeded to Uptime Integration [#1021](Deployment-1021)
-* *09/27/2017 15:06* --Deployment succeeded to Uptime Testing [#1020](Deployment-1020)
 * *09/27/2017 15:06* -- Moved to Domain "Integration": 
  by admin
+* *09/27/2017 15:06* --Deployment succeeded to Uptime Testing [#1020](Deployment-1020)
 * *09/27/2017 15:06* -- Moved to Domain "Testing": 
  by admin
 * *09/27/2017 15:05* --Deployment succeeded to Uptime Integration [#1019](Deployment-1019)
@@ -98,9 +98,9 @@ Application Version Uptime War for Tomcat;3 is currently in the GLOBAL.My Pipeli
 * *09/27/2017 14:36* -- Moved to Domain "Integration": 
  by admin
 * *09/27/2017 14:35* --Deployment succeeded to Uptime Integration [#1008](Deployment-1008)
-* *09/27/2017 14:35* --Deployment succeeded to Uptime Testing [#1007](Deployment-1007)
 * *09/27/2017 14:35* -- Moved to Domain "Integration": 
  by admin
+* *09/27/2017 14:35* --Deployment succeeded to Uptime Testing [#1007](Deployment-1007)
 * *09/27/2017 14:35* -- Moved to Domain "Testing": 
  by admin
 * *09/27/2017 14:34* --Deployment succeeded to Uptime Testing [#1006](Deployment-1006)
@@ -155,4 +155,4 @@ Application Version Uptime War for Tomcat;3 is currently in the GLOBAL.My Pipeli
 * *09/27/2017 12:04* -- Created by admin
 ## Components
 * Uptime;3 Built by [Uptime War #36](buildjobs-Uptime-War-36)
-* Tomcat-WebAppRunner;1 Built by [WebApp-Runner #5](buildjobs-WebApp-Runner-5)
+* Tomcat-WebAppRunner;1 Built by [WebApp-Runner #8](buildjobs-WebApp-Runner-8)
