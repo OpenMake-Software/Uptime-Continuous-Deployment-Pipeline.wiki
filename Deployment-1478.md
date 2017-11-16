@@ -12,4 +12,18 @@ INFO: Deploying Component Tomcat-WebAppRunner;1
 INFO: Checked out /job//WebApp-Runner/9/artifact/webapp-runner.jar;0
 INFO: Item "WebAppRunner Jar": Checked out 1 file(s) from repository "Global Jenkins Repo"
 INFO: Deploying Component Tomcat-WebAppRunner;1 to Server tomcat-dev
+INFO: Deployed File webapp-runner.jar -> tomcat-dev:/tmp/tomcat-dev/webapp-runner.jar
+INFO: Deploying Component Uptime;15
+INFO: Checked out /job//Uptime War/79/artifact/uptime.war;0
+INFO: Item "Uptime War File": Checked out 1 file(s) from repository "Global Jenkins Repo"
+Shutting down
+java -DTCNODE=Dev-79 -jar webapp-runner.jar --port 45555 /tmp/tomcat-dev/webapp-runner.jar
+
+INFO: Deploying Component Uptime;15 to Server tomcat-dev
+INFO: Deployed File uptime.war -> tomcat-dev:/tmp/tomcat-dev/uptime.war
+Starting Up
+java -DTCNODE=Dev-79 -jar webapp-runner.jar --port 45555 /tmp/tomcat-dev/uptime.war
+PID=14240
+
+INFO: Time taken 0.140000 seconds
 ```
