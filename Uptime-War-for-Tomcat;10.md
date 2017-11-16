@@ -9,6 +9,11 @@ Application Version Uptime War for Tomcat;10 is currently in the GLOBAL.My Pipel
 - [X] Approve
 - [ ] Reject
 ### History
+* *11/15/2017 12:38* --Deployment succeeded to Uptime Production [#1441](Deployment-1441)
+* *11/15/2017 12:35* --Deployment succeeded to Uptime Integration [#1440](Deployment-1440)
+* *11/15/2017 12:26* --Deployment succeeded to Uptime Testing [#1439](Deployment-1439)
+* *11/15/2017 12:21* -- Deployment failed to Uptime Testing [#1438](Deployment-1438)
+* *11/15/2017 12:20* -- Added Component <a href='javascript:SwitchDisplay("co2649");'><b>ansible_java_openjdk_jdk_andrewrothstein</b></a> by admin
 * *10/31/2017 09:46* -- Moved to Domain "Production": 
  by dev1
 * *10/31/2017 09:46* -- Moved to Domain "Testing": 
@@ -49,5 +54,5 @@ Application Version Uptime War for Tomcat;10 is currently in the GLOBAL.My Pipel
 * *10/11/2017 09:15* -- Deployment failed to Uptime Dev [#1080](Deployment-1080)
 * *10/11/2017 09:15* -- Created by admin
 ## Components
+* Tomcat-WebAppRunner;1 Built by [WebApp-Runner #9](buildjobs-WebApp-Runner-9)
 * Uptime;10 Built by [Uptime War #57](buildjobs-Uptime-War-57)
-* Tomcat-WebAppRunner;1 Built by [WebApp-Runner #8](buildjobs-WebApp-Runner-8)

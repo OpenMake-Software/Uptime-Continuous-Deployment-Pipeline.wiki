@@ -3,14 +3,25 @@
 + [Approvals](#approvals)
 + [Components](#components)
 ## Summary
-Application Version Uptime War for Tomcat;12 is currently in the GLOBAL.My Pipeline.Development stage of the pipeline
+Application Version Uptime War for Tomcat;12 is currently in the GLOBAL.My Pipeline.Production stage of the pipeline
 ## Approvals
 ### Approve this version for remaining steps of the Continous Deployment Pipeline
 - [X] Approve
 - [ ] Reject
 ### History
-* *10/31/2017 10:27* --Deployment succeeded to Uptime Dev [#1168](Deployment-1168)
-* *10/31/2017 10:27* -- Created by admin
+* *11/16/2017 10:38* --Deployment succeeded to Uptime Production [#1476](Deployment-1476)
+* *11/16/2017 10:38* -- Moved to Domain "Production": 
+ by admin
+* *11/16/2017 10:36* --Deployment succeeded to Uptime Testing [#1475](Deployment-1475)
+* *11/16/2017 10:36* -- Moved to Domain "Testing": 
+ by admin
+* *11/16/2017 10:35* --Deployment succeeded to Uptime Integration [#1474](Deployment-1474)
+* *11/16/2017 10:35* -- Moved to Domain "Integration": 
+ by admin
+* *11/16/2017 10:34* --Approved by admin
+* *11/16/2017 10:34* --Approved by admin
+* *11/16/2017 09:53* --Deployment succeeded to Uptime Dev [#1470](Deployment-1470)
+* *11/15/2017 22:46* -- Created by admin
 ## Components
-* Tomcat-WebAppRunner;1 Built by [WebApp-Runner #8](buildjobs-WebApp-Runner-8)
-* Uptime;12 Built by [Uptime War #60](buildjobs-Uptime-War-60)
+* Uptime;11 Built by [Uptime War #59](buildjobs-Uptime-War-59)
+* Tomcat-WebAppRunner;1 Built by [WebApp-Runner #9](buildjobs-WebApp-Runner-9)

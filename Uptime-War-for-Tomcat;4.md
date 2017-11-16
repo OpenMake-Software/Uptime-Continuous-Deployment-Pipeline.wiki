@@ -9,6 +9,8 @@ Application Version Uptime War for Tomcat;4 is currently in the GLOBAL.My Pipeli
 - [X] Approve
 - [ ] Reject
 ### History
+* *11/15/2017 12:30* -- Added Component <a href='javascript:SwitchDisplay("co2649");'><b>ansible_java_openjdk_jdk_andrewrothstein</b></a> by admin
+* *11/15/2017 11:50* --Deployment succeeded to Uptime Dev [#1433](Deployment-1433)
 * *09/27/2017 16:18* -- Attributes Changed by dev1
 * *09/27/2017 15:54* --Deployment succeeded to Uptime Production [#1044](Deployment-1044)
 * *09/27/2017 15:54* -- Moved to Domain "Production": 
@@ -33,5 +35,5 @@ Application Version Uptime War for Tomcat;4 is currently in the GLOBAL.My Pipeli
 * *09/27/2017 13:46* --Deployment succeeded to Uptime Dev [#989](Deployment-989)
 * *09/27/2017 13:46* -- Created by admin
 ## Components
-* Tomcat-WebAppRunner;1 Built by [WebApp-Runner #8](buildjobs-WebApp-Runner-8)
+* Tomcat-WebAppRunner;1 Built by [WebApp-Runner #9](buildjobs-WebApp-Runner-9)
 * Uptime;4 Built by [Uptime War #48](buildjobs-Uptime-War-48)

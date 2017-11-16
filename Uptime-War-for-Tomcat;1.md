@@ -9,6 +9,16 @@ Application Version Uptime War for Tomcat;1 is currently in the GLOBAL.My Pipeli
 - [X] Approve
 - [ ] Reject
 ### History
+* *11/15/2017 12:18* --Deployment succeeded to Uptime Dev [#1437](Deployment-1437)
+* *11/15/2017 12:17* -- Added Component <a href='javascript:SwitchDisplay("co2649");'><b>ansible_java_openjdk_jdk_andrewrothstein</b></a> by admin
+* *11/15/2017 12:16* -- Removed Component <a href='javascript:SwitchDisplay("co5073");'><b>ansible_java_gantsign</b></a> by admin
+* *11/15/2017 12:15* -- Deployment failed to Uptime Dev [#1436](Deployment-1436)
+* *11/15/2017 12:15* -- Added Component <a href='javascript:SwitchDisplay("co5073");'><b>ansible_java_gantsign</b></a> by admin
+* *11/15/2017 12:14* -- Removed Component <a href='javascript:SwitchDisplay("co5470");'><b>ansible_oracle_java_hansnans</b></a> by admin
+* *11/15/2017 12:14* -- Deployment failed to Uptime Dev [#1435](Deployment-1435)
+* *11/15/2017 12:02* -- Deployment failed to Uptime Dev [#1434](Deployment-1434)
+* *11/15/2017 12:01* -- Added Component <a href='javascript:SwitchDisplay("co5470");'><b>ansible_oracle_java_hansnans</b></a> by admin
+* *11/03/2017 10:36* -- Removed Component <a href='javascript:SwitchDisplay("co1306");'><b>ansible_apache_jpnewman</b></a> by admin
 * *10/11/2017 17:42* -- Added Component <a href='javascript:SwitchDisplay("co1306");'><b>ansible_apache_jpnewman</b></a> by admin
 * *10/11/2017 17:41* -- Removed Component <a href='javascript:SwitchDisplay("co395");'><b>ansible_nginx_debops</b></a> by admin
 * *10/11/2017 17:40* -- Added Component <a href='javascript:SwitchDisplay("co395");'><b>ansible_nginx_debops</b></a> by admin
@@ -46,5 +56,5 @@ Application Version Uptime War for Tomcat;1 is currently in the GLOBAL.My Pipeli
 * *09/22/2017 09:33* -- Added Component <a href='javascript:SwitchDisplay("cv2006");'><b>Uptime;1</b></a> by admin
 * *09/22/2017 09:33* -- Created by admin
 ## Components
-* Tomcat-WebAppRunner;1 Built by [WebApp-Runner #8](buildjobs-WebApp-Runner-8)
 * Uptime;1 Built by [Uptime War #31](buildjobs-Uptime-War-31)
+* Tomcat-WebAppRunner;1 Built by [WebApp-Runner #9](buildjobs-WebApp-Runner-9)
