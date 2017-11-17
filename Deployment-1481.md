@@ -59,4 +59,11 @@ Shutting down
 java -DTCNODE=Testing-59 -jar webapp-runner.jar --port 45555 /tmp/tomcat6/webapp-runner.jar
 
 INFO: Deploying Component Uptime;11 to Server tomcat6
+INFO: Deployed File uptime.war -> tomcat6:/tmp/tomcat6/uptime.war
+Starting Up
+java -DTCNODE=Testing-59 -jar webapp-runner.jar --port 45555 /tmp/tomcat6/uptime.war
+PID=13568
+
+INFO: Completed Parallel Deployment
+INFO: Time taken 0.150000 seconds
 ```
