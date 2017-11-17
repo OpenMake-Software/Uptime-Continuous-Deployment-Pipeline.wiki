@@ -20,4 +20,21 @@ INFO: Deployed File webapp-runner.jar -> tomcat3:/tmp/tomcat3/webapp-runner.jar
 INFO: Deploying Component Tomcat-WebAppRunner;1 to Server tomcat4
 INFO: Deployed File webapp-runner.jar -> tomcat4:/tmp/tomcat4/webapp-runner.jar
 INFO: Deploying Component Tomcat-WebAppRunner;1 to Server tomcat5
+INFO: Deployed File webapp-runner.jar -> tomcat5:/tmp/tomcat5/webapp-runner.jar
+INFO: Deploying Component Tomcat-WebAppRunner;1 to Server tomcat6
+INFO: Deployed File webapp-runner.jar -> tomcat6:/tmp/tomcat6/webapp-runner.jar
+INFO: Completed Parallel Deployment
+INFO: Deploying Component Uptime;11
+INFO: Checked out /job//Uptime War/59/artifact/uptime.war;0
+INFO: Item "Uptime War File": Checked out 1 file(s) from repository "Global Jenkins Repo"
+INFO: Starting Sequential Deployment of Component Uptime;11
+Shutting down
+java -DTCNODE=Testing-59 -jar webapp-runner.jar --port 45555 /tmp/tomcat3/webapp-runner.jar
+
+INFO: Deploying Component Uptime;11 to Server tomcat3
+INFO: Deployed File uptime.war -> tomcat3:/tmp/tomcat3/uptime.war
+Starting Up
+java -DTCNODE=Testing-59 -jar webapp-runner.jar --port 45555 /tmp/tomcat3/uptime.war
+PID=13296
+
 ```
