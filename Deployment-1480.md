@@ -27,4 +27,19 @@ java -DTCNODE=Integration-59 -jar webapp-runner.jar --port 45555 /tmp/tomcat2/we
 
 INFO: Deploying Component Uptime;11 to Server tomcat2
 INFO: Deployed File uptime.war -> tomcat2:/tmp/tomcat2/uptime.war
+Starting Up
+java -DTCNODE=Integration-59 -jar webapp-runner.jar --port 45555 /tmp/tomcat2/uptime.war
+PID=14881
+
+Shutting down
+java -DTCNODE=Integration-59 -jar webapp-runner.jar --port 45555 /tmp/tomcat1/webapp-runner.jar
+
+INFO: Deploying Component Uptime;11 to Server tomcat1
+INFO: Deployed File uptime.war -> tomcat1:/tmp/tomcat1/uptime.war
+Starting Up
+java -DTCNODE=Integration-59 -jar webapp-runner.jar --port 45555 /tmp/tomcat1/uptime.war
+PID=23572
+
+INFO: Completed Parallel Deployment
+INFO: Time taken 0.180000 seconds
 ```
