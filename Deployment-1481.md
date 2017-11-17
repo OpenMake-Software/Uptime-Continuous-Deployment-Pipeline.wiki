@@ -37,4 +37,26 @@ Starting Up
 java -DTCNODE=Testing-59 -jar webapp-runner.jar --port 45555 /tmp/tomcat3/uptime.war
 PID=13296
 
+Shutting down
+java -DTCNODE=Testing-59 -jar webapp-runner.jar --port 45555 /tmp/tomcat4/webapp-runner.jar
+
+INFO: Deploying Component Uptime;11 to Server tomcat4
+INFO: Deployed File uptime.war -> tomcat4:/tmp/tomcat4/uptime.war
+Starting Up
+java -DTCNODE=Testing-59 -jar webapp-runner.jar --port 45555 /tmp/tomcat4/uptime.war
+PID=12976
+
+Shutting down
+java -DTCNODE=Testing-59 -jar webapp-runner.jar --port 45555 /tmp/tomcat5/webapp-runner.jar
+
+INFO: Deploying Component Uptime;11 to Server tomcat5
+INFO: Deployed File uptime.war -> tomcat5:/tmp/tomcat5/uptime.war
+Starting Up
+java -DTCNODE=Testing-59 -jar webapp-runner.jar --port 45555 /tmp/tomcat5/uptime.war
+PID=14036
+
+Shutting down
+java -DTCNODE=Testing-59 -jar webapp-runner.jar --port 45555 /tmp/tomcat6/webapp-runner.jar
+
+INFO: Deploying Component Uptime;11 to Server tomcat6
 ```
