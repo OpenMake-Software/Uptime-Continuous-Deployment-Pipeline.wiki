@@ -1,0 +1,104 @@
+## Deployment succeeded to Uptime Production at 11/16/2017 20:52
+### Change Requests
+* Change Request [#2](https://github.com/OpenMake-Software/DeployHub-Pro/issues/2)
+* Change Request [#3](https://github.com/OpenMake-Software/DeployHub-Pro/issues/3)
+### Commit
+```
+INFO: Starting deployment #1484
+INFO: Deploying Application "Uptime War for Tomcat;4" into Environment "Uptime Production"
+INFO: Starting Parallel Deployment of Component ansible_java_openjdk_jdk_andrewrothstein
+INFO
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat11'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat9'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat14'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat8'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat7'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat10'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat12'
+INFO: Completed Parallel Deployment
+INFO: Starting Parallel Deployment of Component ansible_java_openjdk_jdk_andrewrothstein
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat7'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat13'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat14'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat11'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat8'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat9'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat12'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat10'
+INFO: Completed Parallel Deployment
+INFO: Starting Parallel Deployment of Component ansible_java_openjdk_jdk_andrewrothstein
+INFO
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat9'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat14'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat7'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat10'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat11'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat8'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat12'
+INFO: Completed Parallel Deployment
+INFO: Starting Parallel Deployment of Component ansible_java_openjdk_jdk_andrewrothstein
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat9'
+INFO
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat13'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat14'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat12'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat10'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat11'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat8'
+INFO: Completed Parallel Deployment
+INFO: Starting Parallel Deployment of Component ansible_java_openjdk_jdk_andrewrothstein
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat11'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat10'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat8'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat14'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat9'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat7'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat13'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat12'
+INFO: Completed Parallel Deployment
+INFO: Starting Parallel Deployment of Component ansible_java_openjdk_jdk_andrewrothstein
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat7'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat8'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat13'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat14'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat11'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat9'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat10'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat12'
+INFO: Completed Parallel Deployment
+INFO: Starting Parallel Deployment of Component ansible_java_openjdk_jdk_andrewrothstein
+INFO
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat13'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat9'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat8'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat11'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat7'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat12'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat14'
+INFO: Completed Parallel Deployment
+INFO: Starting Parallel Deployment of Component ansible_java_openjdk_jdk_andrewrothstein
+INFO
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat9'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat7'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat8'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat14'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat10'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat12'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat11'
+INFO: Completed Parallel Deployment
+INFO: Starting Parallel Deployment of Component ansible_java_openjdk_jdk_andrewrothstein
+INFO
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat12'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat9'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat8'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat13'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat10'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat11'
+INFO: Component 'ansible_java_openjdk_jdk_andrewrothstein' is already present on server 'tomcat14'
+INFO: Completed Parallel Deployment
+INFO: Deploying Component Tomcat-WebAppRunner;1
+INFO: Checked out /job//WebApp-Runner/9/artifact/webapp-runner.jar;0
+INFO: Item "WebAppRunner Jar": Checked out 1 file(s) from repository "Global Jenkins Repo"
+INFO: Starting Sequential Deployment of Component Tomcat-WebAppRunner;1
+INFO: Deploying Component Tomcat-WebAppRunner;1 to Server tomcat7
+```
