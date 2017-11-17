@@ -19,6 +19,6 @@
  * Uptime Integration
    * Current version "Uptime War for Tomcat;12"
  * Uptime Production
-   * Current version "Uptime War for Tomcat;12"
+   * Current version "Uptime War for Tomcat;4"
  * Uptime Testing
    * Current version "Uptime War for Tomcat;12"
