@@ -72,4 +72,30 @@ java -DTCNODE=Production-59 -jar webapp-runner.jar --port 45555 /tmp/tomcat10/we
 
 INFO: Deploying Component Uptime;11 to Server tomcat10
 INFO: Deployed File uptime.war -> tomcat10:/tmp/tomcat10/uptime.war
+Starting Up
+java -DTCNODE=Production-59 -jar webapp-runner.jar --port 45555 /tmp/tomcat10/uptime.war
+PID=15599
+
+Shutting down
+java -DTCNODE=Production-59 -jar webapp-runner.jar --port 45555 /tmp/tomcat13/webapp-runner.jar
+
+INFO: Deploying Component Uptime;11 to Server tomcat13
+INFO: Deployed File uptime.war -> tomcat13:/tmp/tomcat13/uptime.war
+Starting Up
+java -DTCNODE=Production-59 -jar webapp-runner.jar --port 45555 /tmp/tomcat13/uptime.war
+PID=13059
+
+Shutting down
+java -DTCNODE=Production-59 -jar webapp-runner.jar --port 45555 /tmp/tomcat9/webapp-runner.jar
+
+INFO: Deploying Component Uptime;11 to Server tomcat9
+INFO: Deployed File uptime.war -> tomcat9:/tmp/tomcat9/uptime.war
+Starting Up
+java -DTCNODE=Production-59 -jar webapp-runner.jar --port 45555 /tmp/tomcat9/uptime.war
+PID=13796
+
+Shutting down
+java -DTCNODE=Production-59 -jar webapp-runner.jar --port 45555 /tmp/tomcat11/webapp-runner.jar
+
+INFO: Deploying Component Uptime;11 to Server tomcat11
 ```
