@@ -150,4 +150,25 @@ java -DTCNODE=Production-48 -jar webapp-runner.jar --port 45555 /tmp/tomcat8/web
 
 INFO: Deploying Component Uptime;4 to Server tomcat8
 INFO: Deployed File uptime.war -> tomcat8:/tmp/tomcat8/uptime.war
+Starting Up
+java -DTCNODE=Production-48 -jar webapp-runner.jar --port 45555 /tmp/tomcat8/uptime.war
+PID=14061
+
+INFO: Removing Component Uptime;11 from Server tomcat10
+INFO: Removed file /tmp/tomcat10/uptime.war
+Shutting down
+java -DTCNODE=Production-48 -jar webapp-runner.jar --port 45555 /tmp/tomcat10/webapp-runner.jar
+
+INFO: Deploying Component Uptime;4 to Server tomcat10
+INFO: Deployed File uptime.war -> tomcat10:/tmp/tomcat10/uptime.war
+Starting Up
+java -DTCNODE=Production-48 -jar webapp-runner.jar --port 45555 /tmp/tomcat10/uptime.war
+PID=15812
+
+INFO: Removing Component Uptime;11 from Server tomcat13
+INFO: Removed file /tmp/tomcat13/uptime.war
+Shutting down
+java -DTCNODE=Production-48 -jar webapp-runner.jar --port 45555 /tmp/tomcat13/webapp-runner.jar
+
+INFO: Deploying Component Uptime;4 to Server tomcat13
 ```
