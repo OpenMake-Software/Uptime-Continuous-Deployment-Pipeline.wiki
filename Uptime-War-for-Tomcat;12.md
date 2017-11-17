@@ -32,5 +32,5 @@ Application Version Uptime War for Tomcat;12 is currently in the GLOBAL.My Pipel
 * *11/16/2017 09:53* --Deployment succeeded to Uptime Dev [#1470](Deployment-1470)
 * *11/15/2017 22:46* -- Created by admin
 ## Components
-* Uptime;11 Built by [Uptime War #59](buildjobs-Uptime-War-59)
 * Tomcat-WebAppRunner;1 Built by [WebApp-Runner #9](buildjobs-WebApp-Runner-9)
+* Uptime;11 Built by [Uptime War #59](buildjobs-Uptime-War-59)
