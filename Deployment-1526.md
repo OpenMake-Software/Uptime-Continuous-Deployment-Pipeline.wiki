@@ -20,4 +20,6 @@ Failed to create Target Directory "/tmp/tomcat3"<br/>
 INFO: Deploying Component Tomcat-WebAppRunner;1 to Server tomcat4
 Failed to create Target Directory "/tmp/tomcat4"<br/>
 INFO: Deploying Component Tomcat-WebAppRunner;1 to Server tomcat6
+Failed to create Target Directory "/tmp/tomcat6"<br/>
+INFO: Deploying Component Tomcat-WebAppRunner;1 to Server tomcat5
 ```
