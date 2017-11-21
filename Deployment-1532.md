@@ -88,4 +88,6 @@ Failed to create Target Directory "/tmp/tomcat7"<br/>
 INFO: Deploying Component Tomcat-WebAppRunner;1 to Server tomcat14
 Failed to create Target Directory "/tmp/tomcat14"<br/>
 INFO: Deploying Component Tomcat-WebAppRunner;1 to Server tomcat8
+Failed to create Target Directory "/tmp/tomcat8"<br/>
+INFO: Deploying Component Tomcat-WebAppRunner;1 to Server tomcat10
 ```
