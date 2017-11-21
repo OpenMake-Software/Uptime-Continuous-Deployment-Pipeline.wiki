@@ -16,4 +16,6 @@ INFO: Checked out /job//WebApp-Runner/9/artifact/webapp-runner.jar;0
 INFO: Item "WebAppRunner Jar": Checked out 1 file(s) from repository "Global Jenkins Repo"
 INFO: Starting Sequential Deployment of Component Tomcat-WebAppRunner;1
 INFO: Deploying Component Tomcat-WebAppRunner;1 to Server tomcat3
+Failed to create Target Directory "/tmp/tomcat3"<br/>
+INFO: Deploying Component Tomcat-WebAppRunner;1 to Server tomcat4
 ```
