@@ -20,4 +20,3 @@
  * Uptime Production
    * Current version "Uptime War for Tomcat;4"
  * Uptime Testing
-   * Current version "Uptime War for Tomcat;12"
