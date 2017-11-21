@@ -18,4 +18,6 @@ INFO: Starting Sequential Deployment of Component Tomcat-WebAppRunner;1
 INFO: Deploying Component Tomcat-WebAppRunner;1 to Server tomcat3
 Failed to create Target Directory "/tmp/tomcat3"<br/>
 INFO: Deploying Component Tomcat-WebAppRunner;1 to Server tomcat4
+Failed to create Target Directory "/tmp/tomcat4"<br/>
+INFO: Deploying Component Tomcat-WebAppRunner;1 to Server tomcat6
 ```
