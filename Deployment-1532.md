@@ -1,9 +1,8 @@
-## Deployment succeeded to Uptime Production at 11/21/2017 14:58
+## Deployment failed to Uptime Production at 11/21/2017 14:58
 ### Change Requests
 * Change Request [#2](https://github.com/OpenMake-Software/DeployHub-Pro/issues/2)
 * Change Request [#3](https://github.com/OpenMake-Software/DeployHub-Pro/issues/3)
 * Change Request [#4](https://github.com/OpenMake-Software/DeployHub-Pro/issues/4)
-### Commit
 ```
 INFO: Starting deployment #1532
 INFO: Deploying Application "Uptime War for Tomcat;12" into Environment "Uptime Production"
@@ -98,4 +97,8 @@ Failed to create Target Directory "/tmp/tomcat9"<br/>
 INFO: Deploying Component Tomcat-WebAppRunner;1 to Server tomcat11
 Failed to create Target Directory "/tmp/tomcat11"<br/>
 INFO: Deploying Component Tomcat-WebAppRunner;1 to Server tomcat12
+Failed to create Target Directory "/tmp/tomcat12"<br/>
+Exception at line 0: dmtransfer did not execute successfully<br/>
+Stacktrace:<br/> server tomcat7<br/> dropzone 26<br/> deploy <br/> component Tomcat-WebAppRunner;1<br/> application Uptime War for Tomcat;12<br/> avloop<br/> application Uptime War for Tomcat;12<br/> application Uptime War for Tomcat<br/> environment Uptime Production<br/> global<br/>
+INFO: Time taken 0.340000 seconds
 ```
