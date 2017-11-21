@@ -3,12 +3,15 @@
 + [Approvals](#approvals)
 + [Components](#components)
 ## Summary
-Application Version Uptime War for Tomcat;12 is currently in the GLOBAL.My Pipeline.Production stage of the pipeline
+Application Version Uptime War for Tomcat;12 is currently in the GLOBAL.My Pipeline.Integration stage of the pipeline
 ## Approvals
 ### Approve this version for remaining steps of the Continous Deployment Pipeline
 - [X] Approve
 - [ ] Reject
 ### History
+* *11/21/2017 14:05* --Deployment succeeded to Uptime Integration [#1521](Deployment-1521)
+* *11/21/2017 14:05* -- Moved to Domain "Integration": 
+ by admin
 * *11/16/2017 20:40* --Deployment succeeded to Uptime Production [#1482](Deployment-1482)
 * *11/16/2017 20:40* -- Moved to Domain "Production": 
  by admin
