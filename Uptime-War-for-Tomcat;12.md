@@ -9,6 +9,7 @@ Application Version Uptime War for Tomcat;12 is currently in the GLOBAL.My Pipel
 - [X] Approve
 - [ ] Reject
 ### History
+* *11/21/2017 14:23* --Deployment succeeded to Uptime Testing [#1526](Deployment-1526)
 * *11/21/2017 14:23* -- Moved to Domain "Testing": 
  by admin
 * *11/21/2017 14:05* -- Deployment failed to Uptime Integration [#1521](Deployment-1521)
